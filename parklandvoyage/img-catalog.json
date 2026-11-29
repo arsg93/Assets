@@ -20319,6 +20319,1085 @@
    "uses": [
     "guia"
    ]
+  },
+  "madurodam-portada.jpg": {
+   "park": "madurodam",
+   "ride": null,
+   "shows": "Vista general de Madurodam: maquetas de edificios históricos neerlandeses, visitantes paseando por los senderos y una hilera de álamos al fondo (julio de 2022)",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "madurodam-1.jpg": {
+   "park": "madurodam",
+   "ride": null,
+   "shows": "Zona portuaria de Madurodam: canal con barcos en miniatura, un crucero atracado, vías de tren y un puente en arco al fondo (julio de 2022)",
+   "width": 1200,
+   "height": 798,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "madurodam-2.jpg": {
+   "park": "madurodam",
+   "ride": null,
+   "shows": "Maqueta de los molinos de Kinderdijk en Madurodam, sobre un pólder de césped con canales (julio de 2022)",
+   "width": 1200,
+   "height": 798,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "madurodam-3.jpg": {
+   "park": "madurodam",
+   "ride": null,
+   "shows": "Maqueta del barrio del Jordaan de Ámsterdam en Madurodam: casas de ladrillo con tejados rojos vistas desde arriba (septiembre de 2015)",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "mini-europe-portada.jpg": {
+   "park": "mini-europe",
+   "ride": null,
+   "shows": "Maquetas del Arco de Triunfo y la Torre Eiffel en Mini-Europe con el Atomium real al fondo y visitantes en los senderos (abril de 2023)",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "mini-europe-1.jpg": {
+   "park": "mini-europe",
+   "ride": null,
+   "shows": "Mini-Europe vista desde lo alto del Atomium: el recinto de maquetas con sus estanques y senderos y, detrás, el estadio Rey Balduino y la ciudad (abril de 2016)",
+   "width": 1200,
+   "height": 761,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "mini-europe-2.jpg": {
+   "park": "mini-europe",
+   "ride": null,
+   "shows": "Maqueta de la Grand-Place de Bruselas con la alfombra de flores y la torre del Ayuntamiento en Mini-Europe; al fondo asoma la Torre Eiffel en miniatura (septiembre de 2018)",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "mini-europe-3.jpg": {
+   "park": "mini-europe",
+   "ride": null,
+   "shows": "Maqueta del Parlamento británico con el Big Ben en Mini-Europe y un tren en miniatura pasando por delante (septiembre de 2018)",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "warwick-castle-portada.jpg": {
+   "park": "warwick-castle",
+   "ride": null,
+   "shows": "Warwick Castle visto desde el puente Castle Bridge, con el río Avon en primer plano y las torres Caesar's Tower y Guy's Tower (abril de 2019)",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "warwick-castle-1.jpg": {
+   "park": "warwick-castle",
+   "ride": null,
+   "shows": "Patio central de Warwick Castle con visitantes sobre el césped y la fachada residencial del castillo (julio de 2024)",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "warwick-castle-2.jpg": {
+   "park": "warwick-castle",
+   "ride": null,
+   "shows": "Guy's Tower y la muralla almenada de Warwick Castle vistas desde el exterior, sobre un talud de hierba (julio de 2024)",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "warwick-castle-3.jpg": {
+   "park": "warwick-castle",
+   "ride": null,
+   "shows": "Interior del Great Hall de Warwick Castle: suelo ajedrezado, techo de madera y armaduras expuestas, una de ellas a caballo (septiembre de 2026)",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "madame-tussauds-berlin-portada.jpg": {
+   "park": "madame-tussauds-berlin",
+   "ride": null,
+   "shows": "Fachada de Madame Tussauds Berlin en Unter den Linden: marcos rojos, rótulo dorado y puerta de entrada («Eingang»), con peatones al fondo en la acera (julio de 2008)",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "madame-tussauds-berlin-1.jpg": {
+   "park": "madame-tussauds-berlin",
+   "ride": null,
+   "shows": "Edificio de Unter den Linden 74, en Berlín-Mitte, que alberga Madame Tussauds Berlin: fachada de piedra clara con ventanales rojos en la planta baja, junto a una gran lona publicitaria (julio de 2009)",
+   "width": 1200,
+   "height": 1148,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "zoo-koln-portada.jpg": {
+   "park": "zoo-koln",
+   "ride": null,
+   "shows": "Vista aérea del Elefantenpark del Kölner Zoo: el recinto exterior de arena y la casa de los elefantes, de cubierta redondeada con lucernarios, rodeados de arbolado (julio de 2010)",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "zoo-koln-1.jpg": {
+   "park": "zoo-koln",
+   "ride": null,
+   "shows": "Interior del Hippodom del Kölner Zoo: cocodrilos del Nilo sobre la arena junto al agua, en la nave acristalada que recrea un paisaje fluvial africano (enero de 2015)",
+   "width": 1200,
+   "height": 639,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "zoo-koln-2.jpg": {
+   "park": "zoo-koln",
+   "ride": null,
+   "shows": "Interior de la casa de los elefantes del Kölner Zoo, construida en 2004, con cubierta de madera y columnas en forma de árbol; sin animales dentro en ese momento (junio de 2024)",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "zoo-koln-3.jpg": {
+   "park": "zoo-koln",
+   "ride": null,
+   "shows": "Elefantes asiáticos en el recinto exterior del Elefantenpark del Kölner Zoo, entre troncos y rocas artificiales (mayo de 2008)",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sea-life-munchen-portada.jpg": {
+   "park": "sea-life-munchen",
+   "ride": null,
+   "shows": "Entrada de SEA LIFE München en el Olympiapark: edificio de hormigón semienterrado en la ladera, con puerta acristalada, mástiles con banderolas y un cartel delante (diciembre de 2013)",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sea-life-munchen-1.jpg": {
+   "park": "sea-life-munchen",
+   "ride": null,
+   "shows": "Tiburón visto desde abajo en el gran tanque oceánico de SEA LIFE München (junio de 2015)",
+   "width": 1200,
+   "height": 802,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sea-life-munchen-2.jpg": {
+   "park": "sea-life-munchen",
+   "ride": null,
+   "shows": "Cangrejo araña gigante japonés (Macrocheira kaempferi) en un acuario de SEA LIFE München (enero de 2020)",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sea-life-munchen-3.jpg": {
+   "park": "sea-life-munchen",
+   "ride": null,
+   "shows": "Acuario de arrecife de coral con peces tropicales de colores en SEA LIFE München (diciembre de 2017)",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "aquapalace-praha-portada.jpg": {
+   "park": "aquapalace-praha",
+   "ride": null,
+   "shows": "Interior de Aquapalace Praha, zona Palacio de los Tesoros: piscina con bañistas y un barco pirata infantil bajo la cubierta acristalada (julio de 2016)",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "aquapalace-praha-1.jpg": {
+   "park": "aquapalace-praha",
+   "ride": null,
+   "shows": "Toboganes de colores entrecruzados en el Palacio de las Aventuras de Aquapalace Praha (julio de 2016)",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "aquapalace-praha-2.jpg": {
+   "park": "aquapalace-praha",
+   "ride": null,
+   "shows": "Exterior del complejo Aquapalace en Čestlice: edificio del hotel con rótulos «Hotel», «Aquapark», «Spa & Sauny» y «Fitness» en la cubierta (mayo de 2020)",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sea-life-porto-portada.jpg": {
+   "park": "sea-life-porto",
+   "ride": null,
+   "shows": "Edificio de SEA LIFE Porto en Nevogilde: volumen blanco de dos plantas con gran cristalera y un ciclista pasando por la explanada (marzo de 2010)",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sea-life-porto-1.jpg": {
+   "park": "sea-life-porto",
+   "ride": null,
+   "shows": "Tanque oceánico de SEA LIFE Porto visto desde el túnel: tiburones y bancos de peces nadando sobre unas ruinas sumergidas de decorado (abril de 2011)",
+   "width": 1200,
+   "height": 797,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sea-life-porto-2.jpg": {
+   "park": "sea-life-porto",
+   "ride": null,
+   "shows": "Tortuga marina nadando junto a una columna de decorado en el tanque oceánico de SEA LIFE Porto (julio de 2018)",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sea-life-porto-3.jpg": {
+   "park": "sea-life-porto",
+   "ride": null,
+   "shows": "Raya nadando sobre una estatua sumergida de decorado, con peces alrededor, en el tanque oceánico de SEA LIFE Porto (julio de 2018)",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "italia-in-miniatura-portada.jpg": {
+   "park": "italia-in-miniatura",
+   "ride": null,
+   "shows": "Vista general de Italia in Miniatura desde lo alto: la península en miniatura rodeada de agua, con las maquetas, los senderos llenos de visitantes y la vía elevada del monorraíl (agosto de 2013)",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "italia-in-miniatura-1.jpg": {
+   "park": "italia-in-miniatura",
+   "ride": null,
+   "shows": "Maqueta del Coliseo de Roma en Italia in Miniatura, con visitantes y otras maquetas al fondo (foto publicada en 2011)",
+   "width": 1200,
+   "height": 799,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "italia-in-miniatura-2.jpg": {
+   "park": "italia-in-miniatura",
+   "ride": null,
+   "shows": "Piazza San Marco de la Venecia a escala de Italia in Miniatura: las Procuratie y el Ala Napoleónica, con unos pocos visitantes cruzando la plaza (abril de 2023)",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "italia-in-miniatura-3.jpg": {
+   "park": "italia-in-miniatura",
+   "ride": null,
+   "shows": "Góndola en miniatura con gondolero y pasajeros frente a la maqueta del Palazzo Grassi, en la Venecia de Italia in Miniatura (junio de 2018)",
+   "width": 1200,
+   "height": 928,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "acquario-di-cattolica-portada.jpg": {
+   "park": "acquario-di-cattolica",
+   "ride": null,
+   "shows": "Tiburón toro en primer plano, con otros dos asomando por los bordes y peces alrededor, en el tanque de tiburones del Acquario di Cattolica (2019)",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "acquario-di-cattolica-1.jpg": {
+   "park": "acquario-di-cattolica",
+   "ride": null,
+   "shows": "Raya nadando en la vasca abierta de peces «tocables» del Acquario di Cattolica, vista desde arriba (2022)",
+   "width": 1200,
+   "height": 1111,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "acquario-di-cattolica-2.jpg": {
+   "park": "acquario-di-cattolica",
+   "ride": null,
+   "shows": "Pez león en uno de los tanques del Acquario di Cattolica (2017)",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "acquario-di-cattolica-3.jpg": {
+   "park": "acquario-di-cattolica",
+   "ride": null,
+   "shows": "El complejo Le Navi, de edificios blancos y bajos junto a la playa de Cattolica, visto desde el mar; detrás asoma un bloque más alto (2007)",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "istanbul-aquarium-portada.jpg": {
+   "park": "istanbul-aquarium",
+   "ride": null,
+   "shows": "Tanque con un banco de peces plateados a rayas bajo un decorado de costa con edificios y cielo de atardecer, İstanbul Akvaryum (2020)",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "istanbul-aquarium-1.jpg": {
+   "park": "istanbul-aquarium",
+   "ride": null,
+   "shows": "Sala con un tanque cilíndrico central con algas y peces, rodeado de otros tanques panorámicos, İstanbul Akvaryum (2018)",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "istanbul-aquarium-2.jpg": {
+   "park": "istanbul-aquarium",
+   "ride": null,
+   "shows": "Esturiones en un tanque de vista partida, con orilla de rocas y un tronco de árbol sobre el agua, İstanbul Akvaryum (2020)",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "istanbul-aquarium-3.jpg": {
+   "park": "istanbul-aquarium",
+   "ride": null,
+   "shows": "Vestíbulo de entrada del İstanbul Akvaryum, con la pared ondulada iluminada en verde y azul y líneas de luz en el techo (2018)",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "antalya-aquarium-portada.jpg": {
+   "park": "antalya-aquarium",
+   "ride": null,
+   "shows": "Edificio del Antalya Aquarium visto desde fuera, con su fachada de ondas grises y azules y el jardín delantero (2012)",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "antalya-aquarium-1.jpg": {
+   "park": "antalya-aquarium",
+   "ride": null,
+   "shows": "Restos de un avión Savoia-Marchetti SM.79 hundido en el gran tanque del Antalya Aquarium, vistos a través del acrílico curvo, con una raya nadando delante (2014)",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "antalya-aquarium-2.jpg": {
+   "park": "antalya-aquarium",
+   "ride": null,
+   "shows": "Tiburones nadando sobre el fondo de arena, vistos desde el túnel del Antalya Aquarium (2016)",
+   "width": 1200,
+   "height": 803,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "antalya-aquarium-3.jpg": {
+   "park": "antalya-aquarium",
+   "ride": null,
+   "shows": "Peces amarillos con rayas oscuras entre corales en un tanque de arrecife del Antalya Aquarium (2016)",
+   "width": 1200,
+   "height": 803,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "san-diego-zoo-safari-park-portada.jpg": {
+   "park": "san-diego-zoo-safari-park",
+   "ride": null,
+   "shows": "Dos jirafas en primer plano a la sombra y, al fondo, la sabana con más jirafas y un camión de safari con visitantes, San Diego Zoo Safari Park (2019)",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "san-diego-zoo-safari-park-1.jpg": {
+   "park": "san-diego-zoo-safari-park",
+   "ride": null,
+   "shows": "Recinto de sabana con palmeras, un arroyo y varios animales sueltos (antílopes, una jirafa y un rinoceronte) en el San Diego Zoo Safari Park (2010)",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "san-diego-zoo-safari-park-2.jpg": {
+   "park": "san-diego-zoo-safari-park",
+   "ride": null,
+   "shows": "Cuatro rinocerontes pastando en una ladera verde con palmeras, vistos desde lo alto, San Diego Zoo Safari Park (2014)",
+   "width": 1200,
+   "height": 803,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "san-diego-zoo-safari-park-3.jpg": {
+   "park": "san-diego-zoo-safari-park",
+   "ride": null,
+   "shows": "Dos jirafas muy de cerca, una acercando la cabeza al cuello de la otra, con la pradera y más jirafas al fondo, San Diego Zoo Safari Park (2014)",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "polynesian-cultural-center-portada.jpg": {
+   "park": "polynesian-cultural-center",
+   "ride": null,
+   "shows": "Canoa con visitantes y un guía de pie que la impulsa con una pértiga por la laguna, entre palmeras, Polynesian Cultural Center (2018)",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "polynesian-cultural-center-1.jpg": {
+   "park": "polynesian-cultural-center",
+   "ride": null,
+   "shows": "Laguna del Polynesian Cultural Center con una torre alta de techo de paja, un puente de madera y un cenador entre palmeras (2018)",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "polynesian-cultural-center-2.jpg": {
+   "park": "polynesian-cultural-center",
+   "ride": null,
+   "shows": "Casa tradicional con techo de paja sobre un basamento de piedra a orillas de la laguna, con un cartel de «Tabu» en la fachada, Polynesian Cultural Center (2023)",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "polynesian-cultural-center-3.jpg": {
+   "park": "polynesian-cultural-center",
+   "ride": null,
+   "shows": "Casa de reuniones maorí con tallas rojas y una figura en lo alto del tejado, en la sección de Aotearoa del Polynesian Cultural Center (2018)",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "scape-park-portada.jpg": {
+   "park": "scape-park",
+   "ride": null,
+   "shows": "El Hoyo Azul, poza de agua turquesa al pie de una pared de roca, en Scape Park, Cap Cana (2016)",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "scape-park-1.jpg": {
+   "park": "scape-park",
+   "ride": null,
+   "shows": "El Hoyo Azul con la plataforma de madera de acceso a la derecha y dos bañistas al fondo, junto a la pared de roca, Scape Park (2016)",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "aquario-portada.jpg": {
+   "park": "aquario",
+   "ride": null,
+   "shows": "Túnel acrílico del gran tanque oceánico del AquaRio visto desde otra ventana, con tiburones y peces nadando alrededor y visitantes dentro del túnel (2018)",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "aquario-1.jpg": {
+   "park": "aquario",
+   "ride": null,
+   "shows": "Edificio del AquaRio en la zona portuaria de Río de Janeiro, con la noria Rio Star detrás (2019)",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "aquario-2.jpg": {
+   "park": "aquario",
+   "ride": null,
+   "shows": "Tiburón nadando rodeado de peces y rayas, con una columna de burbujas, en el gran tanque del AquaRio (2017)",
+   "width": 1200,
+   "height": 799,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "aquario-3.jpg": {
+   "park": "aquario",
+   "ride": null,
+   "shows": "Jurel gigante en el gran tanque del AquaRio, con el túnel acrílico al fondo (2024)",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "aqua-park-shinagawa-portada.jpg": {
+   "park": "aqua-park-shinagawa",
+   "ride": null,
+   "shows": "Espectáculo de delfines en The Stadium de Maxell Aqua Park Shinagawa en 2020: los delfines saltan en la piscina circular bajo el anillo de luces de colores y la cortina de agua iluminada.",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "aqua-park-shinagawa-1.jpg": {
+   "park": "aqua-park-shinagawa",
+   "ride": null,
+   "shows": "El túnel submarino Wonder Tube de Maxell Aqua Park Shinagawa en 2020, con una mantarraya y otras rayas nadando por encima del pasillo y visitantes en silueta al fondo.",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "aqua-park-shinagawa-2.jpg": {
+   "park": "aqua-park-shinagawa",
+   "ride": null,
+   "shows": "Paseo peatonal de acceso a Maxell Aqua Park Shinagawa en abril de 2025: el edificio blanco del acuario a la izquierda con su rótulo vertical, árboles y gente caminando.",
+   "width": 1200,
+   "height": 904,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "aqua-park-shinagawa-3.jpg": {
+   "park": "aqua-park-shinagawa",
+   "ride": null,
+   "shows": "Delfines saltando en la piscina del estadio en 2011, cuando el acuario se llamaba Epson Aqua Stadium, con las gradas llenas de público al fondo.",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "enoshima-aquarium-portada.jpg": {
+   "park": "enoshima-aquarium",
+   "ride": null,
+   "shows": "El gran tanque de la bahía de Sagami del Enoshima Aquarium en diciembre de 2023: un buceador entre el banco de peces, un presentador delante del cristal y el público en silueta.",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "enoshima-aquarium-1.jpg": {
+   "park": "enoshima-aquarium",
+   "ride": null,
+   "shows": "Fachada y entrada del Enoshima Aquarium vistas desde la explanada en marzo de 2025, con cielo despejado.",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "enoshima-aquarium-2.jpg": {
+   "park": "enoshima-aquarium",
+   "ride": null,
+   "shows": "La sala Jellyfish Fantasy Hall del Enoshima Aquarium en 2018: tanques de medusas iluminados en azul alrededor de una esfera central, con dos visitantes de espaldas.",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "enoshima-aquarium-3.jpg": {
+   "park": "enoshima-aquarium",
+   "ride": null,
+   "shows": "Medusas luna iluminadas en tonos rosas sobre fondo azul en un tanque del Enoshima Aquarium, en 2017.",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "lone-pine-koala-sanctuary-portada.jpg": {
+   "park": "lone-pine-koala-sanctuary",
+   "ride": null,
+   "shows": "Varios koalas descansando en las ramas de su recinto cubierto en Lone Pine Koala Sanctuary, entre hojas de eucalipto, en mayo de 2021.",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "lone-pine-koala-sanctuary-1.jpg": {
+   "park": "lone-pine-koala-sanctuary",
+   "ride": null,
+   "shows": "Un koala sentado en una horquilla de ramas, mirando al frente, en Lone Pine Koala Sanctuary en agosto de 2022.",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "lone-pine-koala-sanctuary-2.jpg": {
+   "park": "lone-pine-koala-sanctuary",
+   "ride": null,
+   "shows": "Un koala caminando por una rama horizontal de su recinto en Lone Pine Koala Sanctuary, en enero de 2020.",
+   "width": 1200,
+   "height": 913,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "lone-pine-koala-sanctuary-3.jpg": {
+   "park": "lone-pine-koala-sanctuary",
+   "ride": null,
+   "shows": "Un canguro gris sobre el césped, a la sombra, en la zona de canguros de Lone Pine Koala Sanctuary en 2014.",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "cairns-aquarium-portada.jpg": {
+   "park": "cairns-aquarium",
+   "ride": null,
+   "shows": "Exterior del Cairns Aquarium en julio de 2020: el edificio blanco con murales circulares de fauna marina, visto desde la calle.",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "cairns-aquarium-1.jpg": {
+   "park": "cairns-aquarium",
+   "ride": null,
+   "shows": "Uno de los grandes tanques del Cairns Aquarium en 2018: una formación rocosa de arrecife con tiburones y otros peces nadando alrededor.",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "cairns-aquarium-2.jpg": {
+   "park": "cairns-aquarium",
+   "ride": null,
+   "shows": "Un pez sierra descansando sobre el fondo de arena de un tanque del Cairns Aquarium, en 2018.",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "cairns-aquarium-3.jpg": {
+   "park": "cairns-aquarium",
+   "ride": null,
+   "shows": "Fachada acristalada del Cairns Aquarium vista desde el otro lado de la calle en diciembre de 2017, con una palmera en primer término.",
+   "width": 1200,
+   "height": 795,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sydney-zoo-portada.jpg": {
+   "park": "sydney-zoo",
+   "ride": null,
+   "shows": "Vista interior de Sydney Zoo en diciembre de 2020: un foso de agua bordea una pradera, con palmeras, empalizadas de madera y la noria al fondo.",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sydney-zoo-1.jpg": {
+   "park": "sydney-zoo",
+   "ride": null,
+   "shows": "Un tigre de Sumatra caminando por la pradera de su recinto en Sydney Zoo, separado del público por un foso de agua, en 2020.",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sydney-zoo-2.jpg": {
+   "park": "sydney-zoo",
+   "ride": null,
+   "shows": "Un capibara adulto y una cría entre rocas en su recinto de Sydney Zoo, en enero de 2023.",
+   "width": 1200,
+   "height": 834,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sydney-zoo-3.jpg": {
+   "park": "sydney-zoo",
+   "ride": null,
+   "shows": "El edificio del acuario de Sydney Zoo fotografiado desde la noria en febrero de 2023, con su piscina exterior detrás y arbolado al fondo.",
+   "width": 1200,
+   "height": 924,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "hobbiton-movie-set-portada.jpg": {
+   "park": "hobbiton-movie-set",
+   "ride": null,
+   "shows": "Ladera verde de Hobbiton Movie Set en junio de 2022: tres agujeros hobbit de puertas redondas al pie y más casas en lo alto de la colina, bajo un gran árbol.",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "hobbiton-movie-set-1.jpg": {
+   "park": "hobbiton-movie-set",
+   "ride": null,
+   "shows": "Agujero hobbit de puerta amarilla con chimenea de ladrillo, tejado de hierba y valla de madera con jardín, en Hobbiton Movie Set en 2022.",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "hobbiton-movie-set-2.jpg": {
+   "park": "hobbiton-movie-set",
+   "ride": null,
+   "shows": "El puente de piedra que lleva a la posada The Green Dragon Inn, con sus tejados de paja, en Hobbiton Movie Set en 2022.",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "hobbiton-movie-set-3.jpg": {
+   "park": "hobbiton-movie-set",
+   "ride": null,
+   "shows": "Interior de The Green Dragon Inn en 2018: mesas y sillas de madera, vigas, lámparas y ventanas redondas, sin gente.",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
   }
  }
 }
