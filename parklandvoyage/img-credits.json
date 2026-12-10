@@ -14423,5 +14423,397 @@
     "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
     "original_date": "2018-01-15",
     "changes": "redimensionada a 1200 px, JPG"
+  },
+  "cadbury-world-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Birmingham_,_Cadbury_World_Entrance_-_geograph.org.uk_-_4578810.jpg",
+    "author": "Lewis Clarke",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "original_date": "2015-07-01",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "cadbury-world-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:African_Adventure_Play_Area_and_4D_Chocolate_Adventure,_Cadbury_World.jpg",
+    "author": "Elliott Brown",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "original_date": "2015-11-02",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "cadbury-world-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Cadbury_World_-_Cadbury_No_14_(22535495960).jpg",
+    "author": "Elliott Brown",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "original_date": "2015-11-02",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "cadbury-world-3.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Bean_to_Bar_-_Cadbury_World.jpg",
+    "author": "Seth Whales",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2023-02-23",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "oltremare-riccione-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Dolphinarium_at_Oltremare_-_Riccione_(Naturalistic-technological_theme_park).jpg",
+    "author": "Terragio67",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2022-06-14",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "oltremare-riccione-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Dolphinarium_at_Oltremare_-_Riccione_(Naturalistic-technological_theme_park)_2.jpg",
+    "author": "Terragio67",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2022-06-14",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "oltremare-riccione-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Oltremare_-_Delfini.JPG",
+    "author": "Bultro",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "original_date": "2008-04-20",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "jungle-island-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Jungle_Island_-_panoramio.jpg",
+    "author": "qwesy qwesy",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "original_date": "2015-09-07",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "jungle-island-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:JungleIsland-MainEntrance.JPG",
+    "author": "Pietro",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "original_date": "2013-04-27",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "jungle-island-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Pink_Flamingos.jpg",
+    "author": "Anjana.tiha.2018",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2018-08-08",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "jungle-island-3.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:JungleIsland-Parrots.JPG",
+    "author": "Pietro",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "original_date": "2013-04-27",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "zoo-negara-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Zoo_Negara_entrance_with_elephant_sculpture.jpg",
+    "author": "Haiqal08",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2018-05-08",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "zoo-negara-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Panda_Zoo_Negara.jpg",
+    "author": "Haiqal08",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2018-05-08",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "zoo-negara-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Storm%27s_Stork_at_Zoo_Negara.jpg",
+    "author": "Gameraquai",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0",
+    "original_date": "2023-01-03",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "zoo-negara-3.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Zoo_Negara_Malaysia_(National_Zoo)_(104).jpg",
+    "author": "Frostpolar",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2021-01-09",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "entopia-penang-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Penang_-_Entopia_view_from_Teluk_Bahang_Dam_-_May_2024.jpg",
+    "author": "Dominic Nelson",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2024-05-29",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "entopia-penang-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Entopia_by_Penang_Butterfly_Farm.jpg",
+    "author": "Chongkian",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2017-06-11",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "entopia-penang-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Penang_-_Idea_leuconoe_nectaring_at_Entopia_-_May_2024.jpg",
+    "author": "Dominic Nelson",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2024-05-27",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "entopia-penang-3.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Penang_-_Parthenos_sylvia_lilacinus_at_Entopia_-_May_2024.jpg",
+    "author": "Dominic Nelson",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2024-05-27",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "ramayana-water-park-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:RWP-Overview.jpg",
+    "author": "Ramayana Water Park",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "original_date": "2016-05-09",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "ramayana-water-park-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:RWP-Aquacoaster.jpg",
+    "author": "Ramayana Water Park",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "original_date": "2016-05-05",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "ramayana-water-park-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:RWP-Boomerango.jpg",
+    "author": "Ramayana Water Park",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "original_date": "2016-05-05",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "ramayana-water-park-3.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:RWP-Geyzers_in_The_Lazy_River.jpg",
+    "author": "Ramayana Water Park",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "original_date": "2016-05-25",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "chiang-mai-night-safari-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Night_Safari1.jpg",
+    "author": "Chiang Mai Night Safari",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2019-07-18",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "chiang-mai-night-safari-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Tiger_world.jpg",
+    "author": "Chiang Mai Night Safari",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2019-07-18",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "chiang-mai-night-safari-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Chiang_Mai_Night_Safari_Rhinoceros.JPG",
+    "author": "KungDekZa",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "original_date": "2009-10-29",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "chiang-mai-night-safari-3.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Chiang_Mai_Night_Safari_Savanna_Safari.JPG",
+    "author": "KungDekZa",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "original_date": "2009-10-29",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "shanghai-ocean-aquarium-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:上海海洋水族馆.jpg",
+    "author": "Lt2818",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2023-09-17",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "shanghai-ocean-aquarium-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Shanghai Ocean Aquarium 2018.jpg",
+    "author": "Baycrest",
+    "license": "CC BY-SA 2.5",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+    "original_date": "2016",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "shanghai-ocean-aquarium-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Shark in Shanghai 2.JPG",
+    "author": "J. Patrick Fischer",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "original_date": "2009-08-24",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "shanghai-ocean-aquarium-3.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Shark in Shanghai 3.JPG",
+    "author": "J. Patrick Fischer",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "original_date": "2009-08-24",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "taipei-zoo-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Taipei Zoo, Dec 2024 (1).jpg",
+    "author": "Ralff Nestor Nacor",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2024-12-14",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "taipei-zoo-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Pangolin Dome, Taipei Zoo, Dec 2024 (1).jpg",
+    "author": "Ralff Nestor Nacor",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2024-12-14",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "taipei-zoo-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Penguins at Taipei Zoo, Dec 2024.jpg",
+    "author": "Ralff Nestor Nacor",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2024-12-14",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "taipei-zoo-3.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Giant Panda House, Taipei Zoo, Dec 2024 (2).jpg",
+    "author": "Ralff Nestor Nacor",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2024-12-14",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "madame-tussauds-singapore-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Madame Tussauds Singapore facade 12.29.15.JPG",
+    "author": "PatTag2659",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2015-12-29",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "madame-tussauds-singapore-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Sentosa line Imbiah Lookout Station.jpg",
+    "author": "ScribblingGeek",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2023-04-29",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "madame-tussauds-singapore-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Singapore from Imbiah Lookout.JPG",
+    "author": "Terence Ong",
+    "license": "CC BY 2.5",
+    "license_url": "https://creativecommons.org/licenses/by/2.5",
+    "original_date": "2006-07",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "scenic-world-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Katoomba_(AU),_Scenic_World,_Scenic_Skyway_--_2019_--_1872.jpg",
+    "author": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2019-10-22",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "scenic-world-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Scenic_World_cable_car_IMG_5153.jpg",
+    "author": "Unyxium",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "original_date": "2024-09-07",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "scenic-world-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Katoomba_(AU),_Scenic_World,_Scenic_Walkway_--_2019_--_1961.jpg",
+    "author": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2019-10-22",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "phillip-island-penguin-parade-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Penguin_Parade_3.jpg",
+    "author": "Phillipislandtourism (usuario de Commons)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2015-12-05",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "phillip-island-penguin-parade-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Entrance_to_the_Phillip_Island_Penguin_Parade_building.jpg",
+    "author": "Alison Newman",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2025-10-10",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "phillip-island-penguin-parade-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Penguin_Parade.jpg",
+    "author": "Wildvik",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2016-03-30",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "phillip-island-penguin-parade-3.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:The_Nobbies_Phillip_Island_Nature_Parks.jpg",
+    "author": "urxx",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2017-07-02",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "international-antarctic-centre-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:International_Antarctic_Centre_01.JPG",
+    "author": "Superchilum",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2016-01-14",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "international-antarctic-centre-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:International_Antarctic_Centre_2025_1.jpg",
+    "author": "MapStaringEnthusiast (usuario de Commons)",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "original_date": "2025",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "international-antarctic-centre-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Hugglund_Antarctic_Center_Christchurch_New_Zealand.jpg",
+    "author": "amanderson2",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "original_date": "2015-06-24",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "international-antarctic-centre-3.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Vehicles_-_International_Antarctic_Centre_-_Christchurch,_NZ_-_DSC01471.jpg",
+    "author": "Daderot",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "original_date": "2024-10-18",
+    "changes": "redimensionada a 1200 px, JPG"
   }
 }

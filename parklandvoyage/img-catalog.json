@@ -21398,6 +21398,643 @@
    "uses": [
     "guia"
    ]
+  },
+  "cadbury-world-portada.jpg": {
+   "park": "cadbury-world",
+   "ride": null,
+   "shows": "Calle de acceso a Cadbury World en Bournville, con el cartel de bienvenida junto al edificio de ladrillo (2015)",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "cadbury-world-1.jpg": {
+   "park": "cadbury-world",
+   "ride": null,
+   "shows": "Zona exterior de Cadbury World con el área de juegos African Adventure y las carpas de la 4D Chocolate Adventure, vista desde arriba en un día de niebla (2015)",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "cadbury-world-2.jpg": {
+   "park": "cadbury-world",
+   "ride": null,
+   "shows": "Locomotora diésel con el rótulo Cadbury expuesta en el exterior de Cadbury World (2015)",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "cadbury-world-3.jpg": {
+   "park": "cadbury-world",
+   "ride": null,
+   "shows": "Panel explicativo «del grano de cacao a la tableta» en una sala de la visita de Cadbury World (2023)",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "oltremare-riccione-portada.jpg": {
+   "park": "oltremare-riccione",
+   "ride": null,
+   "shows": "Dos delfines saltando en la laguna de Oltremare, con las rocas artificiales del recinto al fondo (2022)",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "oltremare-riccione-1.jpg": {
+   "park": "oltremare-riccione",
+   "ride": null,
+   "shows": "Delfín en pleno salto sobre la laguna del delfinario de Oltremare, con las gradas al fondo (2022)",
+   "width": 1200,
+   "height": 1200,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "oltremare-riccione-2.jpg": {
+   "park": "oltremare-riccione",
+   "ride": null,
+   "shows": "Delfines asomando en el borde de la laguna del delfinario de Oltremare, con los entrenadores sobre las rocas (2008)",
+   "width": 1024,
+   "height": 768,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "jungle-island-portada.jpg": {
+   "park": "jungle-island",
+   "ride": null,
+   "shows": "Edificio principal de Jungle Island con su rótulo, visto desde el otro lado del canal en Watson Island, Miami (2015)",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "jungle-island-1.jpg": {
+   "park": "jungle-island",
+   "ride": null,
+   "shows": "Cartel de Jungle Island junto al camino de entrada, entre la vegetación del parque (2013)",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "jungle-island-2.jpg": {
+   "park": "jungle-island",
+   "ride": null,
+   "shows": "Flamencos en el estanque sombreado de un recinto de Jungle Island (2018)",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "jungle-island-3.jpg": {
+   "park": "jungle-island",
+   "ride": null,
+   "shows": "Guacamayos de varios colores posados en perchas entre palmeras en Jungle Island (2013)",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "zoo-negara-portada.jpg": {
+   "park": "zoo-negara",
+   "ride": null,
+   "shows": "Entrada de Zoo Negara con el rótulo y las esculturas de elefantes de malla dorada (2018)",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "zoo-negara-1.jpg": {
+   "park": "zoo-negara",
+   "ride": null,
+   "shows": "Panda gigante comiendo bambú en el Giant Panda Conservation Centre de Zoo Negara (2018)",
+   "width": 1200,
+   "height": 799,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "zoo-negara-2.jpg": {
+   "park": "zoo-negara",
+   "ride": null,
+   "shows": "Cigüeña de Storm (Ciconia stormi) junto a una pasarela de madera en Zoo Negara (2023)",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "zoo-negara-3.jpg": {
+   "park": "zoo-negara",
+   "ride": null,
+   "shows": "Lago y camino asfaltado dentro del recinto de Zoo Negara, con colinas calizas al fondo (2021)",
+   "width": 1200,
+   "height": 890,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "entopia-penang-portada.jpg": {
+   "park": "entopia-penang",
+   "ride": null,
+   "shows": "Vista aérea de los edificios de Entopia con sus cúpulas de cristal y el rótulo, desde la presa de Teluk Bahang (2024)",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "entopia-penang-1.jpg": {
+   "park": "entopia-penang",
+   "ride": null,
+   "shows": "Fachada exterior de Entopia by Penang Butterfly Farm, cubierta de paneles vegetales, junto a la rotonda de acceso (2017)",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "entopia-penang-2.jpg": {
+   "park": "entopia-penang",
+   "ride": null,
+   "shows": "Mariposa Idea leuconoe posada sobre una flor roja de hibisco en Entopia (2024)",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "entopia-penang-3.jpg": {
+   "park": "entopia-penang",
+   "ride": null,
+   "shows": "Mariposa Parthenos sylvia con alas abiertas sobre flores amarillas en Entopia (2024)",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "ramayana-water-park-portada.jpg": {
+   "park": "ramayana-water-park",
+   "ride": null,
+   "shows": "Vista aérea general del parque acuático con toboganes, río lento y las colinas de fondo (2016)",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "ramayana-water-park-1.jpg": {
+   "park": "ramayana-water-park",
+   "ride": null,
+   "shows": "Complejo de toboganes Aqua Coaster entre jardines (2016)",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "ramayana-water-park-2.jpg": {
+   "park": "ramayana-water-park",
+   "ride": null,
+   "shows": "Torre de toboganes de tubo en verde y rojo, Boomerango (2016)",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "ramayana-water-park-3.jpg": {
+   "park": "ramayana-water-park",
+   "ride": null,
+   "shows": "Río lento con roca decorativa y vegetación (2016)",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "chiang-mai-night-safari-portada.jpg": {
+   "park": "chiang-mai-night-safari",
+   "ride": null,
+   "shows": "Cebras junto a la carretera del safari nocturno, vistas desde el tranvía al anochecer (2019)",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "chiang-mai-night-safari-1.jpg": {
+   "park": "chiang-mai-night-safari",
+   "ride": null,
+   "shows": "Tigres, entre ellos un tigre blanco, en el recorrido nocturno (2019)",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "chiang-mai-night-safari-2.jpg": {
+   "park": "chiang-mai-night-safari",
+   "ride": null,
+   "shows": "Dos rinocerontes blancos iluminados de noche (2009)",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "chiang-mai-night-safari-3.jpg": {
+   "park": "chiang-mai-night-safari",
+   "ride": null,
+   "shows": "Ciervos alimentándose de noche en la zona Savanna Safari (2009)",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "shanghai-ocean-aquarium-portada.jpg": {
+   "park": "shanghai-ocean-aquarium",
+   "ride": null,
+   "shows": "Vista aérea del edificio del acuario, en Pudong, desde la Torre Perla Oriental (2023)",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "shanghai-ocean-aquarium-1.jpg": {
+   "park": "shanghai-ocean-aquarium",
+   "ride": null,
+   "shows": "Fachada del edificio del acuario desde la calle (2016)",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "shanghai-ocean-aquarium-2.jpg": {
+   "park": "shanghai-ocean-aquarium",
+   "ride": null,
+   "shows": "Tiburón nadando en el gran tanque del acuario (2009)",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "shanghai-ocean-aquarium-3.jpg": {
+   "park": "shanghai-ocean-aquarium",
+   "ride": null,
+   "shows": "Tiburón y rayas en el gran tanque del acuario (2009)",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "taipei-zoo-portada.jpg": {
+   "park": "taipei-zoo",
+   "ride": null,
+   "shows": "Entrada del zoo con el rótulo «Taipei Zoo» sobre muro de piedra y vegetación (2024)",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "taipei-zoo-1.jpg": {
+   "park": "taipei-zoo",
+   "ride": null,
+   "shows": "Pabellón de los pangolines, estructura de bambú de entrada (2024)",
+   "width": 1200,
+   "height": 904,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "taipei-zoo-2.jpg": {
+   "park": "taipei-zoo",
+   "ride": null,
+   "shows": "Pingüinos sobre las rocas de su recinto interior (2024)",
+   "width": 1200,
+   "height": 904,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "taipei-zoo-3.jpg": {
+   "park": "taipei-zoo",
+   "ride": null,
+   "shows": "Interior del pabellón del panda gigante con pancartas (2024)",
+   "width": 1200,
+   "height": 904,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "madame-tussauds-singapore-portada.jpg": {
+   "park": "madame-tussauds-singapore",
+   "ride": null,
+   "shows": "Fachada blanca del museo en Imbiah Lookout, Sentosa (2015)",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "madame-tussauds-singapore-1.jpg": {
+   "park": "madame-tussauds-singapore",
+   "ride": null,
+   "shows": "Cabina del teleférico saliendo de la estación Imbiah Lookout, Sentosa (2023)",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "madame-tussauds-singapore-2.jpg": {
+   "park": "madame-tussauds-singapore",
+   "ride": null,
+   "shows": "Horizonte de Singapur y puerto visto desde Imbiah Lookout (2006)",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "scenic-world-portada.jpg": {
+   "park": "scenic-world",
+   "ride": null,
+   "shows": "Cabina azul del Scenic Skyway sobre el bosque del valle Jamison con la estación al fondo, 2019",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "scenic-world-1.jpg": {
+   "park": "scenic-world",
+   "ride": null,
+   "shows": "Cabina amarilla y azul del Scenic Skyway colgando del cable, 2024",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "scenic-world-2.jpg": {
+   "park": "scenic-world",
+   "ride": null,
+   "shows": "Ruedas oxidadas de una antigua vagoneta minera entre helechos junto al Scenic Walkway, 2019",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "phillip-island-penguin-parade-portada.jpg": {
+   "park": "phillip-island-penguin-parade",
+   "ride": null,
+   "shows": "Pingüinos azules caminando en fila por la playa de noche durante la Penguin Parade, 2015",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "phillip-island-penguin-parade-1.jpg": {
+   "park": "phillip-island-penguin-parade",
+   "ride": null,
+   "shows": "Entrada metálica del nuevo edificio de visitantes de la Penguin Parade, 2025",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "phillip-island-penguin-parade-2.jpg": {
+   "park": "phillip-island-penguin-parade",
+   "ride": null,
+   "shows": "Grupo de pingüinos azules sobre arena y rocas en Phillip Island, 2016",
+   "width": 1200,
+   "height": 799,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "phillip-island-penguin-parade-3.jpg": {
+   "park": "phillip-island-penguin-parade",
+   "ride": null,
+   "shows": "Costa rocosa de The Nobbies al atardecer vista desde la pasarela, 2017",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "international-antarctic-centre-portada.jpg": {
+   "park": "international-antarctic-centre",
+   "ride": null,
+   "shows": "Fachada blanca del International Antarctic Centre con pingüinos pintados y el rótulo del centro, 2016",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "international-antarctic-centre-1.jpg": {
+   "park": "international-antarctic-centre",
+   "ride": null,
+   "shows": "Fachada curva del centro con su rótulo y una señal de cruce de pingüinos; un vehículo Hägglunds a la izquierda, 2025",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "international-antarctic-centre-2.jpg": {
+   "park": "international-antarctic-centre",
+   "ride": null,
+   "shows": "Vehículo oruga Hägglunds negro con helecho plateado frente a un hangar del programa antártico, 2015",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "international-antarctic-centre-3.jpg": {
+   "park": "international-antarctic-centre",
+   "ride": null,
+   "shows": "Dos vehículos oruga Hägglunds verdes junto a la entrada del centro, 2024",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
   }
  }
 }
