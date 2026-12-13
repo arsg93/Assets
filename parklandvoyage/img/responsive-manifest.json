@@ -6954,6 +6954,183 @@
         ]
       }
     },
+    "berjaya-times-square-theme-park-1.jpg": {
+      "sha256": "7fdc2c97018a0f56394c1485a943352c0e03aac8167d947d163327f5aabe6b1c",
+      "original_width": 1200,
+      "original_height": 903,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/berjaya-times-square-theme-park-1/7fdc2c97018a-w480.avif",
+            "width": 480,
+            "bytes": 21374
+          },
+          {
+            "file": "responsive/berjaya-times-square-theme-park-1/7fdc2c97018a-w768.avif",
+            "width": 768,
+            "bytes": 36999
+          },
+          {
+            "file": "responsive/berjaya-times-square-theme-park-1/7fdc2c97018a-w1200.avif",
+            "width": 1200,
+            "bytes": 63501
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/berjaya-times-square-theme-park-1/7fdc2c97018a-w480.webp",
+            "width": 480,
+            "bytes": 34532
+          },
+          {
+            "file": "responsive/berjaya-times-square-theme-park-1/7fdc2c97018a-w768.webp",
+            "width": 768,
+            "bytes": 67282
+          },
+          {
+            "file": "responsive/berjaya-times-square-theme-park-1/7fdc2c97018a-w1200.webp",
+            "width": 1200,
+            "bytes": 127370
+          }
+        ]
+      }
+    },
+    "berjaya-times-square-theme-park-2.jpg": {
+      "sha256": "5da9455208a1bfae6e2c06feaf756aa61ea48bc68e3cd47be4fcdd603d941d49",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/berjaya-times-square-theme-park-2/5da9455208a1-w480.avif",
+            "width": 480,
+            "bytes": 20522
+          },
+          {
+            "file": "responsive/berjaya-times-square-theme-park-2/5da9455208a1-w768.avif",
+            "width": 768,
+            "bytes": 36960
+          },
+          {
+            "file": "responsive/berjaya-times-square-theme-park-2/5da9455208a1-w1200.avif",
+            "width": 1200,
+            "bytes": 62100
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/berjaya-times-square-theme-park-2/5da9455208a1-w480.webp",
+            "width": 480,
+            "bytes": 33662
+          },
+          {
+            "file": "responsive/berjaya-times-square-theme-park-2/5da9455208a1-w768.webp",
+            "width": 768,
+            "bytes": 64372
+          },
+          {
+            "file": "responsive/berjaya-times-square-theme-park-2/5da9455208a1-w1200.webp",
+            "width": 1200,
+            "bytes": 116474
+          }
+        ]
+      }
+    },
+    "berjaya-times-square-theme-park-portada.jpg": {
+      "sha256": "1cef7367145cab727c58e9677376cae215d1d4d60024e6f78d2571f6d95f6ca5",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/berjaya-times-square-theme-park-portada/1cef7367145c-w480.avif",
+            "width": 480,
+            "bytes": 16209
+          },
+          {
+            "file": "responsive/berjaya-times-square-theme-park-portada/1cef7367145c-w768.avif",
+            "width": 768,
+            "bytes": 27240
+          },
+          {
+            "file": "responsive/berjaya-times-square-theme-park-portada/1cef7367145c-w1200.avif",
+            "width": 1200,
+            "bytes": 43146
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/berjaya-times-square-theme-park-portada/1cef7367145c-w480.webp",
+            "width": 480,
+            "bytes": 25592
+          },
+          {
+            "file": "responsive/berjaya-times-square-theme-park-portada/1cef7367145c-w768.webp",
+            "width": 768,
+            "bytes": 47692
+          },
+          {
+            "file": "responsive/berjaya-times-square-theme-park-portada/1cef7367145c-w1200.webp",
+            "width": 1200,
+            "bytes": 87138
+          }
+        ]
+      }
+    },
     "beto-carrero-world-extreme-show.jpg": {
       "sha256": "ef80c750ab4953b2958934e7ce0ecde8e75d8ccad8cb9978b43d23e70d67f8b4",
       "original_width": 1200,
@@ -23474,6 +23651,242 @@
         ]
       }
     },
+    "e-da-theme-park-1.jpg": {
+      "sha256": "44192e52c2be434cdc8f4ae2f5f12cc3f23f55b7f608318f9d9a344cf8996ffd",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/e-da-theme-park-1/44192e52c2be-w480.avif",
+            "width": 480,
+            "bytes": 27862
+          },
+          {
+            "file": "responsive/e-da-theme-park-1/44192e52c2be-w768.avif",
+            "width": 768,
+            "bytes": 58673
+          },
+          {
+            "file": "responsive/e-da-theme-park-1/44192e52c2be-w1200.avif",
+            "width": 1200,
+            "bytes": 125017
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/e-da-theme-park-1/44192e52c2be-w480.webp",
+            "width": 480,
+            "bytes": 42256
+          },
+          {
+            "file": "responsive/e-da-theme-park-1/44192e52c2be-w768.webp",
+            "width": 768,
+            "bytes": 93476
+          },
+          {
+            "file": "responsive/e-da-theme-park-1/44192e52c2be-w1200.webp",
+            "width": 1200,
+            "bytes": 207124
+          }
+        ]
+      }
+    },
+    "e-da-theme-park-2.jpg": {
+      "sha256": "53eb02387d0b8b003e1ac925810e8cc5318a0d7eb8d12513fff6767c0f5ec3c1",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/e-da-theme-park-2/53eb02387d0b-w480.avif",
+            "width": 480,
+            "bytes": 20028
+          },
+          {
+            "file": "responsive/e-da-theme-park-2/53eb02387d0b-w768.avif",
+            "width": 768,
+            "bytes": 39867
+          },
+          {
+            "file": "responsive/e-da-theme-park-2/53eb02387d0b-w1200.avif",
+            "width": 1200,
+            "bytes": 75584
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/e-da-theme-park-2/53eb02387d0b-w480.webp",
+            "width": 480,
+            "bytes": 33920
+          },
+          {
+            "file": "responsive/e-da-theme-park-2/53eb02387d0b-w768.webp",
+            "width": 768,
+            "bytes": 69254
+          },
+          {
+            "file": "responsive/e-da-theme-park-2/53eb02387d0b-w1200.webp",
+            "width": 1200,
+            "bytes": 133118
+          }
+        ]
+      }
+    },
+    "e-da-theme-park-3.jpg": {
+      "sha256": "d591dfecb28b69a373ce67ad2ac527a962f480afd7c39e2d0b5f14a5931c3a9b",
+      "original_width": 1200,
+      "original_height": 801,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/e-da-theme-park-3/d591dfecb28b-w480.avif",
+            "width": 480,
+            "bytes": 17243
+          },
+          {
+            "file": "responsive/e-da-theme-park-3/d591dfecb28b-w768.avif",
+            "width": 768,
+            "bytes": 37085
+          },
+          {
+            "file": "responsive/e-da-theme-park-3/d591dfecb28b-w1200.avif",
+            "width": 1200,
+            "bytes": 83014
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/e-da-theme-park-3/d591dfecb28b-w480.webp",
+            "width": 480,
+            "bytes": 27890
+          },
+          {
+            "file": "responsive/e-da-theme-park-3/d591dfecb28b-w768.webp",
+            "width": 768,
+            "bytes": 62870
+          },
+          {
+            "file": "responsive/e-da-theme-park-3/d591dfecb28b-w1200.webp",
+            "width": 1200,
+            "bytes": 138678
+          }
+        ]
+      }
+    },
+    "e-da-theme-park-portada.jpg": {
+      "sha256": "fad8fe71db65d1a93aaa1ee12ad0d223e44341b5f47fd7c0828d36237f5f0dad",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/e-da-theme-park-portada/fad8fe71db65-w480.avif",
+            "width": 480,
+            "bytes": 16927
+          },
+          {
+            "file": "responsive/e-da-theme-park-portada/fad8fe71db65-w768.avif",
+            "width": 768,
+            "bytes": 32899
+          },
+          {
+            "file": "responsive/e-da-theme-park-portada/fad8fe71db65-w1200.avif",
+            "width": 1200,
+            "bytes": 59061
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/e-da-theme-park-portada/fad8fe71db65-w480.webp",
+            "width": 480,
+            "bytes": 27288
+          },
+          {
+            "file": "responsive/e-da-theme-park-portada/fad8fe71db65-w768.webp",
+            "width": 768,
+            "bytes": 55534
+          },
+          {
+            "file": "responsive/e-da-theme-park-portada/fad8fe71db65-w1200.webp",
+            "width": 1200,
+            "bytes": 107040
+          }
+        ]
+      }
+    },
     "edinburgh-zoo-1.jpg": {
       "sha256": "2943fd119b54f35a10f6b5bd029a60bc644a39348d80bf85e04dd9f716e8afca",
       "original_width": 1200,
@@ -32678,6 +33091,242 @@
         ]
       }
     },
+    "happy-valley-beijing-1.jpg": {
+      "sha256": "a589663cae7bcb98fb0a1141b499e5abf6f342fce550ff230764021baf0148c4",
+      "original_width": 1200,
+      "original_height": 800,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/happy-valley-beijing-1/a589663cae7b-w480.avif",
+            "width": 480,
+            "bytes": 12089
+          },
+          {
+            "file": "responsive/happy-valley-beijing-1/a589663cae7b-w768.avif",
+            "width": 768,
+            "bytes": 24944
+          },
+          {
+            "file": "responsive/happy-valley-beijing-1/a589663cae7b-w1200.avif",
+            "width": 1200,
+            "bytes": 49726
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/happy-valley-beijing-1/a589663cae7b-w480.webp",
+            "width": 480,
+            "bytes": 20528
+          },
+          {
+            "file": "responsive/happy-valley-beijing-1/a589663cae7b-w768.webp",
+            "width": 768,
+            "bytes": 44236
+          },
+          {
+            "file": "responsive/happy-valley-beijing-1/a589663cae7b-w1200.webp",
+            "width": 1200,
+            "bytes": 89414
+          }
+        ]
+      }
+    },
+    "happy-valley-beijing-2.jpg": {
+      "sha256": "b308cb1d043ec620ebb7108df1bf8e39f5b528f3b70f9f96a98310234ae9fdfe",
+      "original_width": 1200,
+      "original_height": 800,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/happy-valley-beijing-2/b308cb1d043e-w480.avif",
+            "width": 480,
+            "bytes": 13088
+          },
+          {
+            "file": "responsive/happy-valley-beijing-2/b308cb1d043e-w768.avif",
+            "width": 768,
+            "bytes": 29025
+          },
+          {
+            "file": "responsive/happy-valley-beijing-2/b308cb1d043e-w1200.avif",
+            "width": 1200,
+            "bytes": 63538
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/happy-valley-beijing-2/b308cb1d043e-w480.webp",
+            "width": 480,
+            "bytes": 21162
+          },
+          {
+            "file": "responsive/happy-valley-beijing-2/b308cb1d043e-w768.webp",
+            "width": 768,
+            "bytes": 48138
+          },
+          {
+            "file": "responsive/happy-valley-beijing-2/b308cb1d043e-w1200.webp",
+            "width": 1200,
+            "bytes": 103520
+          }
+        ]
+      }
+    },
+    "happy-valley-beijing-3.jpg": {
+      "sha256": "7df43a7bd9d4efdaaf526aedf7377ca54d09103a32932c5591ac9e31c238bf8b",
+      "original_width": 1200,
+      "original_height": 800,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/happy-valley-beijing-3/7df43a7bd9d4-w480.avif",
+            "width": 480,
+            "bytes": 13881
+          },
+          {
+            "file": "responsive/happy-valley-beijing-3/7df43a7bd9d4-w768.avif",
+            "width": 768,
+            "bytes": 29123
+          },
+          {
+            "file": "responsive/happy-valley-beijing-3/7df43a7bd9d4-w1200.avif",
+            "width": 1200,
+            "bytes": 59646
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/happy-valley-beijing-3/7df43a7bd9d4-w480.webp",
+            "width": 480,
+            "bytes": 23686
+          },
+          {
+            "file": "responsive/happy-valley-beijing-3/7df43a7bd9d4-w768.webp",
+            "width": 768,
+            "bytes": 50180
+          },
+          {
+            "file": "responsive/happy-valley-beijing-3/7df43a7bd9d4-w1200.webp",
+            "width": 1200,
+            "bytes": 102388
+          }
+        ]
+      }
+    },
+    "happy-valley-beijing-portada.jpg": {
+      "sha256": "12adeee5cfc7f0763dde8f1525681778620d3f87cd839f82037fd4695a61299a",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/happy-valley-beijing-portada/12adeee5cfc7-w480.avif",
+            "width": 480,
+            "bytes": 15763
+          },
+          {
+            "file": "responsive/happy-valley-beijing-portada/12adeee5cfc7-w768.avif",
+            "width": 768,
+            "bytes": 34701
+          },
+          {
+            "file": "responsive/happy-valley-beijing-portada/12adeee5cfc7-w1200.avif",
+            "width": 1200,
+            "bytes": 73193
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/happy-valley-beijing-portada/12adeee5cfc7-w480.webp",
+            "width": 480,
+            "bytes": 23800
+          },
+          {
+            "file": "responsive/happy-valley-beijing-portada/12adeee5cfc7-w768.webp",
+            "width": 768,
+            "bytes": 53690
+          },
+          {
+            "file": "responsive/happy-valley-beijing-portada/12adeee5cfc7-w1200.webp",
+            "width": 1200,
+            "bytes": 116318
+          }
+        ]
+      }
+    },
     "haus-des-meeres-1.jpg": {
       "sha256": "f8cf95b76c3804214903d5d76d4ea4d4cbd8c4078ee6bfc4469ca04ce389ce9a",
       "original_width": 1200,
@@ -37630,6 +38279,183 @@
             "file": "responsive/jakarta-aquarium-portada/c5c7e525fc66-w1200.webp",
             "width": 1200,
             "bytes": 48584
+          }
+        ]
+      }
+    },
+    "janfusun-fancyworld-1.jpg": {
+      "sha256": "faa1a8bc866afa3c2a9313d26a71d4f9eef67a69275aca5a980ba6d0d2fa3c1b",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/janfusun-fancyworld-1/faa1a8bc866a-w480.avif",
+            "width": 480,
+            "bytes": 20996
+          },
+          {
+            "file": "responsive/janfusun-fancyworld-1/faa1a8bc866a-w768.avif",
+            "width": 768,
+            "bytes": 42013
+          },
+          {
+            "file": "responsive/janfusun-fancyworld-1/faa1a8bc866a-w1200.avif",
+            "width": 1200,
+            "bytes": 88601
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/janfusun-fancyworld-1/faa1a8bc866a-w480.webp",
+            "width": 480,
+            "bytes": 35070
+          },
+          {
+            "file": "responsive/janfusun-fancyworld-1/faa1a8bc866a-w768.webp",
+            "width": 768,
+            "bytes": 74734
+          },
+          {
+            "file": "responsive/janfusun-fancyworld-1/faa1a8bc866a-w1200.webp",
+            "width": 1200,
+            "bytes": 154286
+          }
+        ]
+      }
+    },
+    "janfusun-fancyworld-2.jpg": {
+      "sha256": "ad4c5c2af18c09cc599aff940b5f4d361f4f2a0a168e33aebb1ac21585f4a0da",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/janfusun-fancyworld-2/ad4c5c2af18c-w480.avif",
+            "width": 480,
+            "bytes": 16173
+          },
+          {
+            "file": "responsive/janfusun-fancyworld-2/ad4c5c2af18c-w768.avif",
+            "width": 768,
+            "bytes": 29182
+          },
+          {
+            "file": "responsive/janfusun-fancyworld-2/ad4c5c2af18c-w1200.avif",
+            "width": 1200,
+            "bytes": 51850
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/janfusun-fancyworld-2/ad4c5c2af18c-w480.webp",
+            "width": 480,
+            "bytes": 28440
+          },
+          {
+            "file": "responsive/janfusun-fancyworld-2/ad4c5c2af18c-w768.webp",
+            "width": 768,
+            "bytes": 54506
+          },
+          {
+            "file": "responsive/janfusun-fancyworld-2/ad4c5c2af18c-w1200.webp",
+            "width": 1200,
+            "bytes": 104738
+          }
+        ]
+      }
+    },
+    "janfusun-fancyworld-portada.jpg": {
+      "sha256": "57450d3921b32de7538a615eaca680e16303d01c0aee6f3a75c1313dd153fd36",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/janfusun-fancyworld-portada/57450d3921b3-w480.avif",
+            "width": 480,
+            "bytes": 17447
+          },
+          {
+            "file": "responsive/janfusun-fancyworld-portada/57450d3921b3-w768.avif",
+            "width": 768,
+            "bytes": 41635
+          },
+          {
+            "file": "responsive/janfusun-fancyworld-portada/57450d3921b3-w1200.avif",
+            "width": 1200,
+            "bytes": 94571
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/janfusun-fancyworld-portada/57450d3921b3-w480.webp",
+            "width": 480,
+            "bytes": 24394
+          },
+          {
+            "file": "responsive/janfusun-fancyworld-portada/57450d3921b3-w768.webp",
+            "width": 768,
+            "bytes": 59172
+          },
+          {
+            "file": "responsive/janfusun-fancyworld-portada/57450d3921b3-w1200.webp",
+            "width": 1200,
+            "bytes": 138188
           }
         ]
       }
@@ -51252,6 +52078,242 @@
         ]
       }
     },
+    "nickelodeon-universe-1.jpg": {
+      "sha256": "d1d225d312d639914dadcf6135ca50131aa07c4623011a50e897d4614561429f",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/nickelodeon-universe-1/d1d225d312d6-w480.avif",
+            "width": 480,
+            "bytes": 34374
+          },
+          {
+            "file": "responsive/nickelodeon-universe-1/d1d225d312d6-w768.avif",
+            "width": 768,
+            "bytes": 77316
+          },
+          {
+            "file": "responsive/nickelodeon-universe-1/d1d225d312d6-w1200.avif",
+            "width": 1200,
+            "bytes": 164189
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/nickelodeon-universe-1/d1d225d312d6-w480.webp",
+            "width": 480,
+            "bytes": 49580
+          },
+          {
+            "file": "responsive/nickelodeon-universe-1/d1d225d312d6-w768.webp",
+            "width": 768,
+            "bytes": 113020
+          },
+          {
+            "file": "responsive/nickelodeon-universe-1/d1d225d312d6-w1200.webp",
+            "width": 1200,
+            "bytes": 247120
+          }
+        ]
+      }
+    },
+    "nickelodeon-universe-2.jpg": {
+      "sha256": "96746e9cb758cc57d934590871518af1ff04f73206ce8eee3f4425898e1891da",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/nickelodeon-universe-2/96746e9cb758-w480.avif",
+            "width": 480,
+            "bytes": 27932
+          },
+          {
+            "file": "responsive/nickelodeon-universe-2/96746e9cb758-w768.avif",
+            "width": 768,
+            "bytes": 56905
+          },
+          {
+            "file": "responsive/nickelodeon-universe-2/96746e9cb758-w1200.avif",
+            "width": 1200,
+            "bytes": 115349
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/nickelodeon-universe-2/96746e9cb758-w480.webp",
+            "width": 480,
+            "bytes": 42050
+          },
+          {
+            "file": "responsive/nickelodeon-universe-2/96746e9cb758-w768.webp",
+            "width": 768,
+            "bytes": 88906
+          },
+          {
+            "file": "responsive/nickelodeon-universe-2/96746e9cb758-w1200.webp",
+            "width": 1200,
+            "bytes": 185080
+          }
+        ]
+      }
+    },
+    "nickelodeon-universe-3.jpg": {
+      "sha256": "725e8256df0869c7d87923e4bb7599aa490614f4ecc508e1abdab0cf9b841c86",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/nickelodeon-universe-3/725e8256df08-w480.avif",
+            "width": 480,
+            "bytes": 22780
+          },
+          {
+            "file": "responsive/nickelodeon-universe-3/725e8256df08-w768.avif",
+            "width": 768,
+            "bytes": 43719
+          },
+          {
+            "file": "responsive/nickelodeon-universe-3/725e8256df08-w1200.avif",
+            "width": 1200,
+            "bytes": 83792
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/nickelodeon-universe-3/725e8256df08-w480.webp",
+            "width": 480,
+            "bytes": 36506
+          },
+          {
+            "file": "responsive/nickelodeon-universe-3/725e8256df08-w768.webp",
+            "width": 768,
+            "bytes": 73312
+          },
+          {
+            "file": "responsive/nickelodeon-universe-3/725e8256df08-w1200.webp",
+            "width": 1200,
+            "bytes": 142694
+          }
+        ]
+      }
+    },
+    "nickelodeon-universe-portada.jpg": {
+      "sha256": "dbf76101dcd092947a0482319551425093c1e3c06533f6ff07ad3bad0fdc61e3",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/nickelodeon-universe-portada/dbf76101dcd0-w480.avif",
+            "width": 480,
+            "bytes": 33660
+          },
+          {
+            "file": "responsive/nickelodeon-universe-portada/dbf76101dcd0-w768.avif",
+            "width": 768,
+            "bytes": 74573
+          },
+          {
+            "file": "responsive/nickelodeon-universe-portada/dbf76101dcd0-w1200.avif",
+            "width": 1200,
+            "bytes": 158292
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/nickelodeon-universe-portada/dbf76101dcd0-w480.webp",
+            "width": 480,
+            "bytes": 45696
+          },
+          {
+            "file": "responsive/nickelodeon-universe-portada/dbf76101dcd0-w768.webp",
+            "width": 768,
+            "bytes": 105840
+          },
+          {
+            "file": "responsive/nickelodeon-universe-portada/dbf76101dcd0-w1200.webp",
+            "width": 1200,
+            "bytes": 229856
+          }
+        ]
+      }
+    },
     "night-safari-1.jpg": {
       "sha256": "98e0ecf5f8df10ec67ac34976ad71d9a8cb45450e9fc63f106ecce512afabc69",
       "original_width": 1200,
@@ -58151,6 +59213,183 @@
             "file": "responsive/plopsaland-3/5395f0e708bd-w1200.webp",
             "width": 1200,
             "bytes": 117702
+          }
+        ]
+      }
+    },
+    "plopsaland-deutschland-1.jpg": {
+      "sha256": "1f2769594a5a56b699c820c8704916509aabe12306b13469af4c4d99e467c355",
+      "original_width": 1200,
+      "original_height": 899,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/plopsaland-deutschland-1/1f2769594a5a-w480.avif",
+            "width": 480,
+            "bytes": 22231
+          },
+          {
+            "file": "responsive/plopsaland-deutschland-1/1f2769594a5a-w768.avif",
+            "width": 768,
+            "bytes": 51710
+          },
+          {
+            "file": "responsive/plopsaland-deutschland-1/1f2769594a5a-w1200.avif",
+            "width": 1200,
+            "bytes": 112749
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/plopsaland-deutschland-1/1f2769594a5a-w480.webp",
+            "width": 480,
+            "bytes": 34042
+          },
+          {
+            "file": "responsive/plopsaland-deutschland-1/1f2769594a5a-w768.webp",
+            "width": 768,
+            "bytes": 79158
+          },
+          {
+            "file": "responsive/plopsaland-deutschland-1/1f2769594a5a-w1200.webp",
+            "width": 1200,
+            "bytes": 172806
+          }
+        ]
+      }
+    },
+    "plopsaland-deutschland-2.jpg": {
+      "sha256": "564a3392b29fbc14cb4c37f1bf3bf84ee05c4abda181a37f751e4a33b8324be5",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/plopsaland-deutschland-2/564a3392b29f-w480.avif",
+            "width": 480,
+            "bytes": 15645
+          },
+          {
+            "file": "responsive/plopsaland-deutschland-2/564a3392b29f-w768.avif",
+            "width": 768,
+            "bytes": 39266
+          },
+          {
+            "file": "responsive/plopsaland-deutschland-2/564a3392b29f-w1200.avif",
+            "width": 1200,
+            "bytes": 94512
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/plopsaland-deutschland-2/564a3392b29f-w480.webp",
+            "width": 480,
+            "bytes": 27084
+          },
+          {
+            "file": "responsive/plopsaland-deutschland-2/564a3392b29f-w768.webp",
+            "width": 768,
+            "bytes": 67458
+          },
+          {
+            "file": "responsive/plopsaland-deutschland-2/564a3392b29f-w1200.webp",
+            "width": 1200,
+            "bytes": 156272
+          }
+        ]
+      }
+    },
+    "plopsaland-deutschland-portada.jpg": {
+      "sha256": "74f5047ac2102fb941cea686edf1cdaffd01af5b44983fd4aa1eaa944cfa5cf6",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/plopsaland-deutschland-portada/74f5047ac210-w480.avif",
+            "width": 480,
+            "bytes": 18311
+          },
+          {
+            "file": "responsive/plopsaland-deutschland-portada/74f5047ac210-w768.avif",
+            "width": 768,
+            "bytes": 44740
+          },
+          {
+            "file": "responsive/plopsaland-deutschland-portada/74f5047ac210-w1200.avif",
+            "width": 1200,
+            "bytes": 104984
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/plopsaland-deutschland-portada/74f5047ac210-w480.webp",
+            "width": 480,
+            "bytes": 29556
+          },
+          {
+            "file": "responsive/plopsaland-deutschland-portada/74f5047ac210-w768.webp",
+            "width": 768,
+            "bytes": 71852
+          },
+          {
+            "file": "responsive/plopsaland-deutschland-portada/74f5047ac210-w1200.webp",
+            "width": 1200,
+            "bytes": 170718
           }
         ]
       }
@@ -70777,6 +72016,242 @@
             "file": "responsive/singapore-zoo-portada/f7ba53a0f572-w1200.webp",
             "width": 1200,
             "bytes": 178922
+          }
+        ]
+      }
+    },
+    "six-flags-discovery-kingdom-1.jpg": {
+      "sha256": "2bcff67e9a0001d2b7ce9b425030d5443238c038b9f89c2f75b862fdb004186b",
+      "original_width": 1200,
+      "original_height": 798,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/six-flags-discovery-kingdom-1/2bcff67e9a00-w480.avif",
+            "width": 480,
+            "bytes": 21812
+          },
+          {
+            "file": "responsive/six-flags-discovery-kingdom-1/2bcff67e9a00-w768.avif",
+            "width": 768,
+            "bytes": 45438
+          },
+          {
+            "file": "responsive/six-flags-discovery-kingdom-1/2bcff67e9a00-w1200.avif",
+            "width": 1200,
+            "bytes": 91099
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/six-flags-discovery-kingdom-1/2bcff67e9a00-w480.webp",
+            "width": 480,
+            "bytes": 32756
+          },
+          {
+            "file": "responsive/six-flags-discovery-kingdom-1/2bcff67e9a00-w768.webp",
+            "width": 768,
+            "bytes": 70948
+          },
+          {
+            "file": "responsive/six-flags-discovery-kingdom-1/2bcff67e9a00-w1200.webp",
+            "width": 1200,
+            "bytes": 146202
+          }
+        ]
+      }
+    },
+    "six-flags-discovery-kingdom-2.jpg": {
+      "sha256": "ade9aaa8390792b85d96f7656df7749ff12f4bb27bb2c860d496f74ec055e986",
+      "original_width": 1200,
+      "original_height": 800,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/six-flags-discovery-kingdom-2/ade9aaa83907-w480.avif",
+            "width": 480,
+            "bytes": 19662
+          },
+          {
+            "file": "responsive/six-flags-discovery-kingdom-2/ade9aaa83907-w768.avif",
+            "width": 768,
+            "bytes": 41453
+          },
+          {
+            "file": "responsive/six-flags-discovery-kingdom-2/ade9aaa83907-w1200.avif",
+            "width": 1200,
+            "bytes": 87129
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/six-flags-discovery-kingdom-2/ade9aaa83907-w480.webp",
+            "width": 480,
+            "bytes": 30662
+          },
+          {
+            "file": "responsive/six-flags-discovery-kingdom-2/ade9aaa83907-w768.webp",
+            "width": 768,
+            "bytes": 64286
+          },
+          {
+            "file": "responsive/six-flags-discovery-kingdom-2/ade9aaa83907-w1200.webp",
+            "width": 1200,
+            "bytes": 137952
+          }
+        ]
+      }
+    },
+    "six-flags-discovery-kingdom-3.jpg": {
+      "sha256": "2ef0f154cab010fd279cd191d01198be4948b6f687c052cd17c9ed9eae4c5af1",
+      "original_width": 1200,
+      "original_height": 800,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/six-flags-discovery-kingdom-3/2ef0f154cab0-w480.avif",
+            "width": 480,
+            "bytes": 17559
+          },
+          {
+            "file": "responsive/six-flags-discovery-kingdom-3/2ef0f154cab0-w768.avif",
+            "width": 768,
+            "bytes": 37174
+          },
+          {
+            "file": "responsive/six-flags-discovery-kingdom-3/2ef0f154cab0-w1200.avif",
+            "width": 1200,
+            "bytes": 83616
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/six-flags-discovery-kingdom-3/2ef0f154cab0-w480.webp",
+            "width": 480,
+            "bytes": 26644
+          },
+          {
+            "file": "responsive/six-flags-discovery-kingdom-3/2ef0f154cab0-w768.webp",
+            "width": 768,
+            "bytes": 59440
+          },
+          {
+            "file": "responsive/six-flags-discovery-kingdom-3/2ef0f154cab0-w1200.webp",
+            "width": 1200,
+            "bytes": 130690
+          }
+        ]
+      }
+    },
+    "six-flags-discovery-kingdom-portada.jpg": {
+      "sha256": "3740888f98ed2601d0c0884c7027114a5666d8e0b14e32ede955655646574649",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/six-flags-discovery-kingdom-portada/3740888f98ed-w480.avif",
+            "width": 480,
+            "bytes": 16629
+          },
+          {
+            "file": "responsive/six-flags-discovery-kingdom-portada/3740888f98ed-w768.avif",
+            "width": 768,
+            "bytes": 36758
+          },
+          {
+            "file": "responsive/six-flags-discovery-kingdom-portada/3740888f98ed-w1200.avif",
+            "width": 1200,
+            "bytes": 80767
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/six-flags-discovery-kingdom-portada/3740888f98ed-w480.webp",
+            "width": 480,
+            "bytes": 26018
+          },
+          {
+            "file": "responsive/six-flags-discovery-kingdom-portada/3740888f98ed-w768.webp",
+            "width": 768,
+            "bytes": 58828
+          },
+          {
+            "file": "responsive/six-flags-discovery-kingdom-portada/3740888f98ed-w1200.webp",
+            "width": 1200,
+            "bytes": 131216
           }
         ]
       }
@@ -94071,6 +95546,242 @@
             "file": "responsive/wild-wild-wet-portada/5fdcecb20784-w1200.webp",
             "width": 1200,
             "bytes": 166426
+          }
+        ]
+      }
+    },
+    "window-of-china-1.jpg": {
+      "sha256": "8201e6a5fa5835a1613ca87e8cb8b4ce12208628bdca47eec3659274c9d5d641",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/window-of-china-1/8201e6a5fa58-w480.avif",
+            "width": 480,
+            "bytes": 23860
+          },
+          {
+            "file": "responsive/window-of-china-1/8201e6a5fa58-w768.avif",
+            "width": 768,
+            "bytes": 54369
+          },
+          {
+            "file": "responsive/window-of-china-1/8201e6a5fa58-w1200.avif",
+            "width": 1200,
+            "bytes": 117299
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/window-of-china-1/8201e6a5fa58-w480.webp",
+            "width": 480,
+            "bytes": 37816
+          },
+          {
+            "file": "responsive/window-of-china-1/8201e6a5fa58-w768.webp",
+            "width": 768,
+            "bytes": 90632
+          },
+          {
+            "file": "responsive/window-of-china-1/8201e6a5fa58-w1200.webp",
+            "width": 1200,
+            "bytes": 192272
+          }
+        ]
+      }
+    },
+    "window-of-china-2.jpg": {
+      "sha256": "c6050987ff6e45d123d7e68aa3b0671a2ea11a143a6a878d1aca789dc3b0535b",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/window-of-china-2/c6050987ff6e-w480.avif",
+            "width": 480,
+            "bytes": 34625
+          },
+          {
+            "file": "responsive/window-of-china-2/c6050987ff6e-w768.avif",
+            "width": 768,
+            "bytes": 87459
+          },
+          {
+            "file": "responsive/window-of-china-2/c6050987ff6e-w1200.avif",
+            "width": 1200,
+            "bytes": 208455
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/window-of-china-2/c6050987ff6e-w480.webp",
+            "width": 480,
+            "bytes": 50158
+          },
+          {
+            "file": "responsive/window-of-china-2/c6050987ff6e-w768.webp",
+            "width": 768,
+            "bytes": 123672
+          },
+          {
+            "file": "responsive/window-of-china-2/c6050987ff6e-w1200.webp",
+            "width": 1200,
+            "bytes": 300004
+          }
+        ]
+      }
+    },
+    "window-of-china-3.jpg": {
+      "sha256": "7d40fc6311d26c40fc903ede92869ea59b8577bf406e014a8b162ae033909e8c",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/window-of-china-3/7d40fc6311d2-w480.avif",
+            "width": 480,
+            "bytes": 43652
+          },
+          {
+            "file": "responsive/window-of-china-3/7d40fc6311d2-w768.avif",
+            "width": 768,
+            "bytes": 113516
+          },
+          {
+            "file": "responsive/window-of-china-3/7d40fc6311d2-w1200.avif",
+            "width": 1200,
+            "bytes": 274920
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/window-of-china-3/7d40fc6311d2-w480.webp",
+            "width": 480,
+            "bytes": 61946
+          },
+          {
+            "file": "responsive/window-of-china-3/7d40fc6311d2-w768.webp",
+            "width": 768,
+            "bytes": 157082
+          },
+          {
+            "file": "responsive/window-of-china-3/7d40fc6311d2-w1200.webp",
+            "width": 1200,
+            "bytes": 382410
+          }
+        ]
+      }
+    },
+    "window-of-china-portada.jpg": {
+      "sha256": "c46a8ddeb033d93fb6fdc0ecf785ce1a4b895d5953421ab9753cee2dac490cd0",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/window-of-china-portada/c46a8ddeb033-w480.avif",
+            "width": 480,
+            "bytes": 32231
+          },
+          {
+            "file": "responsive/window-of-china-portada/c46a8ddeb033-w768.avif",
+            "width": 768,
+            "bytes": 75887
+          },
+          {
+            "file": "responsive/window-of-china-portada/c46a8ddeb033-w1200.avif",
+            "width": 1200,
+            "bytes": 175779
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/window-of-china-portada/c46a8ddeb033-w480.webp",
+            "width": 480,
+            "bytes": 43746
+          },
+          {
+            "file": "responsive/window-of-china-portada/c46a8ddeb033-w768.webp",
+            "width": 768,
+            "bytes": 103516
+          },
+          {
+            "file": "responsive/window-of-china-portada/c46a8ddeb033-w1200.webp",
+            "width": 1200,
+            "bytes": 244676
           }
         ]
       }

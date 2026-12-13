@@ -22360,6 +22360,656 @@
    "uses": [
     "guia"
    ]
+  },
+  "nickelodeon-universe-portada.jpg": {
+   "park": "nickelodeon-universe",
+   "ride": null,
+   "shows": "Vista general de Nickelodeon Universe bajo la cubierta de cristal de American Dream, con el dirigible de Nickelodeon",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "nickelodeon-universe-1.jpg": {
+   "park": "nickelodeon-universe",
+   "ride": null,
+   "shows": "Nickelodeon Universe visto desde la entrada, con las montañas rusas y la zona central",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "nickelodeon-universe-2.jpg": {
+   "park": "nickelodeon-universe",
+   "ride": null,
+   "shows": "Entrada de la montaña rusa The Shredder",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "nickelodeon-universe-3.jpg": {
+   "park": "nickelodeon-universe",
+   "ride": null,
+   "shows": "Zona de las Tortugas Ninja junto a la vía de una montaña rusa",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "e-da-theme-park-portada.jpg": {
+   "park": "e-da-theme-park",
+   "ride": null,
+   "shows": "Zona griega de E-DA Theme Park, con la muralla del castillo y un circuito de agua",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "e-da-theme-park-1.jpg": {
+   "park": "e-da-theme-park",
+   "ride": null,
+   "shows": "Monorraíl del parque pasando bajo las vías de una montaña rusa",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "e-da-theme-park-2.jpg": {
+   "park": "e-da-theme-park",
+   "ride": null,
+   "shows": "Estatua del cíclope junto a la vía de una montaña rusa, con el aparcamiento de autocares detrás",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "e-da-theme-park-3.jpg": {
+   "park": "e-da-theme-park",
+   "ride": null,
+   "shows": "Complejo E-DA World de noche, con la noria iluminada y los edificios del centro comercial",
+   "width": 1200,
+   "height": 801,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "window-of-china-portada.jpg": {
+   "park": "window-of-china",
+   "ride": null,
+   "shows": "Vista del parque de miniaturas, con la maqueta del Memorial de Sun Yat-sen y visitantes",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "window-of-china-1.jpg": {
+   "park": "window-of-china",
+   "ride": null,
+   "shows": "Maqueta de la Ciudad Prohibida",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "window-of-china-2.jpg": {
+   "park": "window-of-china",
+   "ride": null,
+   "shows": "Maqueta del Edificio Presidencial de Taipéi",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "window-of-china-3.jpg": {
+   "park": "window-of-china",
+   "ride": null,
+   "shows": "Maqueta del jardín de la familia Lin",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "berjaya-times-square-theme-park-portada.jpg": {
+   "park": "berjaya-times-square-theme-park",
+   "ride": null,
+   "shows": "Interior del parque cubierto de Berjaya Times Square, con la montaña rusa sobre el atrio",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "berjaya-times-square-theme-park-1.jpg": {
+   "park": "berjaya-times-square-theme-park",
+   "ride": null,
+   "shows": "Subida de la montaña rusa entre las plantas del centro comercial",
+   "width": 1200,
+   "height": 903,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "berjaya-times-square-theme-park-2.jpg": {
+   "park": "berjaya-times-square-theme-park",
+   "ride": null,
+   "shows": "Estructura de la montaña rusa iluminada dentro del edificio",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "plopsaland-deutschland-portada.jpg": {
+   "park": "plopsaland-deutschland",
+   "ride": null,
+   "shows": "Fuente y arco dorado de la entrada de Plopsaland Deutschland, con la torre de caída al fondo",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "plopsaland-deutschland-1.jpg": {
+   "park": "plopsaland-deutschland",
+   "ride": null,
+   "shows": "Lago de Splash Battle con sus barcos y una montaña rusa al fondo",
+   "width": 1200,
+   "height": 899,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "plopsaland-deutschland-2.jpg": {
+   "park": "plopsaland-deutschland",
+   "ride": null,
+   "shows": "Plaza con el arco de entrada, la torre de caída y una montaña rusa al fondo",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "six-flags-discovery-kingdom-portada.jpg": {
+   "park": "six-flags-discovery-kingdom",
+   "ride": null,
+   "shows": "Subida y circuito de la montaña rusa Medusa, con otras montañas rusas al fondo",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "six-flags-discovery-kingdom-1.jpg": {
+   "park": "six-flags-discovery-kingdom",
+   "ride": null,
+   "shows": "Cartel y puertas de entrada de Discovery Kingdom",
+   "width": 1200,
+   "height": 798,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "six-flags-discovery-kingdom-2.jpg": {
+   "park": "six-flags-discovery-kingdom",
+   "ride": null,
+   "shows": "Montaña rusa Kong",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "six-flags-discovery-kingdom-3.jpg": {
+   "park": "six-flags-discovery-kingdom",
+   "ride": null,
+   "shows": "Arco de entrada de la zona DC Universe",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "happy-valley-beijing-portada.jpg": {
+   "park": "happy-valley-beijing",
+   "ride": null,
+   "shows": "Entrada de la zona Maya Perdido, con dos tótems a los lados",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "happy-valley-beijing-1.jpg": {
+   "park": "happy-valley-beijing",
+   "ride": null,
+   "shows": "Montaña rusa y cartel de 欢乐谷 en la plaza de entrada, en un día de lluvia",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "happy-valley-beijing-2.jpg": {
+   "park": "happy-valley-beijing",
+   "ride": null,
+   "shows": "Tren de la mina saliendo de un túnel de piedra",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "happy-valley-beijing-3.jpg": {
+   "park": "happy-valley-beijing",
+   "ride": null,
+   "shows": "Atracción Trojan Horse con el gran caballo de madera",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "janfusun-fancyworld-portada.jpg": {
+   "park": "janfusun-fancyworld",
+   "ride": null,
+   "shows": "Noria Sky Wheel de Janfusun Fancyworld con la plaza de entrada delante",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "janfusun-fancyworld-1.jpg": {
+   "park": "janfusun-fancyworld",
+   "ride": null,
+   "shows": "Montaña rusa Insane Speed",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "janfusun-fancyworld-2.jpg": {
+   "park": "janfusun-fancyworld",
+   "ride": null,
+   "shows": "Montaña rusa infantil KuKu Coaster vista desde arriba",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "luna-park-sydney-portada.jpg": {
+   "park": "luna-park-sydney",
+   "ride": null,
+   "shows": "Entrada de Luna Park Sydney con la gran cara sonriente iluminada al anochecer",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "luna-park-sydney-1.jpg": {
+   "park": "luna-park-sydney",
+   "ride": "Big Dipper",
+   "shows": "Montaña rusa Big Dipper delante de la zona Luna Land",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "luna-park-sydney-2.jpg": {
+   "park": "luna-park-sydney",
+   "ride": "Big Dipper",
+   "shows": "Entrada de Big Dipper al anochecer, 2023",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "luna-park-sydney-3.jpg": {
+   "park": "luna-park-sydney",
+   "ride": "Ferris Wheel",
+   "shows": "Noria de Luna Park Sydney iluminada de noche, con el Harbour Bridge al fondo",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "kidzania-cuicuilco-portada.jpg": {
+   "park": "kidzania-cuicuilco",
+   "ride": null,
+   "shows": "Avión de Aeroméxico en la entrada de KidZania Cuicuilco",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "kidzania-cuicuilco-1.jpg": {
+   "park": "kidzania-cuicuilco",
+   "ride": null,
+   "shows": "Puerta principal de KidZania en Plaza Cuicuilco, bajo las cubiertas de lona",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "kidzania-cuicuilco-2.jpg": {
+   "park": "kidzania-cuicuilco",
+   "ride": null,
+   "shows": "Gasolinera Pemex a escala dentro de KidZania Cuicuilco",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "kidzania-cuicuilco-3.jpg": {
+   "park": "kidzania-cuicuilco",
+   "ride": null,
+   "shows": "Academia de aviación de Aeroméxico dentro de KidZania Cuicuilco",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "vinpearl-safari-phu-quoc-portada.jpg": {
+   "park": "vinpearl-safari-phu-quoc",
+   "ride": null,
+   "shows": "Entrada de Vinpearl Safari Phu Quoc, con tejados de paja y figuras de animales",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "vinpearl-safari-phu-quoc-1.jpg": {
+   "park": "vinpearl-safari-phu-quoc",
+   "ride": null,
+   "shows": "Grupo de rinocerontes blancos en Vinpearl Safari Phu Quoc",
+   "width": 1200,
+   "height": 827,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "vinpearl-safari-phu-quoc-2.jpg": {
+   "park": "vinpearl-safari-phu-quoc",
+   "ride": null,
+   "shows": "Rinoceronte blanco en su recinto de Vinpearl Safari Phu Quoc",
+   "width": 1200,
+   "height": 765,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "vinpearl-safari-phu-quoc-3.jpg": {
+   "park": "vinpearl-safari-phu-quoc",
+   "ride": null,
+   "shows": "Flamencos en el lago de Vinpearl Safari Phu Quoc",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "legoland-korea-portada.jpg": {
+   "park": "legoland-korea",
+   "ride": null,
+   "shows": "Fachada del LEGOLAND Hotel, junto a la entrada de LEGOLAND Korea, en invierno",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "legoland-korea-1.jpg": {
+   "park": "legoland-korea",
+   "ride": null,
+   "shows": "Puerta principal de LEGOLAND Korea",
+   "width": 1200,
+   "height": 1200,
+   "orientation": "cuadrada",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "legoland-korea-2.jpg": {
+   "park": "legoland-korea",
+   "ride": null,
+   "shows": "Vista panorámica de LEGOLAND Korea Resort en Chuncheon",
+   "width": 1200,
+   "height": 384,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "dream-world-bangkok-portada.jpg": {
+   "park": "dream-world-bangkok",
+   "ride": null,
+   "shows": "Atracción Hurricane de Dream World, en Bangkok",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "dream-world-bangkok-1.jpg": {
+   "park": "dream-world-bangkok",
+   "ride": null,
+   "shows": "Lago de Dream World con fuente y barco de ruedas al atardecer",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sunway-lost-world-of-tambun-portada.jpg": {
+   "park": "sunway-lost-world-of-tambun",
+   "ride": null,
+   "shows": "Entrada principal del parque (foto antigua, 2009)",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sunway-lost-world-of-tambun-1.jpg": {
+   "park": "sunway-lost-world-of-tambun",
+   "ride": null,
+   "shows": "Tigres en Tiger Valley, en Sunway Lost World of Tambun",
+   "width": 1200,
+   "height": 526,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sunway-lost-world-of-tambun-2.jpg": {
+   "park": "sunway-lost-world-of-tambun",
+   "ride": null,
+   "shows": "Ipoh Street",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sunway-lost-world-of-tambun-3.jpg": {
+   "park": "sunway-lost-world-of-tambun",
+   "ride": null,
+   "shows": "Piscina de las aguas termales de Sunway Lost World of Tambun iluminada de noche",
+   "width": 1200,
+   "height": 1200,
+   "orientation": "cuadrada",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
   }
  }
 }
