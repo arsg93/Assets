@@ -23010,6 +23010,110 @@
    "uses": [
     "guia"
    ]
+  },
+  "warner-bros-world-abu-dhabi-portada.jpg": {
+   "park": "warner-bros-world-abu-dhabi",
+   "ride": null,
+   "shows": "Tienda dentro de Warner Bros. World Abu Dhabi, con la cúpula de colores y artículos de los Looney Tunes",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "yas-waterworld-portada.jpg": {
+   "park": "yas-waterworld",
+   "ride": null,
+   "shows": "Toboganes y rocas tematizadas de Yas Waterworld, en Abu Dabi",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "yas-waterworld-1.jpg": {
+   "park": "yas-waterworld",
+   "ride": null,
+   "shows": "Vista desde lo alto de los toboganes de Yas Waterworld, con Yas Island al fondo",
+   "width": 1200,
+   "height": 1200,
+   "orientation": "cuadrada",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "luna-park-melbourne-portada.jpg": {
+   "park": "luna-park-melbourne",
+   "ride": null,
+   "shows": "Entrada de Luna Park Melbourne con la cara de Mr Moon, en St Kilda",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "luna-park-melbourne-1.jpg": {
+   "park": "luna-park-melbourne",
+   "ride": null,
+   "shows": "Entrada de Luna Park Melbourne iluminada al anochecer",
+   "width": 1200,
+   "height": 693,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "luna-park-melbourne-2.jpg": {
+   "park": "luna-park-melbourne",
+   "ride": "Great Scenic Railway",
+   "shows": "Visitantes en la montaña rusa de madera Great Scenic Railway de Luna Park Melbourne",
+   "width": 1200,
+   "height": 797,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "escape-penang-portada.jpg": {
+   "park": "escape-penang",
+   "ride": null,
+   "shows": "Circuito de cuerdas y torres de madera de ESCAPE Penang, entre la selva de Teluk Bahang",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "escape-penang-1.jpg": {
+   "park": "escape-penang",
+   "ride": null,
+   "shows": "Rótulo «Adventure» a la entrada de ESCAPE Penang, en Teluk Bahang",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
   }
  }
 }

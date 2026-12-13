@@ -27014,6 +27014,124 @@
         ]
       }
     },
+    "escape-penang-1.jpg": {
+      "sha256": "7b80273190801324940884bda1a90d32ac889ddc9ddc452b6f09b486ade117dc",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/escape-penang-1/7b8027319080-w480.avif",
+            "width": 480,
+            "bytes": 19699
+          },
+          {
+            "file": "responsive/escape-penang-1/7b8027319080-w768.avif",
+            "width": 768,
+            "bytes": 46400
+          },
+          {
+            "file": "responsive/escape-penang-1/7b8027319080-w1200.avif",
+            "width": 1200,
+            "bytes": 105223
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/escape-penang-1/7b8027319080-w480.webp",
+            "width": 480,
+            "bytes": 29652
+          },
+          {
+            "file": "responsive/escape-penang-1/7b8027319080-w768.webp",
+            "width": 768,
+            "bytes": 71546
+          },
+          {
+            "file": "responsive/escape-penang-1/7b8027319080-w1200.webp",
+            "width": 1200,
+            "bytes": 162298
+          }
+        ]
+      }
+    },
+    "escape-penang-portada.jpg": {
+      "sha256": "acc97d2a7b2c260ce0c86c629a87cf11b65c1a96cba10245aed239ba0457926b",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/escape-penang-portada/acc97d2a7b2c-w480.avif",
+            "width": 480,
+            "bytes": 21295
+          },
+          {
+            "file": "responsive/escape-penang-portada/acc97d2a7b2c-w768.avif",
+            "width": 768,
+            "bytes": 48807
+          },
+          {
+            "file": "responsive/escape-penang-portada/acc97d2a7b2c-w1200.avif",
+            "width": 1200,
+            "bytes": 99370
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/escape-penang-portada/acc97d2a7b2c-w480.webp",
+            "width": 480,
+            "bytes": 32414
+          },
+          {
+            "file": "responsive/escape-penang-portada/acc97d2a7b2c-w768.webp",
+            "width": 768,
+            "bytes": 75458
+          },
+          {
+            "file": "responsive/escape-penang-portada/acc97d2a7b2c-w1200.webp",
+            "width": 1200,
+            "bytes": 159266
+          }
+        ]
+      }
+    },
     "espectaculos-puy-du-fou.jpg": {
       "sha256": "d8bf29c502b42ec66e50ae2befd57177be63c9a14a66ed2579965b39a2ce73bc",
       "original_width": 1600,
@@ -46941,6 +47059,183 @@
             "file": "responsive/lotte-world-portada/2afaf02c5c26-w1200.webp",
             "width": 1200,
             "bytes": 212412
+          }
+        ]
+      }
+    },
+    "luna-park-melbourne-1.jpg": {
+      "sha256": "989d153c1cf6eddfeec15196d94fedf8b113dcb2d302acf7cdde096e1c3ace70",
+      "original_width": 1200,
+      "original_height": 693,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/luna-park-melbourne-1/989d153c1cf6-w480.avif",
+            "width": 480,
+            "bytes": 8640
+          },
+          {
+            "file": "responsive/luna-park-melbourne-1/989d153c1cf6-w768.avif",
+            "width": 768,
+            "bytes": 17927
+          },
+          {
+            "file": "responsive/luna-park-melbourne-1/989d153c1cf6-w1200.avif",
+            "width": 1200,
+            "bytes": 37182
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/luna-park-melbourne-1/989d153c1cf6-w480.webp",
+            "width": 480,
+            "bytes": 15178
+          },
+          {
+            "file": "responsive/luna-park-melbourne-1/989d153c1cf6-w768.webp",
+            "width": 768,
+            "bytes": 33096
+          },
+          {
+            "file": "responsive/luna-park-melbourne-1/989d153c1cf6-w1200.webp",
+            "width": 1200,
+            "bytes": 69874
+          }
+        ]
+      }
+    },
+    "luna-park-melbourne-2.jpg": {
+      "sha256": "d9e193b5e7d68cbbbb3ed25d4b6b726a08e6fcd4b270cc87a81ec1acc54a40e4",
+      "original_width": 1200,
+      "original_height": 797,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/luna-park-melbourne-2/d9e193b5e7d6-w480.avif",
+            "width": 480,
+            "bytes": 8938
+          },
+          {
+            "file": "responsive/luna-park-melbourne-2/d9e193b5e7d6-w768.avif",
+            "width": 768,
+            "bytes": 16809
+          },
+          {
+            "file": "responsive/luna-park-melbourne-2/d9e193b5e7d6-w1200.avif",
+            "width": 1200,
+            "bytes": 31847
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/luna-park-melbourne-2/d9e193b5e7d6-w480.webp",
+            "width": 480,
+            "bytes": 15468
+          },
+          {
+            "file": "responsive/luna-park-melbourne-2/d9e193b5e7d6-w768.webp",
+            "width": 768,
+            "bytes": 30440
+          },
+          {
+            "file": "responsive/luna-park-melbourne-2/d9e193b5e7d6-w1200.webp",
+            "width": 1200,
+            "bytes": 59258
+          }
+        ]
+      }
+    },
+    "luna-park-melbourne-portada.jpg": {
+      "sha256": "8868cc93530a6de6617237cfab32c269a307d30a3b06c1d23f689d03a78405cb",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/luna-park-melbourne-portada/8868cc93530a-w480.avif",
+            "width": 480,
+            "bytes": 20380
+          },
+          {
+            "file": "responsive/luna-park-melbourne-portada/8868cc93530a-w768.avif",
+            "width": 768,
+            "bytes": 45794
+          },
+          {
+            "file": "responsive/luna-park-melbourne-portada/8868cc93530a-w1200.avif",
+            "width": 1200,
+            "bytes": 92351
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/luna-park-melbourne-portada/8868cc93530a-w480.webp",
+            "width": 480,
+            "bytes": 29932
+          },
+          {
+            "file": "responsive/luna-park-melbourne-portada/8868cc93530a-w768.webp",
+            "width": 768,
+            "bytes": 68642
+          },
+          {
+            "file": "responsive/luna-park-melbourne-portada/8868cc93530a-w1200.webp",
+            "width": 1200,
+            "bytes": 144964
           }
         ]
       }
@@ -94853,6 +95148,65 @@
         ]
       }
     },
+    "warner-bros-world-abu-dhabi-portada.jpg": {
+      "sha256": "049f496f3d1dbc8083126a571a1369e7abcabbf90a310c506bc8b745bf500ed7",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/warner-bros-world-abu-dhabi-portada/049f496f3d1d-w480.avif",
+            "width": 480,
+            "bytes": 16058
+          },
+          {
+            "file": "responsive/warner-bros-world-abu-dhabi-portada/049f496f3d1d-w768.avif",
+            "width": 768,
+            "bytes": 30148
+          },
+          {
+            "file": "responsive/warner-bros-world-abu-dhabi-portada/049f496f3d1d-w1200.avif",
+            "width": 1200,
+            "bytes": 53583
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/warner-bros-world-abu-dhabi-portada/049f496f3d1d-w480.webp",
+            "width": 480,
+            "bytes": 26446
+          },
+          {
+            "file": "responsive/warner-bros-world-abu-dhabi-portada/049f496f3d1d-w768.webp",
+            "width": 768,
+            "bytes": 53292
+          },
+          {
+            "file": "responsive/warner-bros-world-abu-dhabi-portada/049f496f3d1d-w1200.webp",
+            "width": 1200,
+            "bytes": 101538
+          }
+        ]
+      }
+    },
     "warwick-castle-1.jpg": {
       "sha256": "f32a98584ad19c8ed05b1ec5b88d49f7f2387bc684516baf08e12b97c1db0756",
       "original_width": 1200,
@@ -97788,6 +98142,124 @@
             "file": "responsive/xplor-riviera-maya/14597dc0b072-w1200.webp",
             "width": 1200,
             "bytes": 249842
+          }
+        ]
+      }
+    },
+    "yas-waterworld-1.jpg": {
+      "sha256": "b521d8e8e0689f9047fad853c61819daa302315ae93cd2db51ab4dc51cf0b3b2",
+      "original_width": 1200,
+      "original_height": 1200,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/yas-waterworld-1/b521d8e8e068-w480.avif",
+            "width": 480,
+            "bytes": 29283
+          },
+          {
+            "file": "responsive/yas-waterworld-1/b521d8e8e068-w768.avif",
+            "width": 768,
+            "bytes": 61073
+          },
+          {
+            "file": "responsive/yas-waterworld-1/b521d8e8e068-w1200.avif",
+            "width": 1200,
+            "bytes": 129576
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/yas-waterworld-1/b521d8e8e068-w480.webp",
+            "width": 480,
+            "bytes": 46384
+          },
+          {
+            "file": "responsive/yas-waterworld-1/b521d8e8e068-w768.webp",
+            "width": 768,
+            "bytes": 103022
+          },
+          {
+            "file": "responsive/yas-waterworld-1/b521d8e8e068-w1200.webp",
+            "width": 1200,
+            "bytes": 219248
+          }
+        ]
+      }
+    },
+    "yas-waterworld-portada.jpg": {
+      "sha256": "0327abd457c6aef02fd2f8f9570363cf6c2884d86eb70b33749c56503273d233",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/yas-waterworld-portada/0327abd457c6-w480.avif",
+            "width": 480,
+            "bytes": 28189
+          },
+          {
+            "file": "responsive/yas-waterworld-portada/0327abd457c6-w768.avif",
+            "width": 768,
+            "bytes": 61028
+          },
+          {
+            "file": "responsive/yas-waterworld-portada/0327abd457c6-w1200.avif",
+            "width": 1200,
+            "bytes": 121093
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/yas-waterworld-portada/0327abd457c6-w480.webp",
+            "width": 480,
+            "bytes": 38796
+          },
+          {
+            "file": "responsive/yas-waterworld-portada/0327abd457c6-w768.webp",
+            "width": 768,
+            "bytes": 86682
+          },
+          {
+            "file": "responsive/yas-waterworld-portada/0327abd457c6-w1200.webp",
+            "width": 1200,
+            "bytes": 183306
           }
         ]
       }

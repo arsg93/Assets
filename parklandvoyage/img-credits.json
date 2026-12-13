@@ -15415,5 +15415,69 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "original_date": "2010-10-18",
     "changes": "redimensionada a 1200 px, JPG"
+  },
+  "warner-bros-world-abu-dhabi-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Warner Bros. World Abu Dhabi 03.jpg",
+    "author": "Dasomm",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "original_date": "2022-09-12",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "yas-waterworld-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Yas Waterworld Abu Dhabi 2.jpg",
+    "author": "LittleOneM",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "original_date": "2015-08-02",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "yas-waterworld-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Yas Waterworld Abu Dhabi 3.jpg",
+    "author": "LittleOneM",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "original_date": "2015-08-02",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "luna-park-melbourne-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Melbourne_Luna_Park.jpg",
+    "author": "Donaldytong",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "original_date": "2007-08-25",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "luna-park-melbourne-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Melbourne_Luna_Park_at_Dusk.jpg",
+    "author": "Donaldytong",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "original_date": "2011-02-19",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "luna-park-melbourne-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Luna_Park_(4260509107).jpg",
+    "author": "Tom Reynolds",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "original_date": "2008-12-04 (page says Jan 2010)",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "escape-penang-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Cmglee_Penang_Escape_adventure_park.jpg",
+    "author": "Cmglee",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "original_date": "sin fecha en metadatos",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "escape-penang-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:ESCAPE_Adventureplay.jpg",
+    "author": "Chongkian",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2017-06-11",
+    "changes": "redimensionada a 1200 px, JPG"
   }
 }
