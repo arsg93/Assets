@@ -22035,6 +22035,331 @@
    "uses": [
     "guia"
    ]
+  },
+  "ripleys-aquarium-of-the-smokies-portada.jpg": {
+   "park": "ripleys-aquarium-of-the-smokies",
+   "ride": null,
+   "shows": "Edificio del Ripley's Aquarium of the Smokies en el centro de Gatlinburg, con las montañas detrás (2006)",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "ripleys-aquarium-of-the-smokies-1.jpg": {
+   "park": "ripleys-aquarium-of-the-smokies",
+   "ride": null,
+   "shows": "Tanque de arrecife con corales y peces tropicales en el Ripley's Aquarium of the Smokies",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "ripleys-aquarium-of-the-smokies-2.jpg": {
+   "park": "ripleys-aquarium-of-the-smokies",
+   "ride": null,
+   "shows": "Túnel submarino con cinta transportadora bajo el tanque de tiburones",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "taman-safari-bogor-portada.jpg": {
+   "park": "taman-safari-bogor",
+   "ride": null,
+   "shows": "Lago con barcas a pedales en forma de animal y el letrero de Taman Safari Indonesia, en Cisarua (Bogor)",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "taman-safari-bogor-1.jpg": {
+   "park": "taman-safari-bogor",
+   "ride": null,
+   "shows": "Postes indicadores hacia la isla del dragón de Komodo, los pingüinos, los reptiles y los espectáculos",
+   "width": 1200,
+   "height": 801,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "taman-safari-bogor-2.jpg": {
+   "park": "taman-safari-bogor",
+   "ride": null,
+   "shows": "Hipopótamo con la boca abierta asomando del agua",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "jakarta-aquarium-portada.jpg": {
+   "park": "jakarta-aquarium",
+   "ride": null,
+   "shows": "Gran tanque con bancos de peces y una raya en el Jakarta Aquarium (Neo Soho, 2018)",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "jakarta-aquarium-1.jpg": {
+   "park": "jakarta-aquarium",
+   "ride": null,
+   "shows": "Anémona y peces de arrecife en un tanque",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "jakarta-aquarium-2.jpg": {
+   "park": "jakarta-aquarium",
+   "ride": null,
+   "shows": "Medusas de manchas blancas (Phyllorhiza punctata)",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "jakarta-aquarium-3.jpg": {
+   "park": "jakarta-aquarium",
+   "ride": null,
+   "shows": "Medusas blancas en un tanque de fondo oscuro",
+   "width": 1200,
+   "height": 858,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "edo-wonderland-portada.jpg": {
+   "park": "edo-wonderland",
+   "ride": null,
+   "shows": "Puerta de entrada de Edo Wonderland Nikko Edomura, con muros de madera de estilo del periodo Edo",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "edo-wonderland-1.jpg": {
+   "park": "edo-wonderland",
+   "ride": null,
+   "shows": "Espectáculo en el teatro: una oiran con kimono rojo y un samurái con espada sobre un fondo de biombos dorados",
+   "width": 1200,
+   "height": 799,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "edo-wonderland-2.jpg": {
+   "park": "edo-wonderland",
+   "ride": null,
+   "shows": "Desfile teatral de la oiran con sus acompañantes en el escenario",
+   "width": 1200,
+   "height": 799,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "rainforest-wild-adventure-portada.jpg": {
+   "park": "rainforest-wild-adventure",
+   "ride": null,
+   "shows": "Entrada principal de la zona WEST, bajo una pared de roca con el rótulo Rainforest Wild ASIA (nombre anterior del parque)",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "tierpark-berlin-portada.jpg": {
+   "park": "tierpark-berlin",
+   "ride": null,
+   "shows": "Palacio de Friedrichsfelde con sus parterres de flores, dentro del Tierpark Berlin",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "tierpark-berlin-1.jpg": {
+   "park": "tierpark-berlin",
+   "ride": null,
+   "shows": "Entrada principal del Tierpark Berlin con el rótulo y el oso sobre la taquilla",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "tierpark-berlin-2.jpg": {
+   "park": "tierpark-berlin",
+   "ride": null,
+   "shows": "Jirafas de Rothschild (Giraffa camelopardalis rothschildi) junto a un árbol",
+   "width": 1200,
+   "height": 801,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "tierpark-berlin-3.jpg": {
+   "park": "tierpark-berlin",
+   "ride": null,
+   "shows": "Flamencos junto a un estanque en una pradera del Tierpark",
+   "width": 1200,
+   "height": 926,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "audubon-aquarium-portada.jpg": {
+   "park": "audubon-aquarium",
+   "ride": null,
+   "shows": "Edificio de cristal del Audubon Aquarium junto al Woldenberg Park y los rascacielos de Nueva Orleans",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "audubon-aquarium-1.jpg": {
+   "park": "audubon-aquarium",
+   "ride": null,
+   "shows": "Túnel submarino del Audubon Aquarium con visitantes",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "audubon-aquarium-2.jpg": {
+   "park": "audubon-aquarium",
+   "ride": null,
+   "shows": "Pingüinos africanos sobre las rocas de su recinto",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "audubon-aquarium-3.jpg": {
+   "park": "audubon-aquarium",
+   "ride": null,
+   "shows": "Tiburones y peces en el gran tanque del Golfo",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "lotte-world-aquarium-portada.jpg": {
+   "park": "lotte-world-aquarium",
+   "ride": null,
+   "shows": "Beluga nadando en el gran tanque del Lotte World Aquarium",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "lotte-world-aquarium-1.jpg": {
+   "park": "lotte-world-aquarium",
+   "ride": null,
+   "shows": "Tiburón bambú (Chiloscyllium plagiosum) y otros peces",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "lotte-world-aquarium-2.jpg": {
+   "park": "lotte-world-aquarium",
+   "ride": null,
+   "shows": "Beluga mirando de frente tras el cristal",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
   }
  }
 }
