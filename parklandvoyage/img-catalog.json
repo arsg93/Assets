@@ -23114,6 +23114,123 @@
    "uses": [
     "guia"
    ]
+  },
+  "seoul-land-portada.jpg": {
+   "park": "seoul-land",
+   "ride": null,
+   "shows": "Vista general de Seoul Land con sus montañas rusas y las montañas de Gwacheon al fondo",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "seoul-land-1.jpg": {
+   "park": "seoul-land",
+   "ride": null,
+   "shows": "Pista de trineos de nieve de Seoul Land en invierno",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "seoul-land-2.jpg": {
+   "park": "seoul-land",
+   "ride": null,
+   "shows": "Entrada principal de Seoul Land, con el rótulo «Korea's 1st Theme Park»",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "shanghai-wild-animal-park-portada.jpg": {
+   "park": "shanghai-wild-animal-park",
+   "ride": null,
+   "shows": "Puerta principal del Shanghai Wild Animal Park con farolillos rojos y visitantes",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "shanghai-wild-animal-park-1.jpg": {
+   "park": "shanghai-wild-animal-park",
+   "ride": null,
+   "shows": "Avestruces en su recinto del Shanghai Wild Animal Park",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "shanghai-wild-animal-park-2.jpg": {
+   "park": "shanghai-wild-animal-park",
+   "ride": null,
+   "shows": "Flamencos en el lago del Shanghai Wild Animal Park",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "lihpao-land-portada.jpg": {
+   "park": "lihpao-land",
+   "ride": null,
+   "shows": "Vista aérea de Lihpao Land con la piscina del parque acuático",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "lihpao-land-1.jpg": {
+   "park": "lihpao-land",
+   "ride": null,
+   "shows": "Noria Sky Dream de Lihpao Land iluminada de noche",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "lihpao-land-2.jpg": {
+   "park": "lihpao-land",
+   "ride": null,
+   "shows": "Lihpao Land a lo lejos, con la noria Sky Dream entre los campos de Houli",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
   }
  }
 }

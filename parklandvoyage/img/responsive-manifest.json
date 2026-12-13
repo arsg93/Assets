@@ -45717,6 +45717,183 @@
         ]
       }
     },
+    "lihpao-land-1.jpg": {
+      "sha256": "0689190252238b71eb66a27daa7af051ec41f396580287479355d041e2094240",
+      "original_width": 1200,
+      "original_height": 800,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/lihpao-land-1/068919025223-w480.avif",
+            "width": 480,
+            "bytes": 15447
+          },
+          {
+            "file": "responsive/lihpao-land-1/068919025223-w768.avif",
+            "width": 768,
+            "bytes": 30616
+          },
+          {
+            "file": "responsive/lihpao-land-1/068919025223-w1200.avif",
+            "width": 1200,
+            "bytes": 60468
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/lihpao-land-1/068919025223-w480.webp",
+            "width": 480,
+            "bytes": 23394
+          },
+          {
+            "file": "responsive/lihpao-land-1/068919025223-w768.webp",
+            "width": 768,
+            "bytes": 49768
+          },
+          {
+            "file": "responsive/lihpao-land-1/068919025223-w1200.webp",
+            "width": 1200,
+            "bytes": 103738
+          }
+        ]
+      }
+    },
+    "lihpao-land-2.jpg": {
+      "sha256": "00604425ee84711f7c52f109b46cf69176413e2ee3f96a07b352acee47ae3626",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/lihpao-land-2/00604425ee84-w480.avif",
+            "width": 480,
+            "bytes": 11304
+          },
+          {
+            "file": "responsive/lihpao-land-2/00604425ee84-w768.avif",
+            "width": 768,
+            "bytes": 31507
+          },
+          {
+            "file": "responsive/lihpao-land-2/00604425ee84-w1200.avif",
+            "width": 1200,
+            "bytes": 84277
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/lihpao-land-2/00604425ee84-w480.webp",
+            "width": 480,
+            "bytes": 19252
+          },
+          {
+            "file": "responsive/lihpao-land-2/00604425ee84-w768.webp",
+            "width": 768,
+            "bytes": 51206
+          },
+          {
+            "file": "responsive/lihpao-land-2/00604425ee84-w1200.webp",
+            "width": 1200,
+            "bytes": 128156
+          }
+        ]
+      }
+    },
+    "lihpao-land-portada.jpg": {
+      "sha256": "2c0f31ffdd4919b1781ee1e9dbdb0192bb51a218e68ee8f17a7775c76f9c6be6",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/lihpao-land-portada/2c0f31ffdd49-w480.avif",
+            "width": 480,
+            "bytes": 28369
+          },
+          {
+            "file": "responsive/lihpao-land-portada/2c0f31ffdd49-w768.avif",
+            "width": 768,
+            "bytes": 65729
+          },
+          {
+            "file": "responsive/lihpao-land-portada/2c0f31ffdd49-w1200.avif",
+            "width": 1200,
+            "bytes": 140627
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/lihpao-land-portada/2c0f31ffdd49-w480.webp",
+            "width": 480,
+            "bytes": 39610
+          },
+          {
+            "file": "responsive/lihpao-land-portada/2c0f31ffdd49-w768.webp",
+            "width": 768,
+            "bytes": 95010
+          },
+          {
+            "file": "responsive/lihpao-land-portada/2c0f31ffdd49-w1200.webp",
+            "width": 1200,
+            "bytes": 209548
+          }
+        ]
+      }
+    },
     "liseberg-1.jpg": {
       "sha256": "59b8656404cbfebcf5336a3d236c2f82a7e7645a505248f9a7485f38ab25ba62",
       "original_width": 1200,
@@ -70958,6 +71135,183 @@
         ]
       }
     },
+    "seoul-land-1.jpg": {
+      "sha256": "65de02daa569ce1ae2a3faff006bbb13603a6f2e688afc742fbdf491fcb1b4e6",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/seoul-land-1/65de02daa569-w480.avif",
+            "width": 480,
+            "bytes": 18939
+          },
+          {
+            "file": "responsive/seoul-land-1/65de02daa569-w768.avif",
+            "width": 768,
+            "bytes": 53834
+          },
+          {
+            "file": "responsive/seoul-land-1/65de02daa569-w1200.avif",
+            "width": 1200,
+            "bytes": 144868
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/seoul-land-1/65de02daa569-w480.webp",
+            "width": 480,
+            "bytes": 30610
+          },
+          {
+            "file": "responsive/seoul-land-1/65de02daa569-w768.webp",
+            "width": 768,
+            "bytes": 80420
+          },
+          {
+            "file": "responsive/seoul-land-1/65de02daa569-w1200.webp",
+            "width": 1200,
+            "bytes": 210536
+          }
+        ]
+      }
+    },
+    "seoul-land-2.jpg": {
+      "sha256": "3f281aa727e72bbd7b98b5a0620bc66f8b60555900fb9740242b10c23c830868",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/seoul-land-2/3f281aa727e7-w480.avif",
+            "width": 480,
+            "bytes": 15630
+          },
+          {
+            "file": "responsive/seoul-land-2/3f281aa727e7-w768.avif",
+            "width": 768,
+            "bytes": 41620
+          },
+          {
+            "file": "responsive/seoul-land-2/3f281aa727e7-w1200.avif",
+            "width": 1200,
+            "bytes": 107674
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/seoul-land-2/3f281aa727e7-w480.webp",
+            "width": 480,
+            "bytes": 24568
+          },
+          {
+            "file": "responsive/seoul-land-2/3f281aa727e7-w768.webp",
+            "width": 768,
+            "bytes": 62644
+          },
+          {
+            "file": "responsive/seoul-land-2/3f281aa727e7-w1200.webp",
+            "width": 1200,
+            "bytes": 159234
+          }
+        ]
+      }
+    },
+    "seoul-land-portada.jpg": {
+      "sha256": "85c202ae247444f4ea364b8f26ee73152cd4239dc62eac0daee7dc902e853417",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/seoul-land-portada/85c202ae2474-w480.avif",
+            "width": 480,
+            "bytes": 31926
+          },
+          {
+            "file": "responsive/seoul-land-portada/85c202ae2474-w768.avif",
+            "width": 768,
+            "bytes": 79161
+          },
+          {
+            "file": "responsive/seoul-land-portada/85c202ae2474-w1200.avif",
+            "width": 1200,
+            "bytes": 186711
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/seoul-land-portada/85c202ae2474-w480.webp",
+            "width": 480,
+            "bytes": 44076
+          },
+          {
+            "file": "responsive/seoul-land-portada/85c202ae2474-w768.webp",
+            "width": 768,
+            "bytes": 106906
+          },
+          {
+            "file": "responsive/seoul-land-portada/85c202ae2474-w1200.webp",
+            "width": 1200,
+            "bytes": 255062
+          }
+        ]
+      }
+    },
     "sfft-iron-rattler.jpg": {
       "sha256": "428eb11374b32b0132f708017372f0106754c0e34f70d3f07455163b6ad87980",
       "original_width": 800,
@@ -72193,6 +72547,183 @@
             "file": "responsive/shanghai-ocean-aquarium-portada/78c88e51c9f2-w1200.webp",
             "width": 1200,
             "bytes": 219316
+          }
+        ]
+      }
+    },
+    "shanghai-wild-animal-park-1.jpg": {
+      "sha256": "64f76b6a0a70c8cfa5e40c2be31a617e3ffb787d719e7918b183ec6ada3c6706",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/shanghai-wild-animal-park-1/64f76b6a0a70-w480.avif",
+            "width": 480,
+            "bytes": 32367
+          },
+          {
+            "file": "responsive/shanghai-wild-animal-park-1/64f76b6a0a70-w768.avif",
+            "width": 768,
+            "bytes": 80110
+          },
+          {
+            "file": "responsive/shanghai-wild-animal-park-1/64f76b6a0a70-w1200.avif",
+            "width": 1200,
+            "bytes": 185007
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/shanghai-wild-animal-park-1/64f76b6a0a70-w480.webp",
+            "width": 480,
+            "bytes": 45428
+          },
+          {
+            "file": "responsive/shanghai-wild-animal-park-1/64f76b6a0a70-w768.webp",
+            "width": 768,
+            "bytes": 111190
+          },
+          {
+            "file": "responsive/shanghai-wild-animal-park-1/64f76b6a0a70-w1200.webp",
+            "width": 1200,
+            "bytes": 263528
+          }
+        ]
+      }
+    },
+    "shanghai-wild-animal-park-2.jpg": {
+      "sha256": "70822dabfa4efa481b013716cb8a7fe924c2d5997f3e631b9747aa6ff81e519e",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/shanghai-wild-animal-park-2/70822dabfa4e-w480.avif",
+            "width": 480,
+            "bytes": 32395
+          },
+          {
+            "file": "responsive/shanghai-wild-animal-park-2/70822dabfa4e-w768.avif",
+            "width": 768,
+            "bytes": 66793
+          },
+          {
+            "file": "responsive/shanghai-wild-animal-park-2/70822dabfa4e-w1200.avif",
+            "width": 1200,
+            "bytes": 131485
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/shanghai-wild-animal-park-2/70822dabfa4e-w480.webp",
+            "width": 480,
+            "bytes": 49326
+          },
+          {
+            "file": "responsive/shanghai-wild-animal-park-2/70822dabfa4e-w768.webp",
+            "width": 768,
+            "bytes": 105004
+          },
+          {
+            "file": "responsive/shanghai-wild-animal-park-2/70822dabfa4e-w1200.webp",
+            "width": 1200,
+            "bytes": 205522
+          }
+        ]
+      }
+    },
+    "shanghai-wild-animal-park-portada.jpg": {
+      "sha256": "18ee7687d4b2fc9827639ce55b5205699fa20631ae01786fc8ffcf445de6c740",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/shanghai-wild-animal-park-portada/18ee7687d4b2-w480.avif",
+            "width": 480,
+            "bytes": 11233
+          },
+          {
+            "file": "responsive/shanghai-wild-animal-park-portada/18ee7687d4b2-w768.avif",
+            "width": 768,
+            "bytes": 26014
+          },
+          {
+            "file": "responsive/shanghai-wild-animal-park-portada/18ee7687d4b2-w1200.avif",
+            "width": 1200,
+            "bytes": 65273
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/shanghai-wild-animal-park-portada/18ee7687d4b2-w480.webp",
+            "width": 480,
+            "bytes": 20156
+          },
+          {
+            "file": "responsive/shanghai-wild-animal-park-portada/18ee7687d4b2-w768.webp",
+            "width": 768,
+            "bytes": 50610
+          },
+          {
+            "file": "responsive/shanghai-wild-animal-park-portada/18ee7687d4b2-w1200.webp",
+            "width": 1200,
+            "bytes": 126970
           }
         ]
       }

@@ -15479,5 +15479,77 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "original_date": "2017-06-11",
     "changes": "redimensionada a 1200 px, JPG"
+  },
+  "seoul-land-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:2015년_5월_5일_서울랜드_전경_DSC09925.jpg",
+    "author": "최광모",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "original_date": "2015-05-05",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "seoul-land-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:20241228_서울랜드_눈썰매장.jpg",
+    "author": "Striker9498",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "original_date": "2024-12-28",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "seoul-land-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:20241228_서울랜드_매표소_출입구.jpg",
+    "author": "Striker9498",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "original_date": "2024-12-28",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "shanghai-wild-animal-park-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Shanghai_Wild_Animal_Park_Main_Entrance.jpg",
+    "author": "周一楠",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "original_date": "2014-02-01",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "shanghai-wild-animal-park-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Shanghai_Wild_Animal_Park.JPG",
+    "author": "上海三五牌闹钟",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "original_date": "2012-04-28",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "shanghai-wild-animal-park-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Flamingo1310.JPG",
+    "author": "Emcc83",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "original_date": "2008-06-29",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "lihpao-land-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:View_of_Lihpao_Land.jpg",
+    "author": "Yuriy kosygin",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2017-04-29",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "lihpao-land-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:202604_Sky_Dream_in_Lihpao_Land_at_night.jpg",
+    "author": "Junyu-K",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2026-04-12",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "lihpao-land-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:View_of_Lihpao_Land_and_its_surroundings_01.jpg",
+    "author": "Tbatb",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2019-12-13",
+    "changes": "redimensionada a 1200 px, JPG"
   }
 }
