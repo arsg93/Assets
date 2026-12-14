@@ -545,6 +545,301 @@
         ]
       }
     },
+    "acuario-gijon-1.jpg": {
+      "sha256": "ebc1c50c0be6e278b4d8bb9d39411248fddcde2a69636ede1827a7f8e9f32c0b",
+      "original_width": 1200,
+      "original_height": 675,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/acuario-gijon-1/ebc1c50c0be6-w480.avif",
+            "width": 480,
+            "bytes": 23525
+          },
+          {
+            "file": "responsive/acuario-gijon-1/ebc1c50c0be6-w768.avif",
+            "width": 768,
+            "bytes": 52333
+          },
+          {
+            "file": "responsive/acuario-gijon-1/ebc1c50c0be6-w1200.avif",
+            "width": 1200,
+            "bytes": 113418
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/acuario-gijon-1/ebc1c50c0be6-w480.webp",
+            "width": 480,
+            "bytes": 33378
+          },
+          {
+            "file": "responsive/acuario-gijon-1/ebc1c50c0be6-w768.webp",
+            "width": 768,
+            "bytes": 77288
+          },
+          {
+            "file": "responsive/acuario-gijon-1/ebc1c50c0be6-w1200.webp",
+            "width": 1200,
+            "bytes": 173178
+          }
+        ]
+      }
+    },
+    "acuario-gijon-portada.jpg": {
+      "sha256": "e5e27dcfe74e54c20df8c531861529bcd97afc3eede9e43c420155d68e037f66",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/acuario-gijon-portada/e5e27dcfe74e-w480.avif",
+            "width": 480,
+            "bytes": 5212
+          },
+          {
+            "file": "responsive/acuario-gijon-portada/e5e27dcfe74e-w768.avif",
+            "width": 768,
+            "bytes": 10933
+          },
+          {
+            "file": "responsive/acuario-gijon-portada/e5e27dcfe74e-w1200.avif",
+            "width": 1200,
+            "bytes": 23465
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/acuario-gijon-portada/e5e27dcfe74e-w480.webp",
+            "width": 480,
+            "bytes": 11022
+          },
+          {
+            "file": "responsive/acuario-gijon-portada/e5e27dcfe74e-w768.webp",
+            "width": 768,
+            "bytes": 23838
+          },
+          {
+            "file": "responsive/acuario-gijon-portada/e5e27dcfe74e-w1200.webp",
+            "width": 1200,
+            "bytes": 53352
+          }
+        ]
+      }
+    },
+    "acuario-inbursa-1.jpg": {
+      "sha256": "4078ec2aaabd85591d59eb33dbb5b30d4ab0c6553a5695c0694c963675f38404",
+      "original_width": 1200,
+      "original_height": 800,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/acuario-inbursa-1/4078ec2aaabd-w480.avif",
+            "width": 480,
+            "bytes": 891
+          },
+          {
+            "file": "responsive/acuario-inbursa-1/4078ec2aaabd-w768.avif",
+            "width": 768,
+            "bytes": 1298
+          },
+          {
+            "file": "responsive/acuario-inbursa-1/4078ec2aaabd-w1200.avif",
+            "width": 1200,
+            "bytes": 2075
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/acuario-inbursa-1/4078ec2aaabd-w480.webp",
+            "width": 480,
+            "bytes": 2086
+          },
+          {
+            "file": "responsive/acuario-inbursa-1/4078ec2aaabd-w768.webp",
+            "width": 768,
+            "bytes": 4028
+          },
+          {
+            "file": "responsive/acuario-inbursa-1/4078ec2aaabd-w1200.webp",
+            "width": 1200,
+            "bytes": 8398
+          }
+        ]
+      }
+    },
+    "acuario-inbursa-2.jpg": {
+      "sha256": "f32f395d6f32f9fff82f0061709a651401c49721bb82389891ac15c1270a1cd5",
+      "original_width": 1200,
+      "original_height": 718,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/acuario-inbursa-2/f32f395d6f32-w480.avif",
+            "width": 480,
+            "bytes": 8648
+          },
+          {
+            "file": "responsive/acuario-inbursa-2/f32f395d6f32-w768.avif",
+            "width": 768,
+            "bytes": 16735
+          },
+          {
+            "file": "responsive/acuario-inbursa-2/f32f395d6f32-w1200.avif",
+            "width": 1200,
+            "bytes": 35395
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/acuario-inbursa-2/f32f395d6f32-w480.webp",
+            "width": 480,
+            "bytes": 16418
+          },
+          {
+            "file": "responsive/acuario-inbursa-2/f32f395d6f32-w768.webp",
+            "width": 768,
+            "bytes": 36212
+          },
+          {
+            "file": "responsive/acuario-inbursa-2/f32f395d6f32-w1200.webp",
+            "width": 1200,
+            "bytes": 80908
+          }
+        ]
+      }
+    },
+    "acuario-inbursa-portada.jpg": {
+      "sha256": "9d891c7b2be4573750a8b93e4750a18cb72d67399cbce2bbb2766e685b8843bf",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/acuario-inbursa-portada/9d891c7b2be4-w480.avif",
+            "width": 480,
+            "bytes": 10444
+          },
+          {
+            "file": "responsive/acuario-inbursa-portada/9d891c7b2be4-w768.avif",
+            "width": 768,
+            "bytes": 17282
+          },
+          {
+            "file": "responsive/acuario-inbursa-portada/9d891c7b2be4-w1200.avif",
+            "width": 1200,
+            "bytes": 27647
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/acuario-inbursa-portada/9d891c7b2be4-w480.webp",
+            "width": 480,
+            "bytes": 16862
+          },
+          {
+            "file": "responsive/acuario-inbursa-portada/9d891c7b2be4-w768.webp",
+            "width": 768,
+            "bytes": 30430
+          },
+          {
+            "file": "responsive/acuario-inbursa-portada/9d891c7b2be4-w1200.webp",
+            "width": 1200,
+            "bytes": 52066
+          }
+        ]
+      }
+    },
     "acuario-zaragoza-1.jpg": {
       "sha256": "77377172f77ff12e6093accc8e165b413bde7d14fecaedcc58d51e5535c6107e",
       "original_width": 1200,
@@ -2193,6 +2488,183 @@
             "file": "responsive/aqua-park-shinagawa-portada/85e3c7e1169e-w1200.webp",
             "width": 1200,
             "bytes": 147134
+          }
+        ]
+      }
+    },
+    "aquaboulevard-1.jpg": {
+      "sha256": "4077ba331bcb49866c20e80eca7fd41ec7ec28f2d16443be17d69af781d25c4c",
+      "original_width": 1200,
+      "original_height": 800,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/aquaboulevard-1/4077ba331bcb-w480.avif",
+            "width": 480,
+            "bytes": 11736
+          },
+          {
+            "file": "responsive/aquaboulevard-1/4077ba331bcb-w768.avif",
+            "width": 768,
+            "bytes": 30432
+          },
+          {
+            "file": "responsive/aquaboulevard-1/4077ba331bcb-w1200.avif",
+            "width": 1200,
+            "bytes": 78245
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/aquaboulevard-1/4077ba331bcb-w480.webp",
+            "width": 480,
+            "bytes": 20756
+          },
+          {
+            "file": "responsive/aquaboulevard-1/4077ba331bcb-w768.webp",
+            "width": 768,
+            "bytes": 54010
+          },
+          {
+            "file": "responsive/aquaboulevard-1/4077ba331bcb-w1200.webp",
+            "width": 1200,
+            "bytes": 130786
+          }
+        ]
+      }
+    },
+    "aquaboulevard-2.jpg": {
+      "sha256": "b2659841d93ddbb1eced0eb77c640b90037ec26b171fcea5c5979797a599a25b",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/aquaboulevard-2/b2659841d93d-w480.avif",
+            "width": 480,
+            "bytes": 15638
+          },
+          {
+            "file": "responsive/aquaboulevard-2/b2659841d93d-w768.avif",
+            "width": 768,
+            "bytes": 31678
+          },
+          {
+            "file": "responsive/aquaboulevard-2/b2659841d93d-w1200.avif",
+            "width": 1200,
+            "bytes": 67108
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/aquaboulevard-2/b2659841d93d-w480.webp",
+            "width": 480,
+            "bytes": 26146
+          },
+          {
+            "file": "responsive/aquaboulevard-2/b2659841d93d-w768.webp",
+            "width": 768,
+            "bytes": 56088
+          },
+          {
+            "file": "responsive/aquaboulevard-2/b2659841d93d-w1200.webp",
+            "width": 1200,
+            "bytes": 116540
+          }
+        ]
+      }
+    },
+    "aquaboulevard-portada.jpg": {
+      "sha256": "d6f30e9acd8661f314cbe7b7450974e2bf94b29cc7887d340b0e8a1135b97404",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/aquaboulevard-portada/d6f30e9acd86-w480.avif",
+            "width": 480,
+            "bytes": 11684
+          },
+          {
+            "file": "responsive/aquaboulevard-portada/d6f30e9acd86-w768.avif",
+            "width": 768,
+            "bytes": 23510
+          },
+          {
+            "file": "responsive/aquaboulevard-portada/d6f30e9acd86-w1200.avif",
+            "width": 1200,
+            "bytes": 48843
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/aquaboulevard-portada/d6f30e9acd86-w480.webp",
+            "width": 480,
+            "bytes": 20502
+          },
+          {
+            "file": "responsive/aquaboulevard-portada/d6f30e9acd86-w768.webp",
+            "width": 768,
+            "bytes": 44348
+          },
+          {
+            "file": "responsive/aquaboulevard-portada/d6f30e9acd86-w1200.webp",
+            "width": 1200,
+            "bytes": 97590
           }
         ]
       }
@@ -16335,6 +16807,360 @@
         ]
       }
     },
+    "coex-aquarium-1.jpg": {
+      "sha256": "38ad716a319ed77bd3a4cb09fcf71fbe7a73758905fc6b5edd6cab5413458dd1",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/coex-aquarium-1/38ad716a319e-w480.avif",
+            "width": 480,
+            "bytes": 30777
+          },
+          {
+            "file": "responsive/coex-aquarium-1/38ad716a319e-w768.avif",
+            "width": 768,
+            "bytes": 66791
+          },
+          {
+            "file": "responsive/coex-aquarium-1/38ad716a319e-w1200.avif",
+            "width": 1200,
+            "bytes": 139800
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/coex-aquarium-1/38ad716a319e-w480.webp",
+            "width": 480,
+            "bytes": 46250
+          },
+          {
+            "file": "responsive/coex-aquarium-1/38ad716a319e-w768.webp",
+            "width": 768,
+            "bytes": 102554
+          },
+          {
+            "file": "responsive/coex-aquarium-1/38ad716a319e-w1200.webp",
+            "width": 1200,
+            "bytes": 217054
+          }
+        ]
+      }
+    },
+    "coex-aquarium-2.jpg": {
+      "sha256": "a577ac961f877f08fa35a98eeab414980c68716aa8511bc4db85b36e3cd0e3fe",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/coex-aquarium-2/a577ac961f87-w480.avif",
+            "width": 480,
+            "bytes": 17959
+          },
+          {
+            "file": "responsive/coex-aquarium-2/a577ac961f87-w768.avif",
+            "width": 768,
+            "bytes": 34661
+          },
+          {
+            "file": "responsive/coex-aquarium-2/a577ac961f87-w1200.avif",
+            "width": 1200,
+            "bytes": 64711
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/coex-aquarium-2/a577ac961f87-w480.webp",
+            "width": 480,
+            "bytes": 31530
+          },
+          {
+            "file": "responsive/coex-aquarium-2/a577ac961f87-w768.webp",
+            "width": 768,
+            "bytes": 64950
+          },
+          {
+            "file": "responsive/coex-aquarium-2/a577ac961f87-w1200.webp",
+            "width": 1200,
+            "bytes": 122314
+          }
+        ]
+      }
+    },
+    "coex-aquarium-portada.jpg": {
+      "sha256": "a971b78aae7e443be357a4df730d384d6f4cb64863f16487936f425a37f9d008",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/coex-aquarium-portada/a971b78aae7e-w480.avif",
+            "width": 480,
+            "bytes": 10508
+          },
+          {
+            "file": "responsive/coex-aquarium-portada/a971b78aae7e-w768.avif",
+            "width": 768,
+            "bytes": 20293
+          },
+          {
+            "file": "responsive/coex-aquarium-portada/a971b78aae7e-w1200.avif",
+            "width": 1200,
+            "bytes": 37434
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/coex-aquarium-portada/a971b78aae7e-w480.webp",
+            "width": 480,
+            "bytes": 17748
+          },
+          {
+            "file": "responsive/coex-aquarium-portada/a971b78aae7e-w768.webp",
+            "width": 768,
+            "bytes": 35904
+          },
+          {
+            "file": "responsive/coex-aquarium-portada/a971b78aae7e-w1200.webp",
+            "width": 1200,
+            "bytes": 69346
+          }
+        ]
+      }
+    },
+    "columbia-pictures-aquaverse-1.jpg": {
+      "sha256": "75d4935ec6a80508775b4f0b3c307090b326ae012ab883e3483f51756d678a24",
+      "original_width": 1200,
+      "original_height": 800,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/columbia-pictures-aquaverse-1/75d4935ec6a8-w480.avif",
+            "width": 480,
+            "bytes": 19592
+          },
+          {
+            "file": "responsive/columbia-pictures-aquaverse-1/75d4935ec6a8-w768.avif",
+            "width": 768,
+            "bytes": 40470
+          },
+          {
+            "file": "responsive/columbia-pictures-aquaverse-1/75d4935ec6a8-w1200.avif",
+            "width": 1200,
+            "bytes": 85988
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/columbia-pictures-aquaverse-1/75d4935ec6a8-w480.webp",
+            "width": 480,
+            "bytes": 30646
+          },
+          {
+            "file": "responsive/columbia-pictures-aquaverse-1/75d4935ec6a8-w768.webp",
+            "width": 768,
+            "bytes": 68748
+          },
+          {
+            "file": "responsive/columbia-pictures-aquaverse-1/75d4935ec6a8-w1200.webp",
+            "width": 1200,
+            "bytes": 149918
+          }
+        ]
+      }
+    },
+    "columbia-pictures-aquaverse-2.jpg": {
+      "sha256": "12c49ea1d68d63ad2f02a08e5529b2c3bcdfebbe4d8885eef597e3ee8a6739e3",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/columbia-pictures-aquaverse-2/12c49ea1d68d-w480.avif",
+            "width": 480,
+            "bytes": 17681
+          },
+          {
+            "file": "responsive/columbia-pictures-aquaverse-2/12c49ea1d68d-w768.avif",
+            "width": 768,
+            "bytes": 37557
+          },
+          {
+            "file": "responsive/columbia-pictures-aquaverse-2/12c49ea1d68d-w1200.avif",
+            "width": 1200,
+            "bytes": 83248
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/columbia-pictures-aquaverse-2/12c49ea1d68d-w480.webp",
+            "width": 480,
+            "bytes": 31192
+          },
+          {
+            "file": "responsive/columbia-pictures-aquaverse-2/12c49ea1d68d-w768.webp",
+            "width": 768,
+            "bytes": 69116
+          },
+          {
+            "file": "responsive/columbia-pictures-aquaverse-2/12c49ea1d68d-w1200.webp",
+            "width": 1200,
+            "bytes": 149538
+          }
+        ]
+      }
+    },
+    "columbia-pictures-aquaverse-portada.jpg": {
+      "sha256": "bdd89b262bcda20ff898bb8e0766bd7684c385d2d4b0c613965919c6a3ef1e3a",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/columbia-pictures-aquaverse-portada/bdd89b262bcd-w480.avif",
+            "width": 480,
+            "bytes": 23506
+          },
+          {
+            "file": "responsive/columbia-pictures-aquaverse-portada/bdd89b262bcd-w768.avif",
+            "width": 768,
+            "bytes": 49307
+          },
+          {
+            "file": "responsive/columbia-pictures-aquaverse-portada/bdd89b262bcd-w1200.avif",
+            "width": 1200,
+            "bytes": 101541
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/columbia-pictures-aquaverse-portada/bdd89b262bcd-w480.webp",
+            "width": 480,
+            "bytes": 33318
+          },
+          {
+            "file": "responsive/columbia-pictures-aquaverse-portada/bdd89b262bcd-w768.webp",
+            "width": 768,
+            "bytes": 74300
+          },
+          {
+            "file": "responsive/columbia-pictures-aquaverse-portada/bdd89b262bcd-w1200.webp",
+            "width": 1200,
+            "bytes": 161972
+          }
+        ]
+      }
+    },
     "como-ir-portaventura-tren-1.jpg": {
       "sha256": "a5b7641c801f15123ffdd3e9f4b78a46452544835a71540efe15a70895cf056a",
       "original_width": 1536,
@@ -23946,6 +24772,183 @@
         ]
       }
     },
+    "dufan-ancol-1.jpg": {
+      "sha256": "72b5eb8594b37b634923541dc61d488d0e55d84231a3e00208db2dcadb99f6ce",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/dufan-ancol-1/72b5eb8594b3-w480.avif",
+            "width": 480,
+            "bytes": 11100
+          },
+          {
+            "file": "responsive/dufan-ancol-1/72b5eb8594b3-w768.avif",
+            "width": 768,
+            "bytes": 20208
+          },
+          {
+            "file": "responsive/dufan-ancol-1/72b5eb8594b3-w1200.avif",
+            "width": 1200,
+            "bytes": 38739
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/dufan-ancol-1/72b5eb8594b3-w480.webp",
+            "width": 480,
+            "bytes": 20720
+          },
+          {
+            "file": "responsive/dufan-ancol-1/72b5eb8594b3-w768.webp",
+            "width": 768,
+            "bytes": 40004
+          },
+          {
+            "file": "responsive/dufan-ancol-1/72b5eb8594b3-w1200.webp",
+            "width": 1200,
+            "bytes": 77620
+          }
+        ]
+      }
+    },
+    "dufan-ancol-2.jpg": {
+      "sha256": "551c1564cc266922e118e8d26102445fe9322ffc31a210cbad1461bdcab589fd",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/dufan-ancol-2/551c1564cc26-w480.avif",
+            "width": 480,
+            "bytes": 24800
+          },
+          {
+            "file": "responsive/dufan-ancol-2/551c1564cc26-w768.avif",
+            "width": 768,
+            "bytes": 47854
+          },
+          {
+            "file": "responsive/dufan-ancol-2/551c1564cc26-w1200.avif",
+            "width": 1200,
+            "bytes": 88238
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/dufan-ancol-2/551c1564cc26-w480.webp",
+            "width": 480,
+            "bytes": 37264
+          },
+          {
+            "file": "responsive/dufan-ancol-2/551c1564cc26-w768.webp",
+            "width": 768,
+            "bytes": 75610
+          },
+          {
+            "file": "responsive/dufan-ancol-2/551c1564cc26-w1200.webp",
+            "width": 1200,
+            "bytes": 145256
+          }
+        ]
+      }
+    },
+    "dufan-ancol-portada.jpg": {
+      "sha256": "e37f6d2c7c3d5e1146e52fb3b60df7123add410a6419dca69531327baeeff115",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/dufan-ancol-portada/e37f6d2c7c3d-w480.avif",
+            "width": 480,
+            "bytes": 4991
+          },
+          {
+            "file": "responsive/dufan-ancol-portada/e37f6d2c7c3d-w768.avif",
+            "width": 768,
+            "bytes": 12149
+          },
+          {
+            "file": "responsive/dufan-ancol-portada/e37f6d2c7c3d-w1200.avif",
+            "width": 1200,
+            "bytes": 28076
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/dufan-ancol-portada/e37f6d2c7c3d-w480.webp",
+            "width": 480,
+            "bytes": 8782
+          },
+          {
+            "file": "responsive/dufan-ancol-portada/e37f6d2c7c3d-w768.webp",
+            "width": 768,
+            "bytes": 21072
+          },
+          {
+            "file": "responsive/dufan-ancol-portada/e37f6d2c7c3d-w1200.webp",
+            "width": 1200,
+            "bytes": 49290
+          }
+        ]
+      }
+    },
     "e-da-theme-park-1.jpg": {
       "sha256": "44192e52c2be434cdc8f4ae2f5f12cc3f23f55b7f608318f9d9a344cf8996ffd",
       "original_width": 1200,
@@ -28489,6 +29492,124 @@
         ]
       }
     },
+    "farglory-ocean-park-1.jpg": {
+      "sha256": "890cc3bc9229936e164e6c87cb43b28005f389473be961e9ea781798554f92e2",
+      "original_width": 1200,
+      "original_height": 782,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/farglory-ocean-park-1/890cc3bc9229-w480.avif",
+            "width": 480,
+            "bytes": 15801
+          },
+          {
+            "file": "responsive/farglory-ocean-park-1/890cc3bc9229-w768.avif",
+            "width": 768,
+            "bytes": 33285
+          },
+          {
+            "file": "responsive/farglory-ocean-park-1/890cc3bc9229-w1200.avif",
+            "width": 1200,
+            "bytes": 90147
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/farglory-ocean-park-1/890cc3bc9229-w480.webp",
+            "width": 480,
+            "bytes": 26214
+          },
+          {
+            "file": "responsive/farglory-ocean-park-1/890cc3bc9229-w768.webp",
+            "width": 768,
+            "bytes": 58478
+          },
+          {
+            "file": "responsive/farglory-ocean-park-1/890cc3bc9229-w1200.webp",
+            "width": 1200,
+            "bytes": 160648
+          }
+        ]
+      }
+    },
+    "farglory-ocean-park-portada.jpg": {
+      "sha256": "c1c8135d10a2b5119f2c10824890b84183e9f0b0e4b411c07e1e7d6c48369312",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/farglory-ocean-park-portada/c1c8135d10a2-w480.avif",
+            "width": 480,
+            "bytes": 6513
+          },
+          {
+            "file": "responsive/farglory-ocean-park-portada/c1c8135d10a2-w768.avif",
+            "width": 768,
+            "bytes": 12944
+          },
+          {
+            "file": "responsive/farglory-ocean-park-portada/c1c8135d10a2-w1200.avif",
+            "width": 1200,
+            "bytes": 25879
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/farglory-ocean-park-portada/c1c8135d10a2-w480.webp",
+            "width": 480,
+            "bytes": 11626
+          },
+          {
+            "file": "responsive/farglory-ocean-park-portada/c1c8135d10a2-w768.webp",
+            "width": 768,
+            "bytes": 24972
+          },
+          {
+            "file": "responsive/farglory-ocean-park-portada/c1c8135d10a2-w1200.webp",
+            "width": 1200,
+            "bytes": 52066
+          }
+        ]
+      }
+    },
     "faunia-1.jpg": {
       "sha256": "de5c30afed158363e02287c142f45470514f6d03a19d606fc1f1c2b814ebcc29",
       "original_width": 1200,
@@ -28721,6 +29842,183 @@
             "file": "responsive/faunia-portada/c34b04e05381-w1200.webp",
             "width": 1200,
             "bytes": 126840
+          }
+        ]
+      }
+    },
+    "featherdale-1.jpg": {
+      "sha256": "f7696293bdab0bfdef9007bd151faa9b920e58207aa731202e430605fe7c3e47",
+      "original_width": 1200,
+      "original_height": 800,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/featherdale-1/f7696293bdab-w480.avif",
+            "width": 480,
+            "bytes": 7907
+          },
+          {
+            "file": "responsive/featherdale-1/f7696293bdab-w768.avif",
+            "width": 768,
+            "bytes": 15216
+          },
+          {
+            "file": "responsive/featherdale-1/f7696293bdab-w1200.avif",
+            "width": 1200,
+            "bytes": 32374
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/featherdale-1/f7696293bdab-w480.webp",
+            "width": 480,
+            "bytes": 15138
+          },
+          {
+            "file": "responsive/featherdale-1/f7696293bdab-w768.webp",
+            "width": 768,
+            "bytes": 30832
+          },
+          {
+            "file": "responsive/featherdale-1/f7696293bdab-w1200.webp",
+            "width": 1200,
+            "bytes": 63838
+          }
+        ]
+      }
+    },
+    "featherdale-2.jpg": {
+      "sha256": "b9f780f25dcab554dd9d9b09c6da74ac65053b83a984b9328e6dd092e7db0299",
+      "original_width": 1200,
+      "original_height": 800,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/featherdale-2/b9f780f25dca-w480.avif",
+            "width": 480,
+            "bytes": 27796
+          },
+          {
+            "file": "responsive/featherdale-2/b9f780f25dca-w768.avif",
+            "width": 768,
+            "bytes": 71428
+          },
+          {
+            "file": "responsive/featherdale-2/b9f780f25dca-w1200.avif",
+            "width": 1200,
+            "bytes": 163999
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/featherdale-2/b9f780f25dca-w480.webp",
+            "width": 480,
+            "bytes": 40952
+          },
+          {
+            "file": "responsive/featherdale-2/b9f780f25dca-w768.webp",
+            "width": 768,
+            "bytes": 104808
+          },
+          {
+            "file": "responsive/featherdale-2/b9f780f25dca-w1200.webp",
+            "width": 1200,
+            "bytes": 241440
+          }
+        ]
+      }
+    },
+    "featherdale-portada.jpg": {
+      "sha256": "60682d50e3a665059ef3afbc91249c4e7cd62251b23dbb67a819ba75dba07a50",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/featherdale-portada/60682d50e3a6-w480.avif",
+            "width": 480,
+            "bytes": 14484
+          },
+          {
+            "file": "responsive/featherdale-portada/60682d50e3a6-w768.avif",
+            "width": 768,
+            "bytes": 35381
+          },
+          {
+            "file": "responsive/featherdale-portada/60682d50e3a6-w1200.avif",
+            "width": 1200,
+            "bytes": 85145
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/featherdale-portada/60682d50e3a6-w480.webp",
+            "width": 480,
+            "bytes": 23742
+          },
+          {
+            "file": "responsive/featherdale-portada/60682d50e3a6-w768.webp",
+            "width": 768,
+            "bytes": 60388
+          },
+          {
+            "file": "responsive/featherdale-portada/60682d50e3a6-w1200.webp",
+            "width": 1200,
+            "bytes": 145672
           }
         ]
       }
@@ -33913,6 +35211,183 @@
             "file": "responsive/happy-valley-beijing-portada/12adeee5cfc7-w1200.webp",
             "width": 1200,
             "bytes": 116318
+          }
+        ]
+      }
+    },
+    "harbin-ice-and-snow-world-1.jpg": {
+      "sha256": "fd86f9ead0795b87055d827867e6346fae5eab98c75be7aecb7a349cd92d4eaa",
+      "original_width": 1200,
+      "original_height": 800,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/harbin-ice-and-snow-world-1/fd86f9ead079-w480.avif",
+            "width": 480,
+            "bytes": 12116
+          },
+          {
+            "file": "responsive/harbin-ice-and-snow-world-1/fd86f9ead079-w768.avif",
+            "width": 768,
+            "bytes": 23720
+          },
+          {
+            "file": "responsive/harbin-ice-and-snow-world-1/fd86f9ead079-w1200.avif",
+            "width": 1200,
+            "bytes": 46727
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/harbin-ice-and-snow-world-1/fd86f9ead079-w480.webp",
+            "width": 480,
+            "bytes": 18972
+          },
+          {
+            "file": "responsive/harbin-ice-and-snow-world-1/fd86f9ead079-w768.webp",
+            "width": 768,
+            "bytes": 39568
+          },
+          {
+            "file": "responsive/harbin-ice-and-snow-world-1/fd86f9ead079-w1200.webp",
+            "width": 1200,
+            "bytes": 80390
+          }
+        ]
+      }
+    },
+    "harbin-ice-and-snow-world-2.jpg": {
+      "sha256": "b4f8088567ffad0952920355762d04a1cb2d76b9a4f52ccfca77ca4d62c91f68",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/harbin-ice-and-snow-world-2/b4f8088567ff-w480.avif",
+            "width": 480,
+            "bytes": 15499
+          },
+          {
+            "file": "responsive/harbin-ice-and-snow-world-2/b4f8088567ff-w768.avif",
+            "width": 768,
+            "bytes": 28585
+          },
+          {
+            "file": "responsive/harbin-ice-and-snow-world-2/b4f8088567ff-w1200.avif",
+            "width": 1200,
+            "bytes": 52705
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/harbin-ice-and-snow-world-2/b4f8088567ff-w480.webp",
+            "width": 480,
+            "bytes": 25694
+          },
+          {
+            "file": "responsive/harbin-ice-and-snow-world-2/b4f8088567ff-w768.webp",
+            "width": 768,
+            "bytes": 51560
+          },
+          {
+            "file": "responsive/harbin-ice-and-snow-world-2/b4f8088567ff-w1200.webp",
+            "width": 1200,
+            "bytes": 104340
+          }
+        ]
+      }
+    },
+    "harbin-ice-and-snow-world-portada.jpg": {
+      "sha256": "fe6b2b720fdb894a40f81b645cfa34f953a5a0a59fec0b43f6205eb26aa03318",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/harbin-ice-and-snow-world-portada/fe6b2b720fdb-w480.avif",
+            "width": 480,
+            "bytes": 16398
+          },
+          {
+            "file": "responsive/harbin-ice-and-snow-world-portada/fe6b2b720fdb-w768.avif",
+            "width": 768,
+            "bytes": 33345
+          },
+          {
+            "file": "responsive/harbin-ice-and-snow-world-portada/fe6b2b720fdb-w1200.avif",
+            "width": 1200,
+            "bytes": 64352
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/harbin-ice-and-snow-world-portada/fe6b2b720fdb-w480.webp",
+            "width": 480,
+            "bytes": 24366
+          },
+          {
+            "file": "responsive/harbin-ice-and-snow-world-portada/fe6b2b720fdb-w768.webp",
+            "width": 768,
+            "bytes": 52458
+          },
+          {
+            "file": "responsive/harbin-ice-and-snow-world-portada/fe6b2b720fdb-w1200.webp",
+            "width": 1200,
+            "bytes": 105818
           }
         ]
       }
@@ -41292,6 +42767,183 @@
         ]
       }
     },
+    "khao-kheow-1.jpg": {
+      "sha256": "d6981c91f84112fbd91fcfb9d179f11d6f95aeed3ee3983213d66d766d8699b3",
+      "original_width": 1200,
+      "original_height": 675,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/khao-kheow-1/d6981c91f841-w480.avif",
+            "width": 480,
+            "bytes": 16757
+          },
+          {
+            "file": "responsive/khao-kheow-1/d6981c91f841-w768.avif",
+            "width": 768,
+            "bytes": 41959
+          },
+          {
+            "file": "responsive/khao-kheow-1/d6981c91f841-w1200.avif",
+            "width": 1200,
+            "bytes": 105320
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/khao-kheow-1/d6981c91f841-w480.webp",
+            "width": 480,
+            "bytes": 25898
+          },
+          {
+            "file": "responsive/khao-kheow-1/d6981c91f841-w768.webp",
+            "width": 768,
+            "bytes": 65774
+          },
+          {
+            "file": "responsive/khao-kheow-1/d6981c91f841-w1200.webp",
+            "width": 1200,
+            "bytes": 158092
+          }
+        ]
+      }
+    },
+    "khao-kheow-2.jpg": {
+      "sha256": "b6158514750f70d02cea1cf24be627ee87eea1ae1276f3147d9faa6b95e61f53",
+      "original_width": 1200,
+      "original_height": 793,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/khao-kheow-2/b6158514750f-w480.avif",
+            "width": 480,
+            "bytes": 14967
+          },
+          {
+            "file": "responsive/khao-kheow-2/b6158514750f-w768.avif",
+            "width": 768,
+            "bytes": 25264
+          },
+          {
+            "file": "responsive/khao-kheow-2/b6158514750f-w1200.avif",
+            "width": 1200,
+            "bytes": 42487
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/khao-kheow-2/b6158514750f-w480.webp",
+            "width": 480,
+            "bytes": 24888
+          },
+          {
+            "file": "responsive/khao-kheow-2/b6158514750f-w768.webp",
+            "width": 768,
+            "bytes": 45676
+          },
+          {
+            "file": "responsive/khao-kheow-2/b6158514750f-w1200.webp",
+            "width": 1200,
+            "bytes": 82698
+          }
+        ]
+      }
+    },
+    "khao-kheow-portada.jpg": {
+      "sha256": "a3348e3cf76e145b6bf7db2ba848402cd7bcab1db1d0f91c9b124cca1f312c7a",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/khao-kheow-portada/a3348e3cf76e-w480.avif",
+            "width": 480,
+            "bytes": 21240
+          },
+          {
+            "file": "responsive/khao-kheow-portada/a3348e3cf76e-w768.avif",
+            "width": 768,
+            "bytes": 43434
+          },
+          {
+            "file": "responsive/khao-kheow-portada/a3348e3cf76e-w1200.avif",
+            "width": 1200,
+            "bytes": 82080
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/khao-kheow-portada/a3348e3cf76e-w480.webp",
+            "width": 480,
+            "bytes": 33010
+          },
+          {
+            "file": "responsive/khao-kheow-portada/a3348e3cf76e-w768.webp",
+            "width": 768,
+            "bytes": 70592
+          },
+          {
+            "file": "responsive/khao-kheow-portada/a3348e3cf76e-w1200.webp",
+            "width": 1200,
+            "bytes": 141254
+          }
+        ]
+      }
+    },
     "kidzania-cuicuilco-1.jpg": {
       "sha256": "3bc4c8bf85e33f47f3d7392160f976ea20671272455b4925783e16efd10bd54f",
       "original_width": 1200,
@@ -42649,6 +44301,183 @@
         ]
       }
     },
+    "kobe-animal-kingdom-1.jpg": {
+      "sha256": "2e52c05ab7b37f8b6e396ac3827a82371b0b41fe7e80f249bb988bd74cf7e68d",
+      "original_width": 1200,
+      "original_height": 901,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/kobe-animal-kingdom-1/2e52c05ab7b3-w480.avif",
+            "width": 480,
+            "bytes": 21709
+          },
+          {
+            "file": "responsive/kobe-animal-kingdom-1/2e52c05ab7b3-w768.avif",
+            "width": 768,
+            "bytes": 36931
+          },
+          {
+            "file": "responsive/kobe-animal-kingdom-1/2e52c05ab7b3-w1200.avif",
+            "width": 1200,
+            "bytes": 61295
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/kobe-animal-kingdom-1/2e52c05ab7b3-w480.webp",
+            "width": 480,
+            "bytes": 34196
+          },
+          {
+            "file": "responsive/kobe-animal-kingdom-1/2e52c05ab7b3-w768.webp",
+            "width": 768,
+            "bytes": 63764
+          },
+          {
+            "file": "responsive/kobe-animal-kingdom-1/2e52c05ab7b3-w1200.webp",
+            "width": 1200,
+            "bytes": 113270
+          }
+        ]
+      }
+    },
+    "kobe-animal-kingdom-2.jpg": {
+      "sha256": "1abd02b4742d099712f0689460c2bce6f46f370033247ed928ca86d390f52d75",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/kobe-animal-kingdom-2/1abd02b4742d-w480.avif",
+            "width": 480,
+            "bytes": 10940
+          },
+          {
+            "file": "responsive/kobe-animal-kingdom-2/1abd02b4742d-w768.avif",
+            "width": 768,
+            "bytes": 18289
+          },
+          {
+            "file": "responsive/kobe-animal-kingdom-2/1abd02b4742d-w1200.avif",
+            "width": 1200,
+            "bytes": 32690
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/kobe-animal-kingdom-2/1abd02b4742d-w480.webp",
+            "width": 480,
+            "bytes": 20286
+          },
+          {
+            "file": "responsive/kobe-animal-kingdom-2/1abd02b4742d-w768.webp",
+            "width": 768,
+            "bytes": 37812
+          },
+          {
+            "file": "responsive/kobe-animal-kingdom-2/1abd02b4742d-w1200.webp",
+            "width": 1200,
+            "bytes": 70892
+          }
+        ]
+      }
+    },
+    "kobe-animal-kingdom-portada.jpg": {
+      "sha256": "db5991075ffbbf85d9f5b314ce30b91d08e6ea6e6421f6cba165311e9382f11d",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/kobe-animal-kingdom-portada/db5991075ffb-w480.avif",
+            "width": 480,
+            "bytes": 24619
+          },
+          {
+            "file": "responsive/kobe-animal-kingdom-portada/db5991075ffb-w768.avif",
+            "width": 768,
+            "bytes": 52140
+          },
+          {
+            "file": "responsive/kobe-animal-kingdom-portada/db5991075ffb-w1200.avif",
+            "width": 1200,
+            "bytes": 106064
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/kobe-animal-kingdom-portada/db5991075ffb-w480.webp",
+            "width": 480,
+            "bytes": 34896
+          },
+          {
+            "file": "responsive/kobe-animal-kingdom-portada/db5991075ffb-w768.webp",
+            "width": 768,
+            "bytes": 75996
+          },
+          {
+            "file": "responsive/kobe-animal-kingdom-portada/db5991075ffb-w1200.webp",
+            "width": 1200,
+            "bytes": 160072
+          }
+        ]
+      }
+    },
     "kyoto-aquarium-1.jpg": {
       "sha256": "0727076abac075eb4f16186af4c75a2d0f02344cb55b9770c03b9fa83a00821a",
       "original_width": 1200,
@@ -43117,6 +44946,65 @@
             "file": "responsive/la-mer-de-sable-portada/81e1599eab06-w1200.webp",
             "width": 1200,
             "bytes": 119308
+          }
+        ]
+      }
+    },
+    "lalandia-billund-portada.jpg": {
+      "sha256": "3b0f0b09b32ef42024a6da4e517cf579e53b6443b6653662721430546a79aecd",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/lalandia-billund-portada/3b0f0b09b32e-w480.avif",
+            "width": 480,
+            "bytes": 5766
+          },
+          {
+            "file": "responsive/lalandia-billund-portada/3b0f0b09b32e-w768.avif",
+            "width": 768,
+            "bytes": 14580
+          },
+          {
+            "file": "responsive/lalandia-billund-portada/3b0f0b09b32e-w1200.avif",
+            "width": 1200,
+            "bytes": 33678
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/lalandia-billund-portada/3b0f0b09b32e-w480.webp",
+            "width": 480,
+            "bytes": 11948
+          },
+          {
+            "file": "responsive/lalandia-billund-portada/3b0f0b09b32e-w768.webp",
+            "width": 768,
+            "bytes": 30530
+          },
+          {
+            "file": "responsive/lalandia-billund-portada/3b0f0b09b32e-w1200.webp",
+            "width": 1200,
+            "bytes": 69448
           }
         ]
       }
@@ -49773,6 +51661,183 @@
             "file": "responsive/main-street-magic-kingdom-castillo/b89331211db9-w1200.webp",
             "width": 1200,
             "bytes": 105688
+          }
+        ]
+      }
+    },
+    "manila-ocean-park-1.jpg": {
+      "sha256": "495a8ed2fca69521e6fa5bde9286badb980043da7bb7b1418927066a80999a33",
+      "original_width": 1200,
+      "original_height": 675,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/manila-ocean-park-1/495a8ed2fca6-w480.avif",
+            "width": 480,
+            "bytes": 6458
+          },
+          {
+            "file": "responsive/manila-ocean-park-1/495a8ed2fca6-w768.avif",
+            "width": 768,
+            "bytes": 10313
+          },
+          {
+            "file": "responsive/manila-ocean-park-1/495a8ed2fca6-w1200.avif",
+            "width": 1200,
+            "bytes": 16169
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/manila-ocean-park-1/495a8ed2fca6-w480.webp",
+            "width": 480,
+            "bytes": 10534
+          },
+          {
+            "file": "responsive/manila-ocean-park-1/495a8ed2fca6-w768.webp",
+            "width": 768,
+            "bytes": 18282
+          },
+          {
+            "file": "responsive/manila-ocean-park-1/495a8ed2fca6-w1200.webp",
+            "width": 1200,
+            "bytes": 31764
+          }
+        ]
+      }
+    },
+    "manila-ocean-park-2.jpg": {
+      "sha256": "1785d3738c586bc56557fea982f61c6e2587b22d1245641b64ab510107e74602",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/manila-ocean-park-2/1785d3738c58-w480.avif",
+            "width": 480,
+            "bytes": 19416
+          },
+          {
+            "file": "responsive/manila-ocean-park-2/1785d3738c58-w768.avif",
+            "width": 768,
+            "bytes": 32660
+          },
+          {
+            "file": "responsive/manila-ocean-park-2/1785d3738c58-w1200.avif",
+            "width": 1200,
+            "bytes": 55103
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/manila-ocean-park-2/1785d3738c58-w480.webp",
+            "width": 480,
+            "bytes": 32350
+          },
+          {
+            "file": "responsive/manila-ocean-park-2/1785d3738c58-w768.webp",
+            "width": 768,
+            "bytes": 59088
+          },
+          {
+            "file": "responsive/manila-ocean-park-2/1785d3738c58-w1200.webp",
+            "width": 1200,
+            "bytes": 105162
+          }
+        ]
+      }
+    },
+    "manila-ocean-park-portada.jpg": {
+      "sha256": "85bc7a183f76f4b0f6c20e713b1078d33b07c71d631dcd1f897cedf9d3f2e187",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/manila-ocean-park-portada/85bc7a183f76-w480.avif",
+            "width": 480,
+            "bytes": 8682
+          },
+          {
+            "file": "responsive/manila-ocean-park-portada/85bc7a183f76-w768.avif",
+            "width": 768,
+            "bytes": 17014
+          },
+          {
+            "file": "responsive/manila-ocean-park-portada/85bc7a183f76-w1200.avif",
+            "width": 1200,
+            "bytes": 32404
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/manila-ocean-park-portada/85bc7a183f76-w480.webp",
+            "width": 480,
+            "bytes": 15002
+          },
+          {
+            "file": "responsive/manila-ocean-park-portada/85bc7a183f76-w768.webp",
+            "width": 768,
+            "bytes": 31260
+          },
+          {
+            "file": "responsive/manila-ocean-park-portada/85bc7a183f76-w1200.webp",
+            "width": 1200,
+            "bytes": 62880
           }
         ]
       }
@@ -75619,6 +77684,124 @@
         ]
       }
     },
+    "six-flags-qiddiya-1.jpg": {
+      "sha256": "2560c9773cad1aa617c4fb20f564b11552e2fdb2808b281b6a56df519ea46a51",
+      "original_width": 1200,
+      "original_height": 800,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/six-flags-qiddiya-1/2560c9773cad-w480.avif",
+            "width": 480,
+            "bytes": 11161
+          },
+          {
+            "file": "responsive/six-flags-qiddiya-1/2560c9773cad-w768.avif",
+            "width": 768,
+            "bytes": 21791
+          },
+          {
+            "file": "responsive/six-flags-qiddiya-1/2560c9773cad-w1200.avif",
+            "width": 1200,
+            "bytes": 43644
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/six-flags-qiddiya-1/2560c9773cad-w480.webp",
+            "width": 480,
+            "bytes": 20422
+          },
+          {
+            "file": "responsive/six-flags-qiddiya-1/2560c9773cad-w768.webp",
+            "width": 768,
+            "bytes": 41738
+          },
+          {
+            "file": "responsive/six-flags-qiddiya-1/2560c9773cad-w1200.webp",
+            "width": 1200,
+            "bytes": 83802
+          }
+        ]
+      }
+    },
+    "six-flags-qiddiya-2.jpg": {
+      "sha256": "5624b822c7600f6abf2ccfec548585cf97917913e4b911795e91906329ffd2ae",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/six-flags-qiddiya-2/5624b822c760-w480.avif",
+            "width": 480,
+            "bytes": 9412
+          },
+          {
+            "file": "responsive/six-flags-qiddiya-2/5624b822c760-w768.avif",
+            "width": 768,
+            "bytes": 21271
+          },
+          {
+            "file": "responsive/six-flags-qiddiya-2/5624b822c760-w1200.avif",
+            "width": 1200,
+            "bytes": 46915
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/six-flags-qiddiya-2/5624b822c760-w480.webp",
+            "width": 480,
+            "bytes": 16828
+          },
+          {
+            "file": "responsive/six-flags-qiddiya-2/5624b822c760-w768.webp",
+            "width": 768,
+            "bytes": 37892
+          },
+          {
+            "file": "responsive/six-flags-qiddiya-2/5624b822c760-w1200.webp",
+            "width": 1200,
+            "bytes": 83338
+          }
+        ]
+      }
+    },
     "six-flags-qiddiya-falcons-flight-1.jpg": {
       "sha256": "caeec9d82c4499fb36027e92343911f5fb2d3a0fe8da16418e172ba2db5a6665",
       "original_width": 1200,
@@ -75674,6 +77857,65 @@
             "file": "responsive/six-flags-qiddiya-falcons-flight-1/caeec9d82c44-w1200.webp",
             "width": 1200,
             "bytes": 113654
+          }
+        ]
+      }
+    },
+    "six-flags-qiddiya-portada.jpg": {
+      "sha256": "ad500e3e0c7b21bf19e4dcab3d8d62ce18eb0be224634fbb926beccb9c2b2fe0",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/six-flags-qiddiya-portada/ad500e3e0c7b-w480.avif",
+            "width": 480,
+            "bytes": 13070
+          },
+          {
+            "file": "responsive/six-flags-qiddiya-portada/ad500e3e0c7b-w768.avif",
+            "width": 768,
+            "bytes": 24531
+          },
+          {
+            "file": "responsive/six-flags-qiddiya-portada/ad500e3e0c7b-w1200.avif",
+            "width": 1200,
+            "bytes": 46024
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/six-flags-qiddiya-portada/ad500e3e0c7b-w480.webp",
+            "width": 480,
+            "bytes": 22348
+          },
+          {
+            "file": "responsive/six-flags-qiddiya-portada/ad500e3e0c7b-w768.webp",
+            "width": 768,
+            "bytes": 45026
+          },
+          {
+            "file": "responsive/six-flags-qiddiya-portada/ad500e3e0c7b-w1200.webp",
+            "width": 1200,
+            "bytes": 89180
           }
         ]
       }
@@ -97611,6 +99853,183 @@
             "file": "responsive/wet-n-wild-gold-coast-portada/bc629021447d-w1200.webp",
             "width": 1200,
             "bytes": 131948
+          }
+        ]
+      }
+    },
+    "whipsnade-zoo-1.jpg": {
+      "sha256": "0a1a1b40128917f44a7c35c2cd84294f147279b301afc691e6d6e90c73c40802",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/whipsnade-zoo-1/0a1a1b401289-w480.avif",
+            "width": 480,
+            "bytes": 17307
+          },
+          {
+            "file": "responsive/whipsnade-zoo-1/0a1a1b401289-w768.avif",
+            "width": 768,
+            "bytes": 45393
+          },
+          {
+            "file": "responsive/whipsnade-zoo-1/0a1a1b401289-w1200.avif",
+            "width": 1200,
+            "bytes": 117220
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/whipsnade-zoo-1/0a1a1b401289-w480.webp",
+            "width": 480,
+            "bytes": 28894
+          },
+          {
+            "file": "responsive/whipsnade-zoo-1/0a1a1b401289-w768.webp",
+            "width": 768,
+            "bytes": 75746
+          },
+          {
+            "file": "responsive/whipsnade-zoo-1/0a1a1b401289-w1200.webp",
+            "width": 1200,
+            "bytes": 183372
+          }
+        ]
+      }
+    },
+    "whipsnade-zoo-2.jpg": {
+      "sha256": "6c8429a76fa018c66fa12d53bf45c587004fdc7f9af9614490aeddff0c3c937f",
+      "original_width": 1200,
+      "original_height": 1082,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/whipsnade-zoo-2/6c8429a76fa0-w480.avif",
+            "width": 480,
+            "bytes": 19574
+          },
+          {
+            "file": "responsive/whipsnade-zoo-2/6c8429a76fa0-w768.avif",
+            "width": 768,
+            "bytes": 49719
+          },
+          {
+            "file": "responsive/whipsnade-zoo-2/6c8429a76fa0-w1200.avif",
+            "width": 1200,
+            "bytes": 119688
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/whipsnade-zoo-2/6c8429a76fa0-w480.webp",
+            "width": 480,
+            "bytes": 32954
+          },
+          {
+            "file": "responsive/whipsnade-zoo-2/6c8429a76fa0-w768.webp",
+            "width": 768,
+            "bytes": 80868
+          },
+          {
+            "file": "responsive/whipsnade-zoo-2/6c8429a76fa0-w1200.webp",
+            "width": 1200,
+            "bytes": 185954
+          }
+        ]
+      }
+    },
+    "whipsnade-zoo-portada.jpg": {
+      "sha256": "e81ca93bddbbc52e467e93520c6f0c5c672aada987ef0b35e80f0597edaeef43",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/whipsnade-zoo-portada/e81ca93bddbb-w480.avif",
+            "width": 480,
+            "bytes": 15137
+          },
+          {
+            "file": "responsive/whipsnade-zoo-portada/e81ca93bddbb-w768.avif",
+            "width": 768,
+            "bytes": 34402
+          },
+          {
+            "file": "responsive/whipsnade-zoo-portada/e81ca93bddbb-w1200.avif",
+            "width": 1200,
+            "bytes": 71860
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/whipsnade-zoo-portada/e81ca93bddbb-w480.webp",
+            "width": 480,
+            "bytes": 24198
+          },
+          {
+            "file": "responsive/whipsnade-zoo-portada/e81ca93bddbb-w768.webp",
+            "width": 768,
+            "bytes": 56402
+          },
+          {
+            "file": "responsive/whipsnade-zoo-portada/e81ca93bddbb-w1200.webp",
+            "width": 1200,
+            "bytes": 120224
           }
         ]
       }

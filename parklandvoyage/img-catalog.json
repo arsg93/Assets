@@ -23309,6 +23309,539 @@
    "uses": [
     "guia"
    ]
+  },
+  "whipsnade-zoo-portada.jpg": {
+   "park": "whipsnade-zoo",
+   "ride": null,
+   "shows": "Dos hipopótamos en el agua en Whipsnade Zoo",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "whipsnade-zoo-1.jpg": {
+   "park": "whipsnade-zoo",
+   "ride": null,
+   "shows": "La entrada de Whipsnade en 2007, cuando se llamaba Whipsnade Wild Animal Park",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "whipsnade-zoo-2.jpg": {
+   "park": "whipsnade-zoo",
+   "ride": null,
+   "shows": "Un guepardo de Whipsnade Zoo",
+   "width": 1200,
+   "height": 1082,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "lalandia-billund-portada.jpg": {
+   "park": "lalandia-billund",
+   "ride": null,
+   "shows": "El edificio del Aquadome de Lalandia Billund, con los toboganes que salen por la fachada",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "aquaboulevard-portada.jpg": {
+   "park": "aquaboulevard",
+   "ride": null,
+   "shows": "La gran piscina cubierta de Aquaboulevard, bajo la cubierta de cristal, con toboganes",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "aquaboulevard-1.jpg": {
+   "park": "aquaboulevard",
+   "ride": null,
+   "shows": "Los toboganes exteriores de Aquaboulevard, en París",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "aquaboulevard-2.jpg": {
+   "park": "aquaboulevard",
+   "ride": null,
+   "shows": "Un tobogán azul que baja hacia la piscina interior de Aquaboulevard",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "acuario-gijon-portada.jpg": {
+   "park": "acuario-gijon",
+   "ride": null,
+   "shows": "El edificio del Acuario de Gijón, junto a la playa de Poniente",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "acuario-gijon-1.jpg": {
+   "park": "acuario-gijon",
+   "ride": null,
+   "shows": "Una de las salas interiores del Acuario de Gijón, con rocas y vegetación",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "acuario-inbursa-portada.jpg": {
+   "park": "acuario-inbursa",
+   "ride": null,
+   "shows": "El gran tanque de arrecife del Acuario Inbursa, con corales y peces",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "acuario-inbursa-1.jpg": {
+   "park": "acuario-inbursa",
+   "ride": null,
+   "shows": "Un tiburón en un tanque iluminado de azul del Acuario Inbursa",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "acuario-inbursa-2.jpg": {
+   "park": "acuario-inbursa",
+   "ride": null,
+   "shows": "Medusas en uno de los tanques del Acuario Inbursa",
+   "width": 1200,
+   "height": 718,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "manila-ocean-park-portada.jpg": {
+   "park": "manila-ocean-park",
+   "ride": null,
+   "shows": "El edificio de Manila Ocean Park, sobre la bahía de Manila",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "manila-ocean-park-1.jpg": {
+   "park": "manila-ocean-park",
+   "ride": null,
+   "shows": "Columnas de medusas iluminadas en Manila Ocean Park",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "manila-ocean-park-2.jpg": {
+   "park": "manila-ocean-park",
+   "ride": null,
+   "shows": "Un cangrejo araña japonés en un tanque de Manila Ocean Park",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "dufan-ancol-portada.jpg": {
+   "park": "dufan-ancol",
+   "ride": null,
+   "shows": "Las dos torres de caída de Dufan asomando sobre los árboles de Ancol",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "dufan-ancol-1.jpg": {
+   "park": "dufan-ancol",
+   "ride": null,
+   "shows": "La noria de Dufan, con edificios de Yakarta al fondo",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "dufan-ancol-2.jpg": {
+   "park": "dufan-ancol",
+   "ride": null,
+   "shows": "La fachada de la atracción Rumah Misteri en Dufan",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "featherdale-portada.jpg": {
+   "park": "featherdale",
+   "ride": null,
+   "shows": "La entrada de Featherdale Sydney Wildlife Park",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "featherdale-1.jpg": {
+   "park": "featherdale",
+   "ride": null,
+   "shows": "Dos koalas en su recinto de Featherdale",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "featherdale-2.jpg": {
+   "park": "featherdale",
+   "ride": null,
+   "shows": "Un dingo sobre las rocas en Featherdale",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "harbin-ice-and-snow-world-portada.jpg": {
+   "park": "harbin-ice-and-snow-world",
+   "ride": null,
+   "shows": "Vista nocturna de Harbin Ice and Snow World en 2014, con edificios de hielo iluminados",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "harbin-ice-and-snow-world-1.jpg": {
+   "park": "harbin-ice-and-snow-world",
+   "ride": null,
+   "shows": "Torres y castillos de hielo iluminados en Harbin Ice and Snow World (2014)",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "harbin-ice-and-snow-world-2.jpg": {
+   "park": "harbin-ice-and-snow-world",
+   "ride": null,
+   "shows": "Palacio de hielo iluminado de noche en el festival de hielo y nieve de Harbin (2009)",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "khao-kheow-portada.jpg": {
+   "park": "khao-kheow",
+   "ride": null,
+   "shows": "Flamencos delante del cartel con el nombre del zoo en tailandés, en Khao Kheow Open Zoo",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "khao-kheow-1.jpg": {
+   "park": "khao-kheow",
+   "ride": null,
+   "shows": "La entrada de Khao Kheow Open Zoo, entre palmeras",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "khao-kheow-2.jpg": {
+   "park": "khao-kheow",
+   "ride": null,
+   "shows": "Un gibón en las ramas en Khao Kheow Open Zoo",
+   "width": 1200,
+   "height": 793,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "columbia-pictures-aquaverse-portada.jpg": {
+   "park": "columbia-pictures-aquaverse",
+   "ride": null,
+   "shows": "La piscina de olas de Columbia Pictures Aquaverse, con el escenario Columbia Pictures al fondo",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "columbia-pictures-aquaverse-1.jpg": {
+   "park": "columbia-pictures-aquaverse",
+   "ride": null,
+   "shows": "La zona Hotel Transylvania de Aquaverse, con toboganes y personajes",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "columbia-pictures-aquaverse-2.jpg": {
+   "park": "columbia-pictures-aquaverse",
+   "ride": null,
+   "shows": "El simulador de surf de la zona Surf's Up en Aquaverse",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "kobe-animal-kingdom-portada.jpg": {
+   "park": "kobe-animal-kingdom",
+   "ride": null,
+   "shows": "El invernadero de flores de Kobe Animal Kingdom, con buganvillas y un estanque",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "kobe-animal-kingdom-1.jpg": {
+   "park": "kobe-animal-kingdom",
+   "ride": null,
+   "shows": "Nenúfar azul en el estanque del invernadero de Kobe Animal Kingdom",
+   "width": 1200,
+   "height": 901,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "kobe-animal-kingdom-2.jpg": {
+   "park": "kobe-animal-kingdom",
+   "ride": null,
+   "shows": "Plantas carnívoras colgantes en el invernadero de Kobe Animal Kingdom",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "coex-aquarium-portada.jpg": {
+   "park": "coex-aquarium",
+   "ride": null,
+   "shows": "La entrada del acuario del COEX, en Seúl, con el cartel de COEX Aquarium",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "coex-aquarium-1.jpg": {
+   "park": "coex-aquarium",
+   "ride": null,
+   "shows": "Una pecera con un pabellón coreano tradicional y plantas acuáticas en el acuario del COEX",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "coex-aquarium-2.jpg": {
+   "park": "coex-aquarium",
+   "ride": null,
+   "shows": "Un pulpo escondido en una vasija en el acuario del COEX",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "farglory-ocean-park-portada.jpg": {
+   "park": "farglory-ocean-park",
+   "ride": null,
+   "shows": "Un mirador de Farglory Ocean Park sobre la costa de Hualien",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "farglory-ocean-park-1.jpg": {
+   "park": "farglory-ocean-park",
+   "ride": null,
+   "shows": "El espectáculo de delfines de Farglory Ocean Park",
+   "width": 1200,
+   "height": 782,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "six-flags-qiddiya-portada.jpg": {
+   "park": "six-flags-qiddiya",
+   "ride": null,
+   "shows": "La plaza de entrada de Six Flags Qiddiya City, con el logotipo y la fuente",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "six-flags-qiddiya-1.jpg": {
+   "park": "six-flags-qiddiya",
+   "ride": null,
+   "shows": "La entrada de Six Flags Qiddiya City, con una torre al fondo",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "six-flags-qiddiya-2.jpg": {
+   "park": "six-flags-qiddiya",
+   "ride": null,
+   "shows": "El arco de entrada a la zona City of Thrills de Six Flags Qiddiya City",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
   }
  }
 }
