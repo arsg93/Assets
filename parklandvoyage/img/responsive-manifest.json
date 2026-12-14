@@ -15332,6 +15332,183 @@
         ]
       }
     },
+    "chimelong-paradise-1.jpg": {
+      "sha256": "a529678cdb49339c72875ad96ebe52b695c7ed66288eb6fec7fc42483d1cdd1e",
+      "original_width": 1200,
+      "original_height": 800,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/chimelong-paradise-1/a529678cdb49-w480.avif",
+            "width": 480,
+            "bytes": 19074
+          },
+          {
+            "file": "responsive/chimelong-paradise-1/a529678cdb49-w768.avif",
+            "width": 768,
+            "bytes": 43402
+          },
+          {
+            "file": "responsive/chimelong-paradise-1/a529678cdb49-w1200.avif",
+            "width": 1200,
+            "bytes": 108299
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/chimelong-paradise-1/a529678cdb49-w480.webp",
+            "width": 480,
+            "bytes": 29564
+          },
+          {
+            "file": "responsive/chimelong-paradise-1/a529678cdb49-w768.webp",
+            "width": 768,
+            "bytes": 69528
+          },
+          {
+            "file": "responsive/chimelong-paradise-1/a529678cdb49-w1200.webp",
+            "width": 1200,
+            "bytes": 164210
+          }
+        ]
+      }
+    },
+    "chimelong-paradise-2.jpg": {
+      "sha256": "b00515d447361804bdb46aa54957fc35c7c4f175e59df3bb90a080acd41df5b2",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/chimelong-paradise-2/b00515d44736-w480.avif",
+            "width": 480,
+            "bytes": 10324
+          },
+          {
+            "file": "responsive/chimelong-paradise-2/b00515d44736-w768.avif",
+            "width": 768,
+            "bytes": 23338
+          },
+          {
+            "file": "responsive/chimelong-paradise-2/b00515d44736-w1200.avif",
+            "width": 1200,
+            "bytes": 54040
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/chimelong-paradise-2/b00515d44736-w480.webp",
+            "width": 480,
+            "bytes": 17816
+          },
+          {
+            "file": "responsive/chimelong-paradise-2/b00515d44736-w768.webp",
+            "width": 768,
+            "bytes": 41768
+          },
+          {
+            "file": "responsive/chimelong-paradise-2/b00515d44736-w1200.webp",
+            "width": 1200,
+            "bytes": 95878
+          }
+        ]
+      }
+    },
+    "chimelong-paradise-portada.jpg": {
+      "sha256": "eb46b789ef67eb29dc119225e9e80cef482d90b1968a230b54bcef0a1f46830f",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/chimelong-paradise-portada/eb46b789ef67-w480.avif",
+            "width": 480,
+            "bytes": 19445
+          },
+          {
+            "file": "responsive/chimelong-paradise-portada/eb46b789ef67-w768.avif",
+            "width": 768,
+            "bytes": 34405
+          },
+          {
+            "file": "responsive/chimelong-paradise-portada/eb46b789ef67-w1200.avif",
+            "width": 1200,
+            "bytes": 60092
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/chimelong-paradise-portada/eb46b789ef67-w480.webp",
+            "width": 480,
+            "bytes": 29204
+          },
+          {
+            "file": "responsive/chimelong-paradise-portada/eb46b789ef67-w768.webp",
+            "width": 768,
+            "bytes": 58098
+          },
+          {
+            "file": "responsive/chimelong-paradise-portada/eb46b789ef67-w1200.webp",
+            "width": 1200,
+            "bytes": 112736
+          }
+        ]
+      }
+    },
     "chimelong-safari-park-1.jpg": {
       "sha256": "367efc1ecaef27c11a2cd07e1e66407493f73ad9d251bb6826d5a007bf9f62c7",
       "original_width": 1200,
@@ -31199,6 +31376,183 @@
             "file": "responsive/gardens-by-the-bay-portada/78d031641141-w1200.webp",
             "width": 1200,
             "bytes": 153424
+          }
+        ]
+      }
+    },
+    "garuda-wisnu-kencana-1.jpg": {
+      "sha256": "aca3b362885f1f496bcc447a48f9c991f726bb8164a39ca60ae3a7cae43e3764",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/garuda-wisnu-kencana-1/aca3b362885f-w480.avif",
+            "width": 480,
+            "bytes": 16430
+          },
+          {
+            "file": "responsive/garuda-wisnu-kencana-1/aca3b362885f-w768.avif",
+            "width": 768,
+            "bytes": 33341
+          },
+          {
+            "file": "responsive/garuda-wisnu-kencana-1/aca3b362885f-w1200.avif",
+            "width": 1200,
+            "bytes": 64527
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/garuda-wisnu-kencana-1/aca3b362885f-w480.webp",
+            "width": 480,
+            "bytes": 27258
+          },
+          {
+            "file": "responsive/garuda-wisnu-kencana-1/aca3b362885f-w768.webp",
+            "width": 768,
+            "bytes": 57348
+          },
+          {
+            "file": "responsive/garuda-wisnu-kencana-1/aca3b362885f-w1200.webp",
+            "width": 1200,
+            "bytes": 113210
+          }
+        ]
+      }
+    },
+    "garuda-wisnu-kencana-2.jpg": {
+      "sha256": "68835ef2bc37d55b47ee0d0ef1732be3f17510f08721b629cc2d90ed521ab0f2",
+      "original_width": 1200,
+      "original_height": 425,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/garuda-wisnu-kencana-2/68835ef2bc37-w480.avif",
+            "width": 480,
+            "bytes": 10935
+          },
+          {
+            "file": "responsive/garuda-wisnu-kencana-2/68835ef2bc37-w768.avif",
+            "width": 768,
+            "bytes": 29351
+          },
+          {
+            "file": "responsive/garuda-wisnu-kencana-2/68835ef2bc37-w1200.avif",
+            "width": 1200,
+            "bytes": 79639
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/garuda-wisnu-kencana-2/68835ef2bc37-w480.webp",
+            "width": 480,
+            "bytes": 15832
+          },
+          {
+            "file": "responsive/garuda-wisnu-kencana-2/68835ef2bc37-w768.webp",
+            "width": 768,
+            "bytes": 40360
+          },
+          {
+            "file": "responsive/garuda-wisnu-kencana-2/68835ef2bc37-w1200.webp",
+            "width": 1200,
+            "bytes": 107726
+          }
+        ]
+      }
+    },
+    "garuda-wisnu-kencana-portada.jpg": {
+      "sha256": "0fa137d029e512f7e8894cf75dd24d5a35a274189350086f5420cedda69a5259",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/garuda-wisnu-kencana-portada/0fa137d029e5-w480.avif",
+            "width": 480,
+            "bytes": 12222
+          },
+          {
+            "file": "responsive/garuda-wisnu-kencana-portada/0fa137d029e5-w768.avif",
+            "width": 768,
+            "bytes": 26115
+          },
+          {
+            "file": "responsive/garuda-wisnu-kencana-portada/0fa137d029e5-w1200.avif",
+            "width": 1200,
+            "bytes": 51953
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/garuda-wisnu-kencana-portada/0fa137d029e5-w480.webp",
+            "width": 480,
+            "bytes": 20608
+          },
+          {
+            "file": "responsive/garuda-wisnu-kencana-portada/0fa137d029e5-w768.webp",
+            "width": 768,
+            "bytes": 45290
+          },
+          {
+            "file": "responsive/garuda-wisnu-kencana-portada/0fa137d029e5-w1200.webp",
+            "width": 1200,
+            "bytes": 95918
           }
         ]
       }

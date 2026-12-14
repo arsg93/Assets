@@ -23231,6 +23231,84 @@
    "uses": [
     "guia"
    ]
+  },
+  "chimelong-paradise-portada.jpg": {
+   "park": "chimelong-paradise",
+   "ride": null,
+   "shows": "Entrada principal de Chimelong Paradise, en Guangzhou",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "chimelong-paradise-1.jpg": {
+   "park": "chimelong-paradise",
+   "ride": null,
+   "shows": "El péndulo gigante Super Pendulum de Chimelong Paradise en marcha",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "chimelong-paradise-2.jpg": {
+   "park": "chimelong-paradise",
+   "ride": null,
+   "shows": "Una de las zonas temáticas de Chimelong Paradise, con edificio de estilo chino",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "garuda-wisnu-kencana-portada.jpg": {
+   "park": "garuda-wisnu-kencana",
+   "ride": null,
+   "shows": "La estatua de Garuda Wisnu Kencana, de 121 metros, en el parque cultural GWK de Bali",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "garuda-wisnu-kencana-1.jpg": {
+   "park": "garuda-wisnu-kencana",
+   "ride": null,
+   "shows": "Danza kecak en el parque cultural Garuda Wisnu Kencana",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "garuda-wisnu-kencana-2.jpg": {
+   "park": "garuda-wisnu-kencana",
+   "ride": null,
+   "shows": "Vista panorámica del norte de Bali desde el parque cultural GWK",
+   "width": 1200,
+   "height": 425,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
   }
  }
 }

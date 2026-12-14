@@ -15551,5 +15551,53 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "original_date": "2019-12-13",
     "changes": "redimensionada a 1200 px, JPG"
+  },
+  "chimelong-paradise-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Guangzhou_Panyu_Changlong_Huanle_Shijie_2023-03-10_17.40.14.jpg",
+    "author": "古海岸遗址",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2023-03-10",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "chimelong-paradise-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Super_Pendulum_in_Chime-Long_Paradise_Amusement_Park.jpg",
+    "author": "Zhangmoon618",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "original_date": "2011-07-24",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "chimelong-paradise-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Chime-Long_Paradise_20230321-02.jpg",
+    "author": "中少",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2023-03-21",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "garuda-wisnu-kencana-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Garuda_Wisnu_Kencana_Cultural_Park_19.jpg",
+    "author": "Terryosano1",
+    "license": "CC0 1.0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "original_date": "2024-11-05",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "garuda-wisnu-kencana-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Kecak_Dance_Bali_Indonesia.jpg",
+    "author": "Herawan07",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2018-09-19",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "garuda-wisnu-kencana-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:View_north_over_Bali_from_Garuda_Wisnu_Kencana_Cultural_Park.jpg",
+    "author": "Bidgee",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "original_date": "2018-05-07",
+    "changes": "redimensionada a 1200 px, JPG"
   }
 }
