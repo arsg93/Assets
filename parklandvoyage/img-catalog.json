@@ -24102,6 +24102,201 @@
    "uses": [
     "guia"
    ]
+  },
+  "wildlands-emmen-portada.jpg": {
+   "park": "wildlands-emmen",
+   "ride": null,
+   "shows": "La entrada cubierta de WILDLANDS Adventure Zoo Emmen, con su nombre en grande y los tornos",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "wildlands-emmen-1.jpg": {
+   "park": "wildlands-emmen",
+   "ride": null,
+   "shows": "La montaña rusa de madera y acero de Wildlands entre recintos de animales",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "wildlands-emmen-2.jpg": {
+   "park": "wildlands-emmen",
+   "ride": null,
+   "shows": "Público sentado ante el estanque de los leones marinos de Wildlands",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "ouwehands-zoo-portada.jpg": {
+   "park": "ouwehands-zoo",
+   "ride": null,
+   "shows": "El muro pintado con peces de colores a la entrada del acuario de Ouwehands Dierenpark",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "ouwehands-zoo-1.jpg": {
+   "park": "ouwehands-zoo",
+   "ride": null,
+   "shows": "La puerta de estilo chino de Pandasia, la zona de los pandas gigantes de Ouwehands",
+   "width": 1200,
+   "height": 795,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "ouwehands-zoo-2.jpg": {
+   "park": "ouwehands-zoo",
+   "ride": null,
+   "shows": "Un camino entre casetas y pasarelas de madera de la zona de juegos de Ouwehands",
+   "width": 1200,
+   "height": 795,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "belfast-zoo-portada.jpg": {
+   "park": "belfast-zoo",
+   "ride": null,
+   "shows": "Un elefante en su recinto verde del Belfast Zoo, con niebla en los árboles de la ladera",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "belfast-zoo-1.jpg": {
+   "park": "belfast-zoo",
+   "ride": null,
+   "shows": "Un grupo de flamencos en el Belfast Zoo, con la ladera boscosa al fondo",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "belfast-zoo-2.jpg": {
+   "park": "belfast-zoo",
+   "ride": null,
+   "shows": "Un tigre blanco tumbado en el Belfast Zoo",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "wiener-prater-portada.jpg": {
+   "park": "wiener-prater",
+   "ride": null,
+   "shows": "El Wurstelprater de Viena visto desde arriba, con sus atracciones y la noria al fondo",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "wiener-prater-1.jpg": {
+   "park": "wiener-prater",
+   "ride": null,
+   "shows": "Atracciones y casetas de colores en una calle del Prater de Viena",
+   "width": 1200,
+   "height": 720,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "wiener-prater-2.jpg": {
+   "park": "wiener-prater",
+   "ride": null,
+   "shows": "La noria Wiener Riesenrad, la más famosa del Prater, vista desde la calle",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sun-world-fansipan-portada.jpg": {
+   "park": "sun-world-fansipan",
+   "ride": null,
+   "shows": "Una cabina del teleférico de Fansipan sobre los arrozales en terrazas de Sa Pa",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sun-world-fansipan-1.jpg": {
+   "park": "sun-world-fansipan",
+   "ride": null,
+   "shows": "Una cabina del teleférico de Fansipan subiendo entre nubes por la ladera",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sun-world-fansipan-2.jpg": {
+   "park": "sun-world-fansipan",
+   "ride": null,
+   "shows": "La pagoda Bao An junto al camino a la cima del Fansipan",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
   }
  }
 }
