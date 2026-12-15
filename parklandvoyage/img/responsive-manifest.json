@@ -44242,6 +44242,183 @@
         ]
       }
     },
+    "kidzania-tokyo-1.jpg": {
+      "sha256": "4c11998ff0daabc31432755a97f9a3accc3dfd93694a89d032777ce6a1aaa189",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/kidzania-tokyo-1/4c11998ff0da-w480.avif",
+            "width": 480,
+            "bytes": 10084
+          },
+          {
+            "file": "responsive/kidzania-tokyo-1/4c11998ff0da-w768.avif",
+            "width": 768,
+            "bytes": 16348
+          },
+          {
+            "file": "responsive/kidzania-tokyo-1/4c11998ff0da-w1200.avif",
+            "width": 1200,
+            "bytes": 26600
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/kidzania-tokyo-1/4c11998ff0da-w480.webp",
+            "width": 480,
+            "bytes": 18950
+          },
+          {
+            "file": "responsive/kidzania-tokyo-1/4c11998ff0da-w768.webp",
+            "width": 768,
+            "bytes": 33332
+          },
+          {
+            "file": "responsive/kidzania-tokyo-1/4c11998ff0da-w1200.webp",
+            "width": 1200,
+            "bytes": 59782
+          }
+        ]
+      }
+    },
+    "kidzania-tokyo-2.jpg": {
+      "sha256": "49288b98b78a4789f23c95427c61504c12fcf071922b863a4d5ff60f510a9829",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/kidzania-tokyo-2/49288b98b78a-w480.avif",
+            "width": 480,
+            "bytes": 16722
+          },
+          {
+            "file": "responsive/kidzania-tokyo-2/49288b98b78a-w768.avif",
+            "width": 768,
+            "bytes": 35376
+          },
+          {
+            "file": "responsive/kidzania-tokyo-2/49288b98b78a-w1200.avif",
+            "width": 1200,
+            "bytes": 75678
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/kidzania-tokyo-2/49288b98b78a-w480.webp",
+            "width": 480,
+            "bytes": 29874
+          },
+          {
+            "file": "responsive/kidzania-tokyo-2/49288b98b78a-w768.webp",
+            "width": 768,
+            "bytes": 66796
+          },
+          {
+            "file": "responsive/kidzania-tokyo-2/49288b98b78a-w1200.webp",
+            "width": 1200,
+            "bytes": 143320
+          }
+        ]
+      }
+    },
+    "kidzania-tokyo-portada.jpg": {
+      "sha256": "ccb8d2e1e6eb99149bb9f042f78362d1d9b33717d7a559b8a2885235115d37c0",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/kidzania-tokyo-portada/ccb8d2e1e6eb-w480.avif",
+            "width": 480,
+            "bytes": 10607
+          },
+          {
+            "file": "responsive/kidzania-tokyo-portada/ccb8d2e1e6eb-w768.avif",
+            "width": 768,
+            "bytes": 18670
+          },
+          {
+            "file": "responsive/kidzania-tokyo-portada/ccb8d2e1e6eb-w1200.avif",
+            "width": 1200,
+            "bytes": 31276
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/kidzania-tokyo-portada/ccb8d2e1e6eb-w480.webp",
+            "width": 480,
+            "bytes": 17800
+          },
+          {
+            "file": "responsive/kidzania-tokyo-portada/ccb8d2e1e6eb-w768.webp",
+            "width": 768,
+            "bytes": 33974
+          },
+          {
+            "file": "responsive/kidzania-tokyo-portada/ccb8d2e1e6eb-w1200.webp",
+            "width": 1200,
+            "bytes": 62064
+          }
+        ]
+      }
+    },
     "kingda-ka-coaster.jpg": {
       "sha256": "714983aa3aa015f3cdee748f2faee2fce60f930ee74677006a9cc3e1ea2306e9",
       "original_width": 2752,
@@ -81637,6 +81814,183 @@
         ]
       }
     },
+    "sun-world-hon-thom-1.jpg": {
+      "sha256": "b066fea1e5810e903e9c5a78a7766f09761b8c2e922b8a3843e368d8c3198e02",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/sun-world-hon-thom-1/b066fea1e581-w480.avif",
+            "width": 480,
+            "bytes": 42547
+          },
+          {
+            "file": "responsive/sun-world-hon-thom-1/b066fea1e581-w768.avif",
+            "width": 768,
+            "bytes": 98651
+          },
+          {
+            "file": "responsive/sun-world-hon-thom-1/b066fea1e581-w1200.avif",
+            "width": 1200,
+            "bytes": 217767
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/sun-world-hon-thom-1/b066fea1e581-w480.webp",
+            "width": 480,
+            "bytes": 59576
+          },
+          {
+            "file": "responsive/sun-world-hon-thom-1/b066fea1e581-w768.webp",
+            "width": 768,
+            "bytes": 140960
+          },
+          {
+            "file": "responsive/sun-world-hon-thom-1/b066fea1e581-w1200.webp",
+            "width": 1200,
+            "bytes": 322978
+          }
+        ]
+      }
+    },
+    "sun-world-hon-thom-2.jpg": {
+      "sha256": "44bb119483bd7012b6256eb353550467cbac4fec1c44a700e6681aef29d8c29f",
+      "original_width": 1200,
+      "original_height": 800,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/sun-world-hon-thom-2/44bb119483bd-w480.avif",
+            "width": 480,
+            "bytes": 40387
+          },
+          {
+            "file": "responsive/sun-world-hon-thom-2/44bb119483bd-w768.avif",
+            "width": 768,
+            "bytes": 80114
+          },
+          {
+            "file": "responsive/sun-world-hon-thom-2/44bb119483bd-w1200.avif",
+            "width": 1200,
+            "bytes": 156477
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/sun-world-hon-thom-2/44bb119483bd-w480.webp",
+            "width": 480,
+            "bytes": 55608
+          },
+          {
+            "file": "responsive/sun-world-hon-thom-2/44bb119483bd-w768.webp",
+            "width": 768,
+            "bytes": 118324
+          },
+          {
+            "file": "responsive/sun-world-hon-thom-2/44bb119483bd-w1200.webp",
+            "width": 1200,
+            "bytes": 236008
+          }
+        ]
+      }
+    },
+    "sun-world-hon-thom-portada.jpg": {
+      "sha256": "de137cb978082e6b5cb4cf33e3d6d21907448467492600d119e06dd0f2c1a080",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/sun-world-hon-thom-portada/de137cb97808-w480.avif",
+            "width": 480,
+            "bytes": 8602
+          },
+          {
+            "file": "responsive/sun-world-hon-thom-portada/de137cb97808-w768.avif",
+            "width": 768,
+            "bytes": 19608
+          },
+          {
+            "file": "responsive/sun-world-hon-thom-portada/de137cb97808-w1200.avif",
+            "width": 1200,
+            "bytes": 47526
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/sun-world-hon-thom-portada/de137cb97808-w480.webp",
+            "width": 480,
+            "bytes": 14890
+          },
+          {
+            "file": "responsive/sun-world-hon-thom-portada/de137cb97808-w768.webp",
+            "width": 768,
+            "bytes": 35058
+          },
+          {
+            "file": "responsive/sun-world-hon-thom-portada/de137cb97808-w1200.webp",
+            "width": 1200,
+            "bytes": 84008
+          }
+        ]
+      }
+    },
     "sunshine-aquarium-1.jpg": {
       "sha256": "65565f56cf1d465a45dc43b2720f82923ffc2e478552b883d2fddf548628c1c4",
       "original_width": 1200,
@@ -91073,6 +91427,183 @@
             "file": "responsive/tivoli-portada/86eb46b1b3a9-w1200.webp",
             "width": 1200,
             "bytes": 68502
+          }
+        ]
+      }
+    },
+    "tobu-zoo-1.jpg": {
+      "sha256": "ffa50023bf981e7194df77059d7ec300314ff729fae0ad171a0ee67bc5487442",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/tobu-zoo-1/ffa50023bf98-w480.avif",
+            "width": 480,
+            "bytes": 9243
+          },
+          {
+            "file": "responsive/tobu-zoo-1/ffa50023bf98-w768.avif",
+            "width": 768,
+            "bytes": 20252
+          },
+          {
+            "file": "responsive/tobu-zoo-1/ffa50023bf98-w1200.avif",
+            "width": 1200,
+            "bytes": 43853
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/tobu-zoo-1/ffa50023bf98-w480.webp",
+            "width": 480,
+            "bytes": 17240
+          },
+          {
+            "file": "responsive/tobu-zoo-1/ffa50023bf98-w768.webp",
+            "width": 768,
+            "bytes": 38358
+          },
+          {
+            "file": "responsive/tobu-zoo-1/ffa50023bf98-w1200.webp",
+            "width": 1200,
+            "bytes": 84020
+          }
+        ]
+      }
+    },
+    "tobu-zoo-2.jpg": {
+      "sha256": "bd953d336202745d903f1070f6e568fe6e8567f12845a0fa8382fdc30466af7b",
+      "original_width": 1200,
+      "original_height": 797,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/tobu-zoo-2/bd953d336202-w480.avif",
+            "width": 480,
+            "bytes": 10857
+          },
+          {
+            "file": "responsive/tobu-zoo-2/bd953d336202-w768.avif",
+            "width": 768,
+            "bytes": 19950
+          },
+          {
+            "file": "responsive/tobu-zoo-2/bd953d336202-w1200.avif",
+            "width": 1200,
+            "bytes": 37894
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/tobu-zoo-2/bd953d336202-w480.webp",
+            "width": 480,
+            "bytes": 19784
+          },
+          {
+            "file": "responsive/tobu-zoo-2/bd953d336202-w768.webp",
+            "width": 768,
+            "bytes": 38558
+          },
+          {
+            "file": "responsive/tobu-zoo-2/bd953d336202-w1200.webp",
+            "width": 1200,
+            "bytes": 75292
+          }
+        ]
+      }
+    },
+    "tobu-zoo-portada.jpg": {
+      "sha256": "2bbd557a97c247bb7d5baf7ecdf002bbabf8ed91a0572718dc2d2974823156f5",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/tobu-zoo-portada/2bbd557a97c2-w480.avif",
+            "width": 480,
+            "bytes": 13778
+          },
+          {
+            "file": "responsive/tobu-zoo-portada/2bbd557a97c2-w768.avif",
+            "width": 768,
+            "bytes": 31949
+          },
+          {
+            "file": "responsive/tobu-zoo-portada/2bbd557a97c2-w1200.avif",
+            "width": 1200,
+            "bytes": 67725
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/tobu-zoo-portada/2bbd557a97c2-w480.webp",
+            "width": 480,
+            "bytes": 21114
+          },
+          {
+            "file": "responsive/tobu-zoo-portada/2bbd557a97c2-w768.webp",
+            "width": 768,
+            "bytes": 49194
+          },
+          {
+            "file": "responsive/tobu-zoo-portada/2bbd557a97c2-w1200.webp",
+            "width": 1200,
+            "bytes": 107538
           }
         ]
       }

@@ -24388,6 +24388,123 @@
    "uses": [
     "guia"
    ]
+  },
+  "sun-world-hon-thom-portada.jpg": {
+   "park": "sun-world-hon-thom",
+   "ride": null,
+   "shows": "Una cabina del teleférico de Hòn Thơm sobre las casas de colores de Sunset Town, en el sur de Phu Quoc",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sun-world-hon-thom-1.jpg": {
+   "park": "sun-world-hon-thom",
+   "ride": null,
+   "shows": "Bañistas en el río lento del parque acuático Aquatopia, en la isla de Hòn Thơm",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sun-world-hon-thom-2.jpg": {
+   "park": "sun-world-hon-thom",
+   "ride": null,
+   "shows": "Una montaña rusa de madera entre palmeras en Exotica Park, en Sun World Hon Thom",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "tobu-zoo-portada.jpg": {
+   "park": "tobu-zoo",
+   "ride": null,
+   "shows": "La montaña rusa Kawasemi, de vías verdes, entre árboles en Tobu Zoo",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "tobu-zoo-1.jpg": {
+   "park": "tobu-zoo",
+   "ride": null,
+   "shows": "El lago de Tobu Zoo con la montaña rusa Kawasemi y el tiovivo al fondo",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "tobu-zoo-2.jpg": {
+   "park": "tobu-zoo",
+   "ride": null,
+   "shows": "Una jirafa comiendo de un comedero alto en Tobu Zoo",
+   "width": 1200,
+   "height": 797,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "kidzania-tokyo-portada.jpg": {
+   "park": "kidzania-tokyo",
+   "ride": null,
+   "shows": "Una calle interior de KidZania Tokyo con fachadas iluminadas y familias paseando",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "kidzania-tokyo-1.jpg": {
+   "park": "kidzania-tokyo",
+   "ride": null,
+   "shows": "El fuselaje de avión de la zona del aeropuerto de KidZania Tokyo",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "kidzania-tokyo-2.jpg": {
+   "park": "kidzania-tokyo",
+   "ride": null,
+   "shows": "La entrada de KidZania Tokyo, con mostradores de facturación bajo un avión",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
   }
  }
 }
