@@ -24622,6 +24622,84 @@
    "uses": [
     "guia"
    ]
+  },
+  "taipei-childrens-amusement-park-portada.jpg": {
+   "park": "taipei-childrens-amusement-park",
+   "ride": null,
+   "shows": "La noria y las atracciones del parque infantil de Taipéi vistas desde lo alto, con la explanada central",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "taipei-childrens-amusement-park-1.jpg": {
+   "park": "taipei-childrens-amusement-park",
+   "ride": null,
+   "shows": "El barco pirata, el carrusel y los toldos blancos del parque infantil de Taipéi",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "taipei-childrens-amusement-park-2.jpg": {
+   "park": "taipei-childrens-amusement-park",
+   "ride": null,
+   "shows": "El centro de visitantes y la calle de restaurantes del parque infantil de Taipéi, con sus muñecos de colores",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "ocean-park-water-world-portada.jpg": {
+   "park": "ocean-park-water-world",
+   "ride": null,
+   "shows": "Los toboganes rojos de Water World asomando sobre el edificio del parque, entre la vegetación de la montaña",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "ocean-park-water-world-1.jpg": {
+   "park": "ocean-park-water-world",
+   "ride": null,
+   "shows": "La plaza de entrada de Water World con su logotipo y la fuente, en Tai Shue Wan",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "ocean-park-water-world-2.jpg": {
+   "park": "ocean-park-water-world",
+   "ride": null,
+   "shows": "La escalinata de acceso y el edificio curvo de Water World Ocean Park",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
   }
  }
 }

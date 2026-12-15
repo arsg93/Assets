@@ -58804,6 +58804,183 @@
         ]
       }
     },
+    "ocean-park-water-world-1.jpg": {
+      "sha256": "aaa8e9b2283845baeee4207bc29d43d2aa2cbed3397de310d2c8733fb53aef4e",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/ocean-park-water-world-1/aaa8e9b22838-w480.avif",
+            "width": 480,
+            "bytes": 15113
+          },
+          {
+            "file": "responsive/ocean-park-water-world-1/aaa8e9b22838-w768.avif",
+            "width": 768,
+            "bytes": 35126
+          },
+          {
+            "file": "responsive/ocean-park-water-world-1/aaa8e9b22838-w1200.avif",
+            "width": 1200,
+            "bytes": 86903
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/ocean-park-water-world-1/aaa8e9b22838-w480.webp",
+            "width": 480,
+            "bytes": 28260
+          },
+          {
+            "file": "responsive/ocean-park-water-world-1/aaa8e9b22838-w768.webp",
+            "width": 768,
+            "bytes": 66600
+          },
+          {
+            "file": "responsive/ocean-park-water-world-1/aaa8e9b22838-w1200.webp",
+            "width": 1200,
+            "bytes": 156232
+          }
+        ]
+      }
+    },
+    "ocean-park-water-world-2.jpg": {
+      "sha256": "52ed2d93202a7fd90ba0dd96817d34b22613ed81cfb3820ff1f9d87155e10ca3",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/ocean-park-water-world-2/52ed2d93202a-w480.avif",
+            "width": 480,
+            "bytes": 16753
+          },
+          {
+            "file": "responsive/ocean-park-water-world-2/52ed2d93202a-w768.avif",
+            "width": 768,
+            "bytes": 36822
+          },
+          {
+            "file": "responsive/ocean-park-water-world-2/52ed2d93202a-w1200.avif",
+            "width": 1200,
+            "bytes": 83832
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/ocean-park-water-world-2/52ed2d93202a-w480.webp",
+            "width": 480,
+            "bytes": 30766
+          },
+          {
+            "file": "responsive/ocean-park-water-world-2/52ed2d93202a-w768.webp",
+            "width": 768,
+            "bytes": 67860
+          },
+          {
+            "file": "responsive/ocean-park-water-world-2/52ed2d93202a-w1200.webp",
+            "width": 1200,
+            "bytes": 146830
+          }
+        ]
+      }
+    },
+    "ocean-park-water-world-portada.jpg": {
+      "sha256": "2a02e661e4462f535c27537002d0c3be7e523ffa83a0b8f7c755a55f1dc5b486",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/ocean-park-water-world-portada/2a02e661e446-w480.avif",
+            "width": 480,
+            "bytes": 6957
+          },
+          {
+            "file": "responsive/ocean-park-water-world-portada/2a02e661e446-w768.avif",
+            "width": 768,
+            "bytes": 16093
+          },
+          {
+            "file": "responsive/ocean-park-water-world-portada/2a02e661e446-w1200.avif",
+            "width": 1200,
+            "bytes": 37737
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/ocean-park-water-world-portada/2a02e661e446-w480.webp",
+            "width": 480,
+            "bytes": 12000
+          },
+          {
+            "file": "responsive/ocean-park-water-world-portada/2a02e661e446-w768.webp",
+            "width": 768,
+            "bytes": 28158
+          },
+          {
+            "file": "responsive/ocean-park-water-world-portada/2a02e661e446-w1200.webp",
+            "width": 1200,
+            "bytes": 66092
+          }
+        ]
+      }
+    },
     "oceanario-lisboa-1.jpg": {
       "sha256": "f0b4f52d5b5927da08a8bacf0a4b656d23880c97b2e6d78a1a38646a6f1bc0c1",
       "original_width": 1200,
@@ -83875,6 +84052,183 @@
             "file": "responsive/sydney-zoo-portada/bdf81596169e-w1200.webp",
             "width": 1200,
             "bytes": 176014
+          }
+        ]
+      }
+    },
+    "taipei-childrens-amusement-park-1.jpg": {
+      "sha256": "5b57dda5d65db6f24f2414deb0b5475bb6fd69282f947f54ed0a0a59912c468b",
+      "original_width": 1200,
+      "original_height": 800,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/taipei-childrens-amusement-park-1/5b57dda5d65d-w480.avif",
+            "width": 480,
+            "bytes": 32326
+          },
+          {
+            "file": "responsive/taipei-childrens-amusement-park-1/5b57dda5d65d-w768.avif",
+            "width": 768,
+            "bytes": 75219
+          },
+          {
+            "file": "responsive/taipei-childrens-amusement-park-1/5b57dda5d65d-w1200.avif",
+            "width": 1200,
+            "bytes": 175400
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/taipei-childrens-amusement-park-1/5b57dda5d65d-w480.webp",
+            "width": 480,
+            "bytes": 45746
+          },
+          {
+            "file": "responsive/taipei-childrens-amusement-park-1/5b57dda5d65d-w768.webp",
+            "width": 768,
+            "bytes": 107836
+          },
+          {
+            "file": "responsive/taipei-childrens-amusement-park-1/5b57dda5d65d-w1200.webp",
+            "width": 1200,
+            "bytes": 249884
+          }
+        ]
+      }
+    },
+    "taipei-childrens-amusement-park-2.jpg": {
+      "sha256": "9f645e35de3549823a29fbdfe6f51491d21899396806dc7d2c6d4072bcb6ee84",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/taipei-childrens-amusement-park-2/9f645e35de35-w480.avif",
+            "width": 480,
+            "bytes": 14477
+          },
+          {
+            "file": "responsive/taipei-childrens-amusement-park-2/9f645e35de35-w768.avif",
+            "width": 768,
+            "bytes": 29559
+          },
+          {
+            "file": "responsive/taipei-childrens-amusement-park-2/9f645e35de35-w1200.avif",
+            "width": 1200,
+            "bytes": 63543
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/taipei-childrens-amusement-park-2/9f645e35de35-w480.webp",
+            "width": 480,
+            "bytes": 24524
+          },
+          {
+            "file": "responsive/taipei-childrens-amusement-park-2/9f645e35de35-w768.webp",
+            "width": 768,
+            "bytes": 52978
+          },
+          {
+            "file": "responsive/taipei-childrens-amusement-park-2/9f645e35de35-w1200.webp",
+            "width": 1200,
+            "bytes": 115790
+          }
+        ]
+      }
+    },
+    "taipei-childrens-amusement-park-portada.jpg": {
+      "sha256": "d3ac072d165c935a2c51b659eb35995b6743fc5bdd90102a0f861246f353b151",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/taipei-childrens-amusement-park-portada/d3ac072d165c-w480.avif",
+            "width": 480,
+            "bytes": 21514
+          },
+          {
+            "file": "responsive/taipei-childrens-amusement-park-portada/d3ac072d165c-w768.avif",
+            "width": 768,
+            "bytes": 49354
+          },
+          {
+            "file": "responsive/taipei-childrens-amusement-park-portada/d3ac072d165c-w1200.avif",
+            "width": 1200,
+            "bytes": 108235
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/taipei-childrens-amusement-park-portada/d3ac072d165c-w480.webp",
+            "width": 480,
+            "bytes": 30616
+          },
+          {
+            "file": "responsive/taipei-childrens-amusement-park-portada/d3ac072d165c-w768.webp",
+            "width": 768,
+            "bytes": 72230
+          },
+          {
+            "file": "responsive/taipei-childrens-amusement-park-portada/d3ac072d165c-w1200.webp",
+            "width": 1200,
+            "bytes": 165412
           }
         ]
       }
