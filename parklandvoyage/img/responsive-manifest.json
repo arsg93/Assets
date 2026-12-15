@@ -57152,6 +57152,183 @@
         ]
       }
     },
+    "nifrel-1.jpg": {
+      "sha256": "46bc466e9573ceb5cad4d36cfd8e2222adcd98c42b582e3c79e67b92efb4edef",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/nifrel-1/46bc466e9573-w480.avif",
+            "width": 480,
+            "bytes": 25837
+          },
+          {
+            "file": "responsive/nifrel-1/46bc466e9573-w768.avif",
+            "width": 768,
+            "bytes": 45743
+          },
+          {
+            "file": "responsive/nifrel-1/46bc466e9573-w1200.avif",
+            "width": 1200,
+            "bytes": 72001
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/nifrel-1/46bc466e9573-w480.webp",
+            "width": 480,
+            "bytes": 39054
+          },
+          {
+            "file": "responsive/nifrel-1/46bc466e9573-w768.webp",
+            "width": 768,
+            "bytes": 74626
+          },
+          {
+            "file": "responsive/nifrel-1/46bc466e9573-w1200.webp",
+            "width": 1200,
+            "bytes": 126596
+          }
+        ]
+      }
+    },
+    "nifrel-2.jpg": {
+      "sha256": "d0821e816d50b939eb69abb7fab0cb35b63dd9f355afd5cda43366ce378f6520",
+      "original_width": 1200,
+      "original_height": 795,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/nifrel-2/d0821e816d50-w480.avif",
+            "width": 480,
+            "bytes": 13125
+          },
+          {
+            "file": "responsive/nifrel-2/d0821e816d50-w768.avif",
+            "width": 768,
+            "bytes": 28680
+          },
+          {
+            "file": "responsive/nifrel-2/d0821e816d50-w1200.avif",
+            "width": 1200,
+            "bytes": 64185
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/nifrel-2/d0821e816d50-w480.webp",
+            "width": 480,
+            "bytes": 23692
+          },
+          {
+            "file": "responsive/nifrel-2/d0821e816d50-w768.webp",
+            "width": 768,
+            "bytes": 53918
+          },
+          {
+            "file": "responsive/nifrel-2/d0821e816d50-w1200.webp",
+            "width": 1200,
+            "bytes": 113362
+          }
+        ]
+      }
+    },
+    "nifrel-portada.jpg": {
+      "sha256": "3cb7146eb7e47fba3b9baa56a6b584c97c198f459566e976a90abcc98986936a",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/nifrel-portada/3cb7146eb7e4-w480.avif",
+            "width": 480,
+            "bytes": 7024
+          },
+          {
+            "file": "responsive/nifrel-portada/3cb7146eb7e4-w768.avif",
+            "width": 768,
+            "bytes": 15373
+          },
+          {
+            "file": "responsive/nifrel-portada/3cb7146eb7e4-w1200.avif",
+            "width": 1200,
+            "bytes": 34657
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/nifrel-portada/3cb7146eb7e4-w480.webp",
+            "width": 480,
+            "bytes": 12870
+          },
+          {
+            "file": "responsive/nifrel-portada/3cb7146eb7e4-w768.webp",
+            "width": 768,
+            "bytes": 28460
+          },
+          {
+            "file": "responsive/nifrel-portada/3cb7146eb7e4-w1200.webp",
+            "width": 1200,
+            "bytes": 64256
+          }
+        ]
+      }
+    },
     "night-safari-1.jpg": {
       "sha256": "98e0ecf5f8df10ec67ac34976ad71d9a8cb45450e9fc63f106ecce512afabc69",
       "original_width": 1200,
@@ -76681,6 +76858,183 @@
         ]
       }
     },
+    "shikoku-aquarium-1.jpg": {
+      "sha256": "0c2df75203b9c460a303be905e07c8291fef809dacc8cbca71206c801adf5bbc",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/shikoku-aquarium-1/0c2df75203b9-w480.avif",
+            "width": 480,
+            "bytes": 5461
+          },
+          {
+            "file": "responsive/shikoku-aquarium-1/0c2df75203b9-w768.avif",
+            "width": 768,
+            "bytes": 9716
+          },
+          {
+            "file": "responsive/shikoku-aquarium-1/0c2df75203b9-w1200.avif",
+            "width": 1200,
+            "bytes": 17016
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/shikoku-aquarium-1/0c2df75203b9-w480.webp",
+            "width": 480,
+            "bytes": 9998
+          },
+          {
+            "file": "responsive/shikoku-aquarium-1/0c2df75203b9-w768.webp",
+            "width": 768,
+            "bytes": 19158
+          },
+          {
+            "file": "responsive/shikoku-aquarium-1/0c2df75203b9-w1200.webp",
+            "width": 1200,
+            "bytes": 36784
+          }
+        ]
+      }
+    },
+    "shikoku-aquarium-2.jpg": {
+      "sha256": "cbca49c461aa6b2fd470e74299011703dfc4e750894d6cd9742903e5902faa2a",
+      "original_width": 1200,
+      "original_height": 899,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/shikoku-aquarium-2/cbca49c461aa-w480.avif",
+            "width": 480,
+            "bytes": 19645
+          },
+          {
+            "file": "responsive/shikoku-aquarium-2/cbca49c461aa-w768.avif",
+            "width": 768,
+            "bytes": 42335
+          },
+          {
+            "file": "responsive/shikoku-aquarium-2/cbca49c461aa-w1200.avif",
+            "width": 1200,
+            "bytes": 93179
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/shikoku-aquarium-2/cbca49c461aa-w480.webp",
+            "width": 480,
+            "bytes": 30650
+          },
+          {
+            "file": "responsive/shikoku-aquarium-2/cbca49c461aa-w768.webp",
+            "width": 768,
+            "bytes": 67488
+          },
+          {
+            "file": "responsive/shikoku-aquarium-2/cbca49c461aa-w1200.webp",
+            "width": 1200,
+            "bytes": 148468
+          }
+        ]
+      }
+    },
+    "shikoku-aquarium-portada.jpg": {
+      "sha256": "b64a3d1ed26ab3600766e41148e2fabafa012f3037325bab742643575a36593c",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/shikoku-aquarium-portada/b64a3d1ed26a-w480.avif",
+            "width": 480,
+            "bytes": 10217
+          },
+          {
+            "file": "responsive/shikoku-aquarium-portada/b64a3d1ed26a-w768.avif",
+            "width": 768,
+            "bytes": 21861
+          },
+          {
+            "file": "responsive/shikoku-aquarium-portada/b64a3d1ed26a-w1200.avif",
+            "width": 1200,
+            "bytes": 45111
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/shikoku-aquarium-portada/b64a3d1ed26a-w480.webp",
+            "width": 480,
+            "bytes": 17798
+          },
+          {
+            "file": "responsive/shikoku-aquarium-portada/b64a3d1ed26a-w768.webp",
+            "width": 768,
+            "bytes": 39644
+          },
+          {
+            "file": "responsive/shikoku-aquarium-portada/b64a3d1ed26a-w1200.webp",
+            "width": 1200,
+            "bytes": 83608
+          }
+        ]
+      }
+    },
     "siam-amazing-park-1.jpg": {
       "sha256": "cd3522841360660072138623e5bc551927df74bec1f34c7f4cfc0273ce76fd77",
       "original_width": 1200,
@@ -89185,6 +89539,183 @@
             "file": "responsive/temaiken-portada/691c33ad4464-w1200.webp",
             "width": 1200,
             "bytes": 175146
+          }
+        ]
+      }
+    },
+    "tennoji-zoo-1.jpg": {
+      "sha256": "69ffa2405571fcd19278d4a081ac2cd0b9523a509032ef95bd02d31444be1f66",
+      "original_width": 1200,
+      "original_height": 800,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/tennoji-zoo-1/69ffa2405571-w480.avif",
+            "width": 480,
+            "bytes": 40113
+          },
+          {
+            "file": "responsive/tennoji-zoo-1/69ffa2405571-w768.avif",
+            "width": 768,
+            "bytes": 92632
+          },
+          {
+            "file": "responsive/tennoji-zoo-1/69ffa2405571-w1200.avif",
+            "width": 1200,
+            "bytes": 197134
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/tennoji-zoo-1/69ffa2405571-w480.webp",
+            "width": 480,
+            "bytes": 54286
+          },
+          {
+            "file": "responsive/tennoji-zoo-1/69ffa2405571-w768.webp",
+            "width": 768,
+            "bytes": 127638
+          },
+          {
+            "file": "responsive/tennoji-zoo-1/69ffa2405571-w1200.webp",
+            "width": 1200,
+            "bytes": 281532
+          }
+        ]
+      }
+    },
+    "tennoji-zoo-2.jpg": {
+      "sha256": "bc6f83221ccc87679058c71363b339c75ec85aa9c0013648dca9d21f263199ca",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/tennoji-zoo-2/bc6f83221ccc-w480.avif",
+            "width": 480,
+            "bytes": 25846
+          },
+          {
+            "file": "responsive/tennoji-zoo-2/bc6f83221ccc-w768.avif",
+            "width": 768,
+            "bytes": 58149
+          },
+          {
+            "file": "responsive/tennoji-zoo-2/bc6f83221ccc-w1200.avif",
+            "width": 1200,
+            "bytes": 137143
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/tennoji-zoo-2/bc6f83221ccc-w480.webp",
+            "width": 480,
+            "bytes": 38620
+          },
+          {
+            "file": "responsive/tennoji-zoo-2/bc6f83221ccc-w768.webp",
+            "width": 768,
+            "bytes": 89606
+          },
+          {
+            "file": "responsive/tennoji-zoo-2/bc6f83221ccc-w1200.webp",
+            "width": 1200,
+            "bytes": 210072
+          }
+        ]
+      }
+    },
+    "tennoji-zoo-portada.jpg": {
+      "sha256": "ec5c3713b800ea3f121b69e42a38165a69a6300cea747f6174ac4f79f0823863",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/tennoji-zoo-portada/ec5c3713b800-w480.avif",
+            "width": 480,
+            "bytes": 13333
+          },
+          {
+            "file": "responsive/tennoji-zoo-portada/ec5c3713b800-w768.avif",
+            "width": 768,
+            "bytes": 28034
+          },
+          {
+            "file": "responsive/tennoji-zoo-portada/ec5c3713b800-w1200.avif",
+            "width": 1200,
+            "bytes": 56580
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/tennoji-zoo-portada/ec5c3713b800-w480.webp",
+            "width": 480,
+            "bytes": 23094
+          },
+          {
+            "file": "responsive/tennoji-zoo-portada/ec5c3713b800-w768.webp",
+            "width": 768,
+            "bytes": 50590
+          },
+          {
+            "file": "responsive/tennoji-zoo-portada/ec5c3713b800-w1200.webp",
+            "width": 1200,
+            "bytes": 109698
           }
         ]
       }

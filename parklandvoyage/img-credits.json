@@ -16335,5 +16335,77 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "original_date": "2020-09-04",
     "changes": "redimensionada a 1200 px, JPG"
+  },
+  "tennoji-zoo-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Osaka_20221209142159_%2852654405379%29.jpg",
+    "author": "inunami",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "original_date": "2022-12-09 14:21",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "tennoji-zoo-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:P1010995_%2833108019261%29.jpg",
+    "author": "Jin Kemoole",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "original_date": "2016-04-03 14:04",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "tennoji-zoo-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Flight_Aviary%2C_Tennoji_Zoo_2024.jpg",
+    "author": "Tombus20032000",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2024-06-23 13:00:58",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "shikoku-aquarium-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Shikoku_Aquarium_Dolphin_show.jpg",
+    "author": "Totti",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2024-12-07 13:07:58",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "shikoku-aquarium-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Shikoku_Aquarium_Watatsumi.jpg",
+    "author": "Totti",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2020-06-19 11:37:57",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "shikoku-aquarium-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Shikokuaquarium20210615_4.jpg",
+    "author": "Dokudami",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2021-06-15",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "nifrel-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nifrel%2C_Expocity%2C_Suita%2C_Osaka_-_Apr_12%2C_2019.jpg",
+    "author": "Dick Thomas Johnson",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "original_date": "2019-04-12 14:14:46",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "nifrel-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nifrel_White_Tiger.jpg",
+    "author": "Totti",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "nifrel-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nifrel%2C_Osaka%2C_Japan_%2824699507224%29.jpg",
+    "author": "pelican from Tokyo, Japan",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "original_date": "2016-02-27 11:44",
+    "changes": "redimensionada a 1200 px, JPG"
   }
 }

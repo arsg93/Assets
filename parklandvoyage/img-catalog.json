@@ -24505,6 +24505,123 @@
    "uses": [
     "guia"
    ]
+  },
+  "tennoji-zoo-portada.jpg": {
+   "park": "tennoji-zoo",
+   "ride": null,
+   "shows": "La puerta de Shinsekai del zoo de Tennoji, con su arco de cúpula, vista desde el paso de peatones",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "tennoji-zoo-1.jpg": {
+   "park": "tennoji-zoo",
+   "ride": null,
+   "shows": "Aves blancas entre árboles y rocas dentro del gran aviario del zoo de Tennoji",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "tennoji-zoo-2.jpg": {
+   "park": "tennoji-zoo",
+   "ride": null,
+   "shows": "El gran aviario de malla del zoo de Tennoji, con la casa de madera de la entrada",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "shikoku-aquarium-portada.jpg": {
+   "park": "shikoku-aquarium",
+   "ride": null,
+   "shows": "Delfines saltando en la piscina al aire libre del acuario de Shikoku, con el mar interior de Seto detrás",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "shikoku-aquarium-1.jpg": {
+   "park": "shikoku-aquarium",
+   "ride": null,
+   "shows": "Visitantes a contraluz ante el gran tanque Watatsumi del acuario de Shikoku",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "shikoku-aquarium-2.jpg": {
+   "park": "shikoku-aquarium",
+   "ride": null,
+   "shows": "Pingüinos junto a su piscina en el acuario de Shikoku",
+   "width": 1200,
+   "height": 899,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "nifrel-portada.jpg": {
+   "park": "nifrel",
+   "ride": null,
+   "shows": "El edificio blanco de NIFREL, con la noria de EXPOCITY detrás, en Suita (Osaka)",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "nifrel-1.jpg": {
+   "park": "nifrel",
+   "ride": null,
+   "shows": "Un tigre blanco tumbado sobre una roca entre palmeras en NIFREL",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "nifrel-2.jpg": {
+   "park": "nifrel",
+   "ride": null,
+   "shows": "Lémures de cola anillada comiendo hojas en NIFREL",
+   "width": 1200,
+   "height": 795,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
   }
  }
 }
