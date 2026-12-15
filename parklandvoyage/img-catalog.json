@@ -24297,6 +24297,97 @@
    "uses": [
     "guia"
    ]
+  },
+  "yorkshire-wildlife-park-portada.jpg": {
+   "park": "yorkshire-wildlife-park",
+   "ride": null,
+   "shows": "Leones en una de las amplias reservas cercadas de Yorkshire Wildlife Park",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "yorkshire-wildlife-park-1.jpg": {
+   "park": "yorkshire-wildlife-park",
+   "ride": null,
+   "shows": "Una cascada entre rocas junto a un estanque en Yorkshire Wildlife Park",
+   "width": 1200,
+   "height": 797,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "hirakata-park-portada.jpg": {
+   "park": "hirakata-park",
+   "ride": null,
+   "shows": "La noria de colores de Hirakata Park con el cartel del parque",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "hirakata-park-1.jpg": {
+   "park": "hirakata-park",
+   "ride": null,
+   "shows": "Una montaña rusa de madera y la noria de Hirakata Park al atardecer",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "bali-bird-park-portada.jpg": {
+   "park": "bali-bird-park",
+   "ride": null,
+   "shows": "Guacamayos posados junto al muro con el nombre de Bali Bird Park, a la entrada",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "bali-bird-park-1.jpg": {
+   "park": "bali-bird-park",
+   "ride": null,
+   "shows": "Pelícanos en el estanque de Bali Bird Park",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "bali-bird-park-2.jpg": {
+   "park": "bali-bird-park",
+   "ride": null,
+   "shows": "Un dragón de Komodo tumbado en la arena de su recinto en Bali Bird Park",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
   }
  }
 }

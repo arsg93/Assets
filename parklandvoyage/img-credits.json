@@ -16207,5 +16207,61 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "original_date": "2016-03-20",
     "changes": "redimensionada a 1200 px, JPG"
+  },
+  "yorkshire-wildlife-park-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Yorkshire_Wildlife_Park_-_geograph.org.uk_-_2425395.jpg",
+    "author": "JThomas",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "original_date": "2011-05-24",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "yorkshire-wildlife-park-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Yorkshire_Wildlife_Park_Waterfall.jpg",
+    "author": "jonathan_siberry",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "original_date": "2013-06-12",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "hirakata-park-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Hirakata_Park.jpg",
+    "author": "Japan Maik",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "original_date": "2009-03-29",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "hirakata-park-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Hirakatapark3360.JPG",
+    "author": "Jnn。",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "original_date": "2005",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "bali-bird-park-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Bali_Bird_Park.jpg",
+    "author": "Lasthib",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "original_date": "2016-10-23",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "bali-bird-park-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Pelicans_at_Bali_Bird_Park.jpg",
+    "author": "Christophe95",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "original_date": "2018-11-01",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "bali-bird-park-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Komodo_dragon_at_Bali_Bird_Park.jpg",
+    "author": "Christophe95",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "original_date": "2018-11-01",
+    "changes": "redimensionada a 1200 px, JPG"
   }
 }

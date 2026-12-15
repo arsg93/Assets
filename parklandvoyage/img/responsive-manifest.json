@@ -6954,6 +6954,183 @@
         ]
       }
     },
+    "bali-bird-park-1.jpg": {
+      "sha256": "605a424026119c990ead71885089933c96c71e3d0849718b27260444a5985e3a",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/bali-bird-park-1/605a42402611-w480.avif",
+            "width": 480,
+            "bytes": 23224
+          },
+          {
+            "file": "responsive/bali-bird-park-1/605a42402611-w768.avif",
+            "width": 768,
+            "bytes": 52499
+          },
+          {
+            "file": "responsive/bali-bird-park-1/605a42402611-w1200.avif",
+            "width": 1200,
+            "bytes": 118210
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/bali-bird-park-1/605a42402611-w480.webp",
+            "width": 480,
+            "bytes": 36364
+          },
+          {
+            "file": "responsive/bali-bird-park-1/605a42402611-w768.webp",
+            "width": 768,
+            "bytes": 83036
+          },
+          {
+            "file": "responsive/bali-bird-park-1/605a42402611-w1200.webp",
+            "width": 1200,
+            "bytes": 184856
+          }
+        ]
+      }
+    },
+    "bali-bird-park-2.jpg": {
+      "sha256": "8e4df12cb787e6facbc3f0f84ca90dc51c0af707172b05460ffcf38a26cd5633",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/bali-bird-park-2/8e4df12cb787-w480.avif",
+            "width": 480,
+            "bytes": 24681
+          },
+          {
+            "file": "responsive/bali-bird-park-2/8e4df12cb787-w768.avif",
+            "width": 768,
+            "bytes": 72039
+          },
+          {
+            "file": "responsive/bali-bird-park-2/8e4df12cb787-w1200.avif",
+            "width": 1200,
+            "bytes": 195360
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/bali-bird-park-2/8e4df12cb787-w480.webp",
+            "width": 480,
+            "bytes": 39170
+          },
+          {
+            "file": "responsive/bali-bird-park-2/8e4df12cb787-w768.webp",
+            "width": 768,
+            "bytes": 110706
+          },
+          {
+            "file": "responsive/bali-bird-park-2/8e4df12cb787-w1200.webp",
+            "width": 1200,
+            "bytes": 290008
+          }
+        ]
+      }
+    },
+    "bali-bird-park-portada.jpg": {
+      "sha256": "40084dea3949e77843766f553cc82cb69bdd4cbcf01519eec0a533e30bb529c3",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/bali-bird-park-portada/40084dea3949-w480.avif",
+            "width": 480,
+            "bytes": 24529
+          },
+          {
+            "file": "responsive/bali-bird-park-portada/40084dea3949-w768.avif",
+            "width": 768,
+            "bytes": 57020
+          },
+          {
+            "file": "responsive/bali-bird-park-portada/40084dea3949-w1200.avif",
+            "width": 1200,
+            "bytes": 131982
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/bali-bird-park-portada/40084dea3949-w480.webp",
+            "width": 480,
+            "bytes": 35490
+          },
+          {
+            "file": "responsive/bali-bird-park-portada/40084dea3949-w768.webp",
+            "width": 768,
+            "bytes": 83984
+          },
+          {
+            "file": "responsive/bali-bird-park-portada/40084dea3949-w1200.webp",
+            "width": 1200,
+            "bytes": 196118
+          }
+        ]
+      }
+    },
     "bali-safari-1.jpg": {
       "sha256": "e15cc2431c87fc4f423ac666cdc7bad7fb4a9bea25a99eb168f822cf0e086e4f",
       "original_width": 1200,
@@ -37453,6 +37630,124 @@
             "file": "responsive/hidden-mickey-epcot-marruecos/a7edf34d36df-w1200.webp",
             "width": 1200,
             "bytes": 159918
+          }
+        ]
+      }
+    },
+    "hirakata-park-1.jpg": {
+      "sha256": "87ad0eaf7219d11bbb3d951b64bca78a6090fe6da0035b22cec348ba9936ada2",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/hirakata-park-1/87ad0eaf7219-w480.avif",
+            "width": 480,
+            "bytes": 12773
+          },
+          {
+            "file": "responsive/hirakata-park-1/87ad0eaf7219-w768.avif",
+            "width": 768,
+            "bytes": 26950
+          },
+          {
+            "file": "responsive/hirakata-park-1/87ad0eaf7219-w1200.avif",
+            "width": 1200,
+            "bytes": 47764
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/hirakata-park-1/87ad0eaf7219-w480.webp",
+            "width": 480,
+            "bytes": 21024
+          },
+          {
+            "file": "responsive/hirakata-park-1/87ad0eaf7219-w768.webp",
+            "width": 768,
+            "bytes": 46316
+          },
+          {
+            "file": "responsive/hirakata-park-1/87ad0eaf7219-w1200.webp",
+            "width": 1200,
+            "bytes": 87818
+          }
+        ]
+      }
+    },
+    "hirakata-park-portada.jpg": {
+      "sha256": "cc1b15a03a0d436616e5a2b815ac5215d2b26cddf63937e76b11b1aaeec4f760",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/hirakata-park-portada/cc1b15a03a0d-w480.avif",
+            "width": 480,
+            "bytes": 22650
+          },
+          {
+            "file": "responsive/hirakata-park-portada/cc1b15a03a0d-w768.avif",
+            "width": 768,
+            "bytes": 43280
+          },
+          {
+            "file": "responsive/hirakata-park-portada/cc1b15a03a0d-w1200.avif",
+            "width": 1200,
+            "bytes": 74710
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/hirakata-park-portada/cc1b15a03a0d-w480.webp",
+            "width": 480,
+            "bytes": 32070
+          },
+          {
+            "file": "responsive/hirakata-park-portada/cc1b15a03a0d-w768.webp",
+            "width": 768,
+            "bytes": 68014
+          },
+          {
+            "file": "responsive/hirakata-park-portada/cc1b15a03a0d-w1200.webp",
+            "width": 1200,
+            "bytes": 130538
           }
         ]
       }
@@ -103865,6 +104160,124 @@
             "file": "responsive/yomiuriland-portada/f083c6811d99-w1200.webp",
             "width": 1200,
             "bytes": 119676
+          }
+        ]
+      }
+    },
+    "yorkshire-wildlife-park-1.jpg": {
+      "sha256": "a8ac00c1b304d24c4c3220c16d70b23297e9842ebce7ff44418f0de01c81266b",
+      "original_width": 1200,
+      "original_height": 797,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/yorkshire-wildlife-park-1/a8ac00c1b304-w480.avif",
+            "width": 480,
+            "bytes": 19349
+          },
+          {
+            "file": "responsive/yorkshire-wildlife-park-1/a8ac00c1b304-w768.avif",
+            "width": 768,
+            "bytes": 35706
+          },
+          {
+            "file": "responsive/yorkshire-wildlife-park-1/a8ac00c1b304-w1200.avif",
+            "width": 1200,
+            "bytes": 60918
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/yorkshire-wildlife-park-1/a8ac00c1b304-w480.webp",
+            "width": 480,
+            "bytes": 32168
+          },
+          {
+            "file": "responsive/yorkshire-wildlife-park-1/a8ac00c1b304-w768.webp",
+            "width": 768,
+            "bytes": 63724
+          },
+          {
+            "file": "responsive/yorkshire-wildlife-park-1/a8ac00c1b304-w1200.webp",
+            "width": 1200,
+            "bytes": 115838
+          }
+        ]
+      }
+    },
+    "yorkshire-wildlife-park-portada.jpg": {
+      "sha256": "46b832b5db3ecb56ac43311c139c008485587818d5697b47e20003809faa22e1",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/yorkshire-wildlife-park-portada/46b832b5db3e-w480.avif",
+            "width": 480,
+            "bytes": 6277
+          },
+          {
+            "file": "responsive/yorkshire-wildlife-park-portada/46b832b5db3e-w768.avif",
+            "width": 768,
+            "bytes": 11540
+          },
+          {
+            "file": "responsive/yorkshire-wildlife-park-portada/46b832b5db3e-w1200.avif",
+            "width": 1200,
+            "bytes": 20880
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/yorkshire-wildlife-park-portada/46b832b5db3e-w480.webp",
+            "width": 480,
+            "bytes": 12398
+          },
+          {
+            "file": "responsive/yorkshire-wildlife-park-portada/46b832b5db3e-w768.webp",
+            "width": 768,
+            "bytes": 24662
+          },
+          {
+            "file": "responsive/yorkshire-wildlife-park-portada/46b832b5db3e-w1200.webp",
+            "width": 1200,
+            "bytes": 49480
           }
         ]
       }
