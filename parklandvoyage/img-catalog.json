@@ -23842,6 +23842,266 @@
    "uses": [
     "guia"
    ]
+  },
+  "toronto-zoo-portada.jpg": {
+   "park": "toronto-zoo",
+   "ride": null,
+   "shows": "Cebras pastando en un recinto amplio de la zona de África del Toronto Zoo",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "toronto-zoo-1.jpg": {
+   "park": "toronto-zoo",
+   "ride": null,
+   "shows": "Pingüinos africanos en la piscina exterior del Toronto Zoo",
+   "width": 1200,
+   "height": 801,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "toronto-zoo-2.jpg": {
+   "park": "toronto-zoo",
+   "ride": null,
+   "shows": "Recinto con vegetación, cascada y una cabaña de techo de paja en el Toronto Zoo",
+   "width": 1200,
+   "height": 801,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "columbus-zoo-portada.jpg": {
+   "park": "columbus-zoo",
+   "ride": null,
+   "shows": "El cartel de madera de la zona Polar Frontier del Columbus Zoo, con un oso polar",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "columbus-zoo-1.jpg": {
+   "park": "columbus-zoo",
+   "ride": null,
+   "shows": "Casetas de madera de estilo del Oeste dentro del Columbus Zoo",
+   "width": 1200,
+   "height": 831,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "columbus-zoo-2.jpg": {
+   "park": "columbus-zoo",
+   "ride": null,
+   "shows": "El trenecito del Columbus Zoo en el aparcamiento, con toboganes de agua al fondo",
+   "width": 1200,
+   "height": 735,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "acuario-sevilla-portada.jpg": {
+   "park": "acuario-sevilla",
+   "ride": null,
+   "shows": "Un tiburón toro nadando con un banco de peces en el gran tanque del Acuario de Sevilla",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "acuario-sevilla-1.jpg": {
+   "park": "acuario-sevilla",
+   "ride": null,
+   "shows": "La fachada del Acuario de Sevilla, con una familia caminando hacia la entrada",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "acuario-sevilla-2.jpg": {
+   "park": "acuario-sevilla",
+   "ride": null,
+   "shows": "Una tortuga boba en el Acuario de Sevilla",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "werribee-zoo-portada.jpg": {
+   "park": "werribee-zoo",
+   "ride": null,
+   "shows": "Una leona bostezando tumbada en la sabana del Werribee Open Range Zoo",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "werribee-zoo-1.jpg": {
+   "park": "werribee-zoo",
+   "ride": null,
+   "shows": "Un licaón (perro salvaje africano) en el Werribee Open Range Zoo",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "werribee-zoo-2.jpg": {
+   "park": "werribee-zoo",
+   "ride": null,
+   "shows": "Un koala agarrado a un tronco en el Werribee Open Range Zoo",
+   "width": 1200,
+   "height": 901,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "bali-safari-portada.jpg": {
+   "park": "bali-safari",
+   "ride": null,
+   "shows": "Montaña rusa y camino ajardinado en la zona de atracciones de Bali Safari",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "bali-safari-1.jpg": {
+   "park": "bali-safari",
+   "ride": null,
+   "shows": "Un león macho durmiendo sobre una roca en Bali Safari",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "bali-safari-2.jpg": {
+   "park": "bali-safari",
+   "ride": null,
+   "shows": "Un binturong sobre troncos en Bali Safari",
+   "width": 1200,
+   "height": 857,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "nmmba-taiwan-portada.jpg": {
+   "park": "nmmba-taiwan",
+   "ride": null,
+   "shows": "El edificio Waters of Taiwan del Museo Nacional de Biología Marina, con su fachada roja",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "nmmba-taiwan-1.jpg": {
+   "park": "nmmba-taiwan",
+   "ride": null,
+   "shows": "El muro de la entrada del Museo Nacional de Biología Marina y Acuario, con su nombre",
+   "width": 1200,
+   "height": 797,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "nmmba-taiwan-2.jpg": {
+   "park": "nmmba-taiwan",
+   "ride": null,
+   "shows": "El esqueleto de una ballena azul colgado en el vestíbulo del museo",
+   "width": 1200,
+   "height": 901,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sun-world-ha-long-portada.jpg": {
+   "park": "sun-world-ha-long",
+   "ride": null,
+   "shows": "Una cabina del teleférico Queen Cable Car saliendo de la estación de Sun World Ha Long",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sun-world-ha-long-1.jpg": {
+   "park": "sun-world-ha-long",
+   "ride": null,
+   "shows": "La bahía de Ha Long y sus islotes vistos desde el teleférico Queen Cable Car",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
   }
  }
 }

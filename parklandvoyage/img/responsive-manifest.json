@@ -840,6 +840,183 @@
         ]
       }
     },
+    "acuario-sevilla-1.jpg": {
+      "sha256": "765fe43976e6ba8be07906a501858995ea572ded5bff74488d7c40f2d522801e",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/acuario-sevilla-1/765fe43976e6-w480.avif",
+            "width": 480,
+            "bytes": 14420
+          },
+          {
+            "file": "responsive/acuario-sevilla-1/765fe43976e6-w768.avif",
+            "width": 768,
+            "bytes": 30560
+          },
+          {
+            "file": "responsive/acuario-sevilla-1/765fe43976e6-w1200.avif",
+            "width": 1200,
+            "bytes": 60821
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/acuario-sevilla-1/765fe43976e6-w480.webp",
+            "width": 480,
+            "bytes": 24212
+          },
+          {
+            "file": "responsive/acuario-sevilla-1/765fe43976e6-w768.webp",
+            "width": 768,
+            "bytes": 52188
+          },
+          {
+            "file": "responsive/acuario-sevilla-1/765fe43976e6-w1200.webp",
+            "width": 1200,
+            "bytes": 103450
+          }
+        ]
+      }
+    },
+    "acuario-sevilla-2.jpg": {
+      "sha256": "ce6984eedc932c3101cb795f0b8ba7a6ca4a069b1460b4c6c01072ae2403f744",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/acuario-sevilla-2/ce6984eedc93-w480.avif",
+            "width": 480,
+            "bytes": 15377
+          },
+          {
+            "file": "responsive/acuario-sevilla-2/ce6984eedc93-w768.avif",
+            "width": 768,
+            "bytes": 28727
+          },
+          {
+            "file": "responsive/acuario-sevilla-2/ce6984eedc93-w1200.avif",
+            "width": 1200,
+            "bytes": 50900
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/acuario-sevilla-2/ce6984eedc93-w480.webp",
+            "width": 480,
+            "bytes": 26020
+          },
+          {
+            "file": "responsive/acuario-sevilla-2/ce6984eedc93-w768.webp",
+            "width": 768,
+            "bytes": 52284
+          },
+          {
+            "file": "responsive/acuario-sevilla-2/ce6984eedc93-w1200.webp",
+            "width": 1200,
+            "bytes": 97684
+          }
+        ]
+      }
+    },
+    "acuario-sevilla-portada.jpg": {
+      "sha256": "d75161ff7f0de8b0f4c8b46f0e4e9454249001041472cc99e7f09ae48d817870",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/acuario-sevilla-portada/d75161ff7f0d-w480.avif",
+            "width": 480,
+            "bytes": 6215
+          },
+          {
+            "file": "responsive/acuario-sevilla-portada/d75161ff7f0d-w768.avif",
+            "width": 768,
+            "bytes": 10783
+          },
+          {
+            "file": "responsive/acuario-sevilla-portada/d75161ff7f0d-w1200.avif",
+            "width": 1200,
+            "bytes": 17383
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/acuario-sevilla-portada/d75161ff7f0d-w480.webp",
+            "width": 480,
+            "bytes": 12150
+          },
+          {
+            "file": "responsive/acuario-sevilla-portada/d75161ff7f0d-w768.webp",
+            "width": 768,
+            "bytes": 22984
+          },
+          {
+            "file": "responsive/acuario-sevilla-portada/d75161ff7f0d-w1200.webp",
+            "width": 1200,
+            "bytes": 43388
+          }
+        ]
+      }
+    },
     "acuario-zaragoza-1.jpg": {
       "sha256": "77377172f77ff12e6093accc8e165b413bde7d14fecaedcc58d51e5535c6107e",
       "original_width": 1200,
@@ -6773,6 +6950,183 @@
             "file": "responsive/ba-na-hills-portada/7375c182062b-w1200.webp",
             "width": 1200,
             "bytes": 194778
+          }
+        ]
+      }
+    },
+    "bali-safari-1.jpg": {
+      "sha256": "e15cc2431c87fc4f423ac666cdc7bad7fb4a9bea25a99eb168f822cf0e086e4f",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/bali-safari-1/e15cc2431c87-w480.avif",
+            "width": 480,
+            "bytes": 14674
+          },
+          {
+            "file": "responsive/bali-safari-1/e15cc2431c87-w768.avif",
+            "width": 768,
+            "bytes": 34362
+          },
+          {
+            "file": "responsive/bali-safari-1/e15cc2431c87-w1200.avif",
+            "width": 1200,
+            "bytes": 82588
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/bali-safari-1/e15cc2431c87-w480.webp",
+            "width": 480,
+            "bytes": 25202
+          },
+          {
+            "file": "responsive/bali-safari-1/e15cc2431c87-w768.webp",
+            "width": 768,
+            "bytes": 59820
+          },
+          {
+            "file": "responsive/bali-safari-1/e15cc2431c87-w1200.webp",
+            "width": 1200,
+            "bytes": 136750
+          }
+        ]
+      }
+    },
+    "bali-safari-2.jpg": {
+      "sha256": "a128c04839257bb4671887e63d0797d7976a9847e846046250a4d99365ceeda9",
+      "original_width": 1200,
+      "original_height": 857,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/bali-safari-2/a128c0483925-w480.avif",
+            "width": 480,
+            "bytes": 26139
+          },
+          {
+            "file": "responsive/bali-safari-2/a128c0483925-w768.avif",
+            "width": 768,
+            "bytes": 59530
+          },
+          {
+            "file": "responsive/bali-safari-2/a128c0483925-w1200.avif",
+            "width": 1200,
+            "bytes": 126445
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/bali-safari-2/a128c0483925-w480.webp",
+            "width": 480,
+            "bytes": 39830
+          },
+          {
+            "file": "responsive/bali-safari-2/a128c0483925-w768.webp",
+            "width": 768,
+            "bytes": 92500
+          },
+          {
+            "file": "responsive/bali-safari-2/a128c0483925-w1200.webp",
+            "width": 1200,
+            "bytes": 196648
+          }
+        ]
+      }
+    },
+    "bali-safari-portada.jpg": {
+      "sha256": "975b991b183d636ad659e812fa5149c82245350be25f6413c2b4853960b48fe8",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/bali-safari-portada/975b991b183d-w480.avif",
+            "width": 480,
+            "bytes": 21004
+          },
+          {
+            "file": "responsive/bali-safari-portada/975b991b183d-w768.avif",
+            "width": 768,
+            "bytes": 49174
+          },
+          {
+            "file": "responsive/bali-safari-portada/975b991b183d-w1200.avif",
+            "width": 1200,
+            "bytes": 108054
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/bali-safari-portada/975b991b183d-w480.webp",
+            "width": 480,
+            "bytes": 31188
+          },
+          {
+            "file": "responsive/bali-safari-portada/975b991b183d-w768.webp",
+            "width": 768,
+            "bytes": 74754
+          },
+          {
+            "file": "responsive/bali-safari-portada/975b991b183d-w1200.webp",
+            "width": 1200,
+            "bytes": 166772
           }
         ]
       }
@@ -17157,6 +17511,183 @@
             "file": "responsive/columbia-pictures-aquaverse-portada/bdd89b262bcd-w1200.webp",
             "width": 1200,
             "bytes": 161972
+          }
+        ]
+      }
+    },
+    "columbus-zoo-1.jpg": {
+      "sha256": "047057aefd43d5d823e34df071215a59bc95cceb7506e24346d2a0c11b6f6704",
+      "original_width": 1200,
+      "original_height": 831,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/columbus-zoo-1/047057aefd43-w480.avif",
+            "width": 480,
+            "bytes": 36903
+          },
+          {
+            "file": "responsive/columbus-zoo-1/047057aefd43-w768.avif",
+            "width": 768,
+            "bytes": 91696
+          },
+          {
+            "file": "responsive/columbus-zoo-1/047057aefd43-w1200.avif",
+            "width": 1200,
+            "bytes": 212294
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/columbus-zoo-1/047057aefd43-w480.webp",
+            "width": 480,
+            "bytes": 51496
+          },
+          {
+            "file": "responsive/columbus-zoo-1/047057aefd43-w768.webp",
+            "width": 768,
+            "bytes": 128968
+          },
+          {
+            "file": "responsive/columbus-zoo-1/047057aefd43-w1200.webp",
+            "width": 1200,
+            "bytes": 304224
+          }
+        ]
+      }
+    },
+    "columbus-zoo-2.jpg": {
+      "sha256": "df85b74f7e2f8a1ae26b795083bd8893c59a1ac7482aa729cf97df41dddb2c1b",
+      "original_width": 1200,
+      "original_height": 735,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/columbus-zoo-2/df85b74f7e2f-w480.avif",
+            "width": 480,
+            "bytes": 10737
+          },
+          {
+            "file": "responsive/columbus-zoo-2/df85b74f7e2f-w768.avif",
+            "width": 768,
+            "bytes": 22905
+          },
+          {
+            "file": "responsive/columbus-zoo-2/df85b74f7e2f-w1200.avif",
+            "width": 1200,
+            "bytes": 52854
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/columbus-zoo-2/df85b74f7e2f-w480.webp",
+            "width": 480,
+            "bytes": 19300
+          },
+          {
+            "file": "responsive/columbus-zoo-2/df85b74f7e2f-w768.webp",
+            "width": 768,
+            "bytes": 43344
+          },
+          {
+            "file": "responsive/columbus-zoo-2/df85b74f7e2f-w1200.webp",
+            "width": 1200,
+            "bytes": 97856
+          }
+        ]
+      }
+    },
+    "columbus-zoo-portada.jpg": {
+      "sha256": "d71c2427e04b4d5e6c9c3bf0ae78d4efc39af74b816e2f6f6bfba324e949f103",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/columbus-zoo-portada/d71c2427e04b-w480.avif",
+            "width": 480,
+            "bytes": 15711
+          },
+          {
+            "file": "responsive/columbus-zoo-portada/d71c2427e04b-w768.avif",
+            "width": 768,
+            "bytes": 32264
+          },
+          {
+            "file": "responsive/columbus-zoo-portada/d71c2427e04b-w1200.avif",
+            "width": 1200,
+            "bytes": 71200
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/columbus-zoo-portada/d71c2427e04b-w480.webp",
+            "width": 480,
+            "bytes": 25526
+          },
+          {
+            "file": "responsive/columbus-zoo-portada/d71c2427e04b-w768.webp",
+            "width": 768,
+            "bytes": 55374
+          },
+          {
+            "file": "responsive/columbus-zoo-portada/d71c2427e04b-w1200.webp",
+            "width": 1200,
+            "bytes": 129576
           }
         ]
       }
@@ -56385,6 +56916,183 @@
         ]
       }
     },
+    "nmmba-taiwan-1.jpg": {
+      "sha256": "bb0b7635413d12d64f1ddcdc715ebacf130ad9fa26982a15214ebd46bb413acc",
+      "original_width": 1200,
+      "original_height": 797,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/nmmba-taiwan-1/bb0b7635413d-w480.avif",
+            "width": 480,
+            "bytes": 10916
+          },
+          {
+            "file": "responsive/nmmba-taiwan-1/bb0b7635413d-w768.avif",
+            "width": 768,
+            "bytes": 22745
+          },
+          {
+            "file": "responsive/nmmba-taiwan-1/bb0b7635413d-w1200.avif",
+            "width": 1200,
+            "bytes": 42552
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/nmmba-taiwan-1/bb0b7635413d-w480.webp",
+            "width": 480,
+            "bytes": 20036
+          },
+          {
+            "file": "responsive/nmmba-taiwan-1/bb0b7635413d-w768.webp",
+            "width": 768,
+            "bytes": 42554
+          },
+          {
+            "file": "responsive/nmmba-taiwan-1/bb0b7635413d-w1200.webp",
+            "width": 1200,
+            "bytes": 84100
+          }
+        ]
+      }
+    },
+    "nmmba-taiwan-2.jpg": {
+      "sha256": "467634397104b03a0d22ae6fa3c5f4a957c7c093a277371b367224197d77a615",
+      "original_width": 1200,
+      "original_height": 901,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/nmmba-taiwan-2/467634397104-w480.avif",
+            "width": 480,
+            "bytes": 14708
+          },
+          {
+            "file": "responsive/nmmba-taiwan-2/467634397104-w768.avif",
+            "width": 768,
+            "bytes": 30074
+          },
+          {
+            "file": "responsive/nmmba-taiwan-2/467634397104-w1200.avif",
+            "width": 1200,
+            "bytes": 60183
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/nmmba-taiwan-2/467634397104-w480.webp",
+            "width": 480,
+            "bytes": 26176
+          },
+          {
+            "file": "responsive/nmmba-taiwan-2/467634397104-w768.webp",
+            "width": 768,
+            "bytes": 57006
+          },
+          {
+            "file": "responsive/nmmba-taiwan-2/467634397104-w1200.webp",
+            "width": 1200,
+            "bytes": 116822
+          }
+        ]
+      }
+    },
+    "nmmba-taiwan-portada.jpg": {
+      "sha256": "d5ea7255c9341a55f23f0cf08bf449de625a120cfe91c56405d06934fb3dd192",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/nmmba-taiwan-portada/d5ea7255c934-w480.avif",
+            "width": 480,
+            "bytes": 8125
+          },
+          {
+            "file": "responsive/nmmba-taiwan-portada/d5ea7255c934-w768.avif",
+            "width": 768,
+            "bytes": 15997
+          },
+          {
+            "file": "responsive/nmmba-taiwan-portada/d5ea7255c934-w1200.avif",
+            "width": 1200,
+            "bytes": 32714
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/nmmba-taiwan-portada/d5ea7255c934-w480.webp",
+            "width": 480,
+            "bytes": 14898
+          },
+          {
+            "file": "responsive/nmmba-taiwan-portada/d5ea7255c934-w768.webp",
+            "width": 768,
+            "bytes": 32066
+          },
+          {
+            "file": "responsive/nmmba-taiwan-portada/d5ea7255c934-w1200.webp",
+            "width": 1200,
+            "bytes": 70710
+          }
+        ]
+      }
+    },
     "nong-nooch-1.jpg": {
       "sha256": "90be44efc1bf22811045e098b5a6252941695678ab951464204206099e95deb4",
       "original_width": 1200,
@@ -79985,6 +80693,124 @@
         ]
       }
     },
+    "sun-world-ha-long-1.jpg": {
+      "sha256": "50dacd6640e54aa98014aec8789308cbe03e6406677c73f7bef8e35b10801810",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/sun-world-ha-long-1/50dacd6640e5-w480.avif",
+            "width": 480,
+            "bytes": 3354
+          },
+          {
+            "file": "responsive/sun-world-ha-long-1/50dacd6640e5-w768.avif",
+            "width": 768,
+            "bytes": 6263
+          },
+          {
+            "file": "responsive/sun-world-ha-long-1/50dacd6640e5-w1200.avif",
+            "width": 1200,
+            "bytes": 13361
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/sun-world-ha-long-1/50dacd6640e5-w480.webp",
+            "width": 480,
+            "bytes": 7158
+          },
+          {
+            "file": "responsive/sun-world-ha-long-1/50dacd6640e5-w768.webp",
+            "width": 768,
+            "bytes": 16558
+          },
+          {
+            "file": "responsive/sun-world-ha-long-1/50dacd6640e5-w1200.webp",
+            "width": 1200,
+            "bytes": 42966
+          }
+        ]
+      }
+    },
+    "sun-world-ha-long-portada.jpg": {
+      "sha256": "d814ccfcc3b913673c20e59c6c9278e7523407e82e4cc5bea76485234dd8261e",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/sun-world-ha-long-portada/d814ccfcc3b9-w480.avif",
+            "width": 480,
+            "bytes": 9603
+          },
+          {
+            "file": "responsive/sun-world-ha-long-portada/d814ccfcc3b9-w768.avif",
+            "width": 768,
+            "bytes": 20218
+          },
+          {
+            "file": "responsive/sun-world-ha-long-portada/d814ccfcc3b9-w1200.avif",
+            "width": 1200,
+            "bytes": 43332
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/sun-world-ha-long-portada/d814ccfcc3b9-w480.webp",
+            "width": 480,
+            "bytes": 16380
+          },
+          {
+            "file": "responsive/sun-world-ha-long-portada/d814ccfcc3b9-w768.webp",
+            "width": 768,
+            "bytes": 36924
+          },
+          {
+            "file": "responsive/sun-world-ha-long-portada/d814ccfcc3b9-w1200.webp",
+            "width": 1200,
+            "bytes": 82624
+          }
+        ]
+      }
+    },
     "sunshine-aquarium-1.jpg": {
       "sha256": "65565f56cf1d465a45dc43b2720f82923ffc2e478552b883d2fddf548628c1c4",
       "original_width": 1200,
@@ -91077,6 +91903,183 @@
         ]
       }
     },
+    "toronto-zoo-1.jpg": {
+      "sha256": "ee54f5737dec5325b8465a459239cfb47aba48babefcc4a62ee907610b7034d0",
+      "original_width": 1200,
+      "original_height": 801,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/toronto-zoo-1/ee54f5737dec-w480.avif",
+            "width": 480,
+            "bytes": 22181
+          },
+          {
+            "file": "responsive/toronto-zoo-1/ee54f5737dec-w768.avif",
+            "width": 768,
+            "bytes": 52820
+          },
+          {
+            "file": "responsive/toronto-zoo-1/ee54f5737dec-w1200.avif",
+            "width": 1200,
+            "bytes": 127048
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/toronto-zoo-1/ee54f5737dec-w480.webp",
+            "width": 480,
+            "bytes": 33830
+          },
+          {
+            "file": "responsive/toronto-zoo-1/ee54f5737dec-w768.webp",
+            "width": 768,
+            "bytes": 82516
+          },
+          {
+            "file": "responsive/toronto-zoo-1/ee54f5737dec-w1200.webp",
+            "width": 1200,
+            "bytes": 195690
+          }
+        ]
+      }
+    },
+    "toronto-zoo-2.jpg": {
+      "sha256": "d0b9cc74df5b182aa295944bf7729e3ef92b8f926c9a55c37333e99dd58b44a5",
+      "original_width": 1200,
+      "original_height": 801,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/toronto-zoo-2/d0b9cc74df5b-w480.avif",
+            "width": 480,
+            "bytes": 41361
+          },
+          {
+            "file": "responsive/toronto-zoo-2/d0b9cc74df5b-w768.avif",
+            "width": 768,
+            "bytes": 94630
+          },
+          {
+            "file": "responsive/toronto-zoo-2/d0b9cc74df5b-w1200.avif",
+            "width": 1200,
+            "bytes": 209564
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/toronto-zoo-2/d0b9cc74df5b-w480.webp",
+            "width": 480,
+            "bytes": 57220
+          },
+          {
+            "file": "responsive/toronto-zoo-2/d0b9cc74df5b-w768.webp",
+            "width": 768,
+            "bytes": 133940
+          },
+          {
+            "file": "responsive/toronto-zoo-2/d0b9cc74df5b-w1200.webp",
+            "width": 1200,
+            "bytes": 301210
+          }
+        ]
+      }
+    },
+    "toronto-zoo-portada.jpg": {
+      "sha256": "547a6313859dd160d4b8b71b27f7d54fbc45e75c02ef0aa4c5f2101363c0970f",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/toronto-zoo-portada/547a6313859d-w480.avif",
+            "width": 480,
+            "bytes": 11385
+          },
+          {
+            "file": "responsive/toronto-zoo-portada/547a6313859d-w768.avif",
+            "width": 768,
+            "bytes": 26572
+          },
+          {
+            "file": "responsive/toronto-zoo-portada/547a6313859d-w1200.avif",
+            "width": 1200,
+            "bytes": 59722
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/toronto-zoo-portada/547a6313859d-w480.webp",
+            "width": 480,
+            "bytes": 20692
+          },
+          {
+            "file": "responsive/toronto-zoo-portada/547a6313859d-w768.webp",
+            "width": 768,
+            "bytes": 48846
+          },
+          {
+            "file": "responsive/toronto-zoo-portada/547a6313859d-w1200.webp",
+            "width": 1200,
+            "bytes": 111168
+          }
+        ]
+      }
+    },
     "toverland-1.jpg": {
       "sha256": "0238a5bc7e73226bab6516c1abfbd92ebcf6ba4d702137064564db571843d2b6",
       "original_width": 1200,
@@ -99392,6 +100395,183 @@
             "file": "responsive/wdw-wedding-pavilion-1/3e1bfa308688-w1200.webp",
             "width": 1200,
             "bytes": 90632
+          }
+        ]
+      }
+    },
+    "werribee-zoo-1.jpg": {
+      "sha256": "a576c14795199b6a85451c1fb858f379fc53ef8c3940ba91dba13e675aa90c1a",
+      "original_width": 1200,
+      "original_height": 800,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/werribee-zoo-1/a576c1479519-w480.avif",
+            "width": 480,
+            "bytes": 21929
+          },
+          {
+            "file": "responsive/werribee-zoo-1/a576c1479519-w768.avif",
+            "width": 768,
+            "bytes": 41597
+          },
+          {
+            "file": "responsive/werribee-zoo-1/a576c1479519-w1200.avif",
+            "width": 1200,
+            "bytes": 76289
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/werribee-zoo-1/a576c1479519-w480.webp",
+            "width": 480,
+            "bytes": 35212
+          },
+          {
+            "file": "responsive/werribee-zoo-1/a576c1479519-w768.webp",
+            "width": 768,
+            "bytes": 71558
+          },
+          {
+            "file": "responsive/werribee-zoo-1/a576c1479519-w1200.webp",
+            "width": 1200,
+            "bytes": 133586
+          }
+        ]
+      }
+    },
+    "werribee-zoo-2.jpg": {
+      "sha256": "11750715815f206e87c17530956278feac822b4fb661008a53e9c9311b19a9cc",
+      "original_width": 1200,
+      "original_height": 901,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/werribee-zoo-2/11750715815f-w480.avif",
+            "width": 480,
+            "bytes": 19361
+          },
+          {
+            "file": "responsive/werribee-zoo-2/11750715815f-w768.avif",
+            "width": 768,
+            "bytes": 44011
+          },
+          {
+            "file": "responsive/werribee-zoo-2/11750715815f-w1200.avif",
+            "width": 1200,
+            "bytes": 94127
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/werribee-zoo-2/11750715815f-w480.webp",
+            "width": 480,
+            "bytes": 30880
+          },
+          {
+            "file": "responsive/werribee-zoo-2/11750715815f-w768.webp",
+            "width": 768,
+            "bytes": 73052
+          },
+          {
+            "file": "responsive/werribee-zoo-2/11750715815f-w1200.webp",
+            "width": 1200,
+            "bytes": 153808
+          }
+        ]
+      }
+    },
+    "werribee-zoo-portada.jpg": {
+      "sha256": "926f96752bc4206e2fc14b3d3e305d3c5fa3b2084b0504acd2cf53820af1e3ea",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/werribee-zoo-portada/926f96752bc4-w480.avif",
+            "width": 480,
+            "bytes": 9667
+          },
+          {
+            "file": "responsive/werribee-zoo-portada/926f96752bc4-w768.avif",
+            "width": 768,
+            "bytes": 20197
+          },
+          {
+            "file": "responsive/werribee-zoo-portada/926f96752bc4-w1200.avif",
+            "width": 1200,
+            "bytes": 44142
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/werribee-zoo-portada/926f96752bc4-w480.webp",
+            "width": 480,
+            "bytes": 17708
+          },
+          {
+            "file": "responsive/werribee-zoo-portada/926f96752bc4-w768.webp",
+            "width": 768,
+            "bytes": 39164
+          },
+          {
+            "file": "responsive/werribee-zoo-portada/926f96752bc4-w1200.webp",
+            "width": 1200,
+            "bytes": 86442
           }
         ]
       }
