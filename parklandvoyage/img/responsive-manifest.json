@@ -4889,6 +4889,124 @@
         ]
       }
     },
+    "aquario-de-sao-paulo-1.jpg": {
+      "sha256": "e2d5d413b46d0a844b0e2b85860b34505139c23bebc45c37bb2145b70a4cff7d",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/aquario-de-sao-paulo-1/e2d5d413b46d-w480.avif",
+            "width": 480,
+            "bytes": 12482
+          },
+          {
+            "file": "responsive/aquario-de-sao-paulo-1/e2d5d413b46d-w768.avif",
+            "width": 768,
+            "bytes": 23649
+          },
+          {
+            "file": "responsive/aquario-de-sao-paulo-1/e2d5d413b46d-w1200.avif",
+            "width": 1200,
+            "bytes": 44717
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/aquario-de-sao-paulo-1/e2d5d413b46d-w480.webp",
+            "width": 480,
+            "bytes": 25232
+          },
+          {
+            "file": "responsive/aquario-de-sao-paulo-1/e2d5d413b46d-w768.webp",
+            "width": 768,
+            "bytes": 48724
+          },
+          {
+            "file": "responsive/aquario-de-sao-paulo-1/e2d5d413b46d-w1200.webp",
+            "width": 1200,
+            "bytes": 96414
+          }
+        ]
+      }
+    },
+    "aquario-de-sao-paulo-portada.jpg": {
+      "sha256": "402f0076317a1934ed638d9fe6ed56aeb9447481f126222378875d7e20825f70",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/aquario-de-sao-paulo-portada/402f0076317a-w480.avif",
+            "width": 480,
+            "bytes": 14167
+          },
+          {
+            "file": "responsive/aquario-de-sao-paulo-portada/402f0076317a-w768.avif",
+            "width": 768,
+            "bytes": 29262
+          },
+          {
+            "file": "responsive/aquario-de-sao-paulo-portada/402f0076317a-w1200.avif",
+            "width": 1200,
+            "bytes": 58545
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/aquario-de-sao-paulo-portada/402f0076317a-w480.webp",
+            "width": 480,
+            "bytes": 25206
+          },
+          {
+            "file": "responsive/aquario-de-sao-paulo-portada/402f0076317a-w768.webp",
+            "width": 768,
+            "bytes": 53700
+          },
+          {
+            "file": "responsive/aquario-de-sao-paulo-portada/402f0076317a-w1200.webp",
+            "width": 1200,
+            "bytes": 114976
+          }
+        ]
+      }
+    },
     "aquario-portada.jpg": {
       "sha256": "db3df9857e70c59239b8dda069673c7fb7516515f7a35743f29f4870528d623d",
       "original_width": 1600,
@@ -11788,6 +11906,183 @@
             "file": "responsive/bronx-zoo-portada/79a0ede63162-w1200.webp",
             "width": 1200,
             "bytes": 143040
+          }
+        ]
+      }
+    },
+    "brookfield-zoo-1.jpg": {
+      "sha256": "943040943a0a96dd28b6b73124508f89ddfb0029a3d80131b27943ba90c9a197",
+      "original_width": 1200,
+      "original_height": 839,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/brookfield-zoo-1/943040943a0a-w480.avif",
+            "width": 480,
+            "bytes": 15868
+          },
+          {
+            "file": "responsive/brookfield-zoo-1/943040943a0a-w768.avif",
+            "width": 768,
+            "bytes": 34480
+          },
+          {
+            "file": "responsive/brookfield-zoo-1/943040943a0a-w1200.avif",
+            "width": 1200,
+            "bytes": 73844
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/brookfield-zoo-1/943040943a0a-w480.webp",
+            "width": 480,
+            "bytes": 27136
+          },
+          {
+            "file": "responsive/brookfield-zoo-1/943040943a0a-w768.webp",
+            "width": 768,
+            "bytes": 60812
+          },
+          {
+            "file": "responsive/brookfield-zoo-1/943040943a0a-w1200.webp",
+            "width": 1200,
+            "bytes": 131186
+          }
+        ]
+      }
+    },
+    "brookfield-zoo-2.jpg": {
+      "sha256": "51dad5deb05d4f34c728dd31f7a341326a5716c1ac3a9ec87ba38d64217ab573",
+      "original_width": 1200,
+      "original_height": 704,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/brookfield-zoo-2/51dad5deb05d-w480.avif",
+            "width": 480,
+            "bytes": 6086
+          },
+          {
+            "file": "responsive/brookfield-zoo-2/51dad5deb05d-w768.avif",
+            "width": 768,
+            "bytes": 11285
+          },
+          {
+            "file": "responsive/brookfield-zoo-2/51dad5deb05d-w1200.avif",
+            "width": 1200,
+            "bytes": 22114
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/brookfield-zoo-2/51dad5deb05d-w480.webp",
+            "width": 480,
+            "bytes": 13036
+          },
+          {
+            "file": "responsive/brookfield-zoo-2/51dad5deb05d-w768.webp",
+            "width": 768,
+            "bytes": 27492
+          },
+          {
+            "file": "responsive/brookfield-zoo-2/51dad5deb05d-w1200.webp",
+            "width": 1200,
+            "bytes": 55752
+          }
+        ]
+      }
+    },
+    "brookfield-zoo-portada.jpg": {
+      "sha256": "ac51f596cd4318682978c16b3fb882c0f7794cd5a854efae3f4b2e39f34e48ab",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/brookfield-zoo-portada/ac51f596cd43-w480.avif",
+            "width": 480,
+            "bytes": 4381
+          },
+          {
+            "file": "responsive/brookfield-zoo-portada/ac51f596cd43-w768.avif",
+            "width": 768,
+            "bytes": 8247
+          },
+          {
+            "file": "responsive/brookfield-zoo-portada/ac51f596cd43-w1200.avif",
+            "width": 1200,
+            "bytes": 16250
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/brookfield-zoo-portada/ac51f596cd43-w480.webp",
+            "width": 480,
+            "bytes": 8698
+          },
+          {
+            "file": "responsive/brookfield-zoo-portada/ac51f596cd43-w768.webp",
+            "width": 768,
+            "bytes": 17654
+          },
+          {
+            "file": "responsive/brookfield-zoo-portada/ac51f596cd43-w1200.webp",
+            "width": 1200,
+            "bytes": 36288
           }
         ]
       }
@@ -33858,6 +34153,183 @@
         ]
       }
     },
+    "fun-spot-america-1.jpg": {
+      "sha256": "2eb5171a2de17ec8cd18d3ef18f4de384bbd0658e784237376a446e721a7f30b",
+      "original_width": 1200,
+      "original_height": 675,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/fun-spot-america-1/2eb5171a2de1-w480.avif",
+            "width": 480,
+            "bytes": 21500
+          },
+          {
+            "file": "responsive/fun-spot-america-1/2eb5171a2de1-w768.avif",
+            "width": 768,
+            "bytes": 46201
+          },
+          {
+            "file": "responsive/fun-spot-america-1/2eb5171a2de1-w1200.avif",
+            "width": 1200,
+            "bytes": 100085
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/fun-spot-america-1/2eb5171a2de1-w480.webp",
+            "width": 480,
+            "bytes": 29058
+          },
+          {
+            "file": "responsive/fun-spot-america-1/2eb5171a2de1-w768.webp",
+            "width": 768,
+            "bytes": 66638
+          },
+          {
+            "file": "responsive/fun-spot-america-1/2eb5171a2de1-w1200.webp",
+            "width": 1200,
+            "bytes": 147542
+          }
+        ]
+      }
+    },
+    "fun-spot-america-2.jpg": {
+      "sha256": "4ee31fc36d61d00482c0888678f1364e6bcc76b6417ade1489e0a657575db85b",
+      "original_width": 1200,
+      "original_height": 675,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/fun-spot-america-2/4ee31fc36d61-w480.avif",
+            "width": 480,
+            "bytes": 22827
+          },
+          {
+            "file": "responsive/fun-spot-america-2/4ee31fc36d61-w768.avif",
+            "width": 768,
+            "bytes": 47511
+          },
+          {
+            "file": "responsive/fun-spot-america-2/4ee31fc36d61-w1200.avif",
+            "width": 1200,
+            "bytes": 97973
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/fun-spot-america-2/4ee31fc36d61-w480.webp",
+            "width": 480,
+            "bytes": 32702
+          },
+          {
+            "file": "responsive/fun-spot-america-2/4ee31fc36d61-w768.webp",
+            "width": 768,
+            "bytes": 72846
+          },
+          {
+            "file": "responsive/fun-spot-america-2/4ee31fc36d61-w1200.webp",
+            "width": 1200,
+            "bytes": 152820
+          }
+        ]
+      }
+    },
+    "fun-spot-america-portada.jpg": {
+      "sha256": "3bf6c7acfbf3ab91d0d9ca61e039b6cad732caba96f9e7f894b9c089a904f8ac",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/fun-spot-america-portada/3bf6c7acfbf3-w480.avif",
+            "width": 480,
+            "bytes": 16127
+          },
+          {
+            "file": "responsive/fun-spot-america-portada/3bf6c7acfbf3-w768.avif",
+            "width": 768,
+            "bytes": 34059
+          },
+          {
+            "file": "responsive/fun-spot-america-portada/3bf6c7acfbf3-w1200.avif",
+            "width": 1200,
+            "bytes": 64643
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/fun-spot-america-portada/3bf6c7acfbf3-w480.webp",
+            "width": 480,
+            "bytes": 22862
+          },
+          {
+            "file": "responsive/fun-spot-america-portada/3bf6c7acfbf3-w768.webp",
+            "width": 768,
+            "bytes": 50572
+          },
+          {
+            "file": "responsive/fun-spot-america-portada/3bf6c7acfbf3-w1200.webp",
+            "width": 1200,
+            "bytes": 103170
+          }
+        ]
+      }
+    },
     "fury-325-carowinds.jpg": {
       "sha256": "4fe6b94dac140a3e05b41dc1319c9dbb337f6d687d07ef322e534cf6f2b5b7f9",
       "original_width": 2528,
@@ -49375,6 +49847,65 @@
         ]
       }
     },
+    "legoland-discovery-center-dallas-portada.jpg": {
+      "sha256": "5c9ebe9aee9d01f55c0e119506645348c26a847e1e0ede3ba9cf3dab7a9d57a0",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/legoland-discovery-center-dallas-portada/5c9ebe9aee9d-w480.avif",
+            "width": 480,
+            "bytes": 8585
+          },
+          {
+            "file": "responsive/legoland-discovery-center-dallas-portada/5c9ebe9aee9d-w768.avif",
+            "width": 768,
+            "bytes": 15821
+          },
+          {
+            "file": "responsive/legoland-discovery-center-dallas-portada/5c9ebe9aee9d-w1200.avif",
+            "width": 1200,
+            "bytes": 27836
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/legoland-discovery-center-dallas-portada/5c9ebe9aee9d-w480.webp",
+            "width": 480,
+            "bytes": 15530
+          },
+          {
+            "file": "responsive/legoland-discovery-center-dallas-portada/5c9ebe9aee9d-w768.webp",
+            "width": 768,
+            "bytes": 29922
+          },
+          {
+            "file": "responsive/legoland-discovery-center-dallas-portada/5c9ebe9aee9d-w1200.webp",
+            "width": 1200,
+            "bytes": 55424
+          }
+        ]
+      }
+    },
     "legoland-discovery-tokyo-1.jpg": {
       "sha256": "0c3abf9416d3917b3d84895755810b0644bee61434196546b6eb5857594d8a21",
       "original_width": 1200,
@@ -52904,6 +53435,183 @@
         ]
       }
     },
+    "lowry-park-zoo-1.jpg": {
+      "sha256": "bcd633521cbc041c84b43c1c9dc3c0619ed2b1ff3e1dbd1078c20b15ac442fa0",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/lowry-park-zoo-1/bcd633521cbc-w480.avif",
+            "width": 480,
+            "bytes": 32326
+          },
+          {
+            "file": "responsive/lowry-park-zoo-1/bcd633521cbc-w768.avif",
+            "width": 768,
+            "bytes": 74225
+          },
+          {
+            "file": "responsive/lowry-park-zoo-1/bcd633521cbc-w1200.avif",
+            "width": 1200,
+            "bytes": 164585
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/lowry-park-zoo-1/bcd633521cbc-w480.webp",
+            "width": 480,
+            "bytes": 45634
+          },
+          {
+            "file": "responsive/lowry-park-zoo-1/bcd633521cbc-w768.webp",
+            "width": 768,
+            "bytes": 104662
+          },
+          {
+            "file": "responsive/lowry-park-zoo-1/bcd633521cbc-w1200.webp",
+            "width": 1200,
+            "bytes": 239150
+          }
+        ]
+      }
+    },
+    "lowry-park-zoo-2.jpg": {
+      "sha256": "cc80e4499b5ccc1f490301c45341fc5814f59532be8afc2403b42ca020e54923",
+      "original_width": 1200,
+      "original_height": 800,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/lowry-park-zoo-2/cc80e4499b5c-w480.avif",
+            "width": 480,
+            "bytes": 15044
+          },
+          {
+            "file": "responsive/lowry-park-zoo-2/cc80e4499b5c-w768.avif",
+            "width": 768,
+            "bytes": 31261
+          },
+          {
+            "file": "responsive/lowry-park-zoo-2/cc80e4499b5c-w1200.avif",
+            "width": 1200,
+            "bytes": 66057
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/lowry-park-zoo-2/cc80e4499b5c-w480.webp",
+            "width": 480,
+            "bytes": 24116
+          },
+          {
+            "file": "responsive/lowry-park-zoo-2/cc80e4499b5c-w768.webp",
+            "width": 768,
+            "bytes": 52174
+          },
+          {
+            "file": "responsive/lowry-park-zoo-2/cc80e4499b5c-w1200.webp",
+            "width": 1200,
+            "bytes": 111642
+          }
+        ]
+      }
+    },
+    "lowry-park-zoo-portada.jpg": {
+      "sha256": "5306f16093e3e54e02cb7da4bffca4e8e33f91a8e5eb9a2895ef658eb44d6bf9",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/lowry-park-zoo-portada/5306f16093e3-w480.avif",
+            "width": 480,
+            "bytes": 24922
+          },
+          {
+            "file": "responsive/lowry-park-zoo-portada/5306f16093e3-w768.avif",
+            "width": 768,
+            "bytes": 57956
+          },
+          {
+            "file": "responsive/lowry-park-zoo-portada/5306f16093e3-w1200.avif",
+            "width": 1200,
+            "bytes": 135540
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/lowry-park-zoo-portada/5306f16093e3-w480.webp",
+            "width": 480,
+            "bytes": 34256
+          },
+          {
+            "file": "responsive/lowry-park-zoo-portada/5306f16093e3-w768.webp",
+            "width": 768,
+            "bytes": 80596
+          },
+          {
+            "file": "responsive/lowry-park-zoo-portada/5306f16093e3-w1200.webp",
+            "width": 1200,
+            "bytes": 186190
+          }
+        ]
+      }
+    },
     "luna-park-melbourne-1.jpg": {
       "sha256": "989d153c1cf6eddfeec15196d94fedf8b113dcb2d302acf7cdde096e1c3ace70",
       "original_width": 1200,
@@ -53612,6 +54320,124 @@
         ]
       }
     },
+    "madame-tussauds-hollywood-1.jpg": {
+      "sha256": "9771d2a3504a6aa4b25e8c94e0743dcf3b900b4812b4ec9c482d967ede580164",
+      "original_width": 1200,
+      "original_height": 884,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/madame-tussauds-hollywood-1/9771d2a3504a-w480.avif",
+            "width": 480,
+            "bytes": 18533
+          },
+          {
+            "file": "responsive/madame-tussauds-hollywood-1/9771d2a3504a-w768.avif",
+            "width": 768,
+            "bytes": 31441
+          },
+          {
+            "file": "responsive/madame-tussauds-hollywood-1/9771d2a3504a-w1200.avif",
+            "width": 1200,
+            "bytes": 50539
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/madame-tussauds-hollywood-1/9771d2a3504a-w480.webp",
+            "width": 480,
+            "bytes": 30564
+          },
+          {
+            "file": "responsive/madame-tussauds-hollywood-1/9771d2a3504a-w768.webp",
+            "width": 768,
+            "bytes": 55714
+          },
+          {
+            "file": "responsive/madame-tussauds-hollywood-1/9771d2a3504a-w1200.webp",
+            "width": 1200,
+            "bytes": 96064
+          }
+        ]
+      }
+    },
+    "madame-tussauds-hollywood-portada.jpg": {
+      "sha256": "b9134592af6a65551fc5d9de82011e389a5f9749b4b565f21b7111a3b8387268",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/madame-tussauds-hollywood-portada/b9134592af6a-w480.avif",
+            "width": 480,
+            "bytes": 12504
+          },
+          {
+            "file": "responsive/madame-tussauds-hollywood-portada/b9134592af6a-w768.avif",
+            "width": 768,
+            "bytes": 26822
+          },
+          {
+            "file": "responsive/madame-tussauds-hollywood-portada/b9134592af6a-w1200.avif",
+            "width": 1200,
+            "bytes": 56608
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/madame-tussauds-hollywood-portada/b9134592af6a-w480.webp",
+            "width": 480,
+            "bytes": 21506
+          },
+          {
+            "file": "responsive/madame-tussauds-hollywood-portada/b9134592af6a-w768.webp",
+            "width": 768,
+            "bytes": 48702
+          },
+          {
+            "file": "responsive/madame-tussauds-hollywood-portada/b9134592af6a-w1200.webp",
+            "width": 1200,
+            "bytes": 106576
+          }
+        ]
+      }
+    },
     "madame-tussauds-hong-kong-portada.jpg": {
       "sha256": "f1d8a4e708b7019d9786cde0ba164a70658598d3978143855f8924b4c8705877",
       "original_width": 1600,
@@ -53667,6 +54493,124 @@
             "file": "responsive/madame-tussauds-hong-kong-portada/f1d8a4e708b7-w1200.webp",
             "width": 1200,
             "bytes": 93106
+          }
+        ]
+      }
+    },
+    "madame-tussauds-las-vegas-1.jpg": {
+      "sha256": "fce8680e577edda4012f4704a7e8e7e5880dcbc410990b0f1c0188de0d8f699d",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/madame-tussauds-las-vegas-1/fce8680e577e-w480.avif",
+            "width": 480,
+            "bytes": 10210
+          },
+          {
+            "file": "responsive/madame-tussauds-las-vegas-1/fce8680e577e-w768.avif",
+            "width": 768,
+            "bytes": 20034
+          },
+          {
+            "file": "responsive/madame-tussauds-las-vegas-1/fce8680e577e-w1200.avif",
+            "width": 1200,
+            "bytes": 37894
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/madame-tussauds-las-vegas-1/fce8680e577e-w480.webp",
+            "width": 480,
+            "bytes": 18618
+          },
+          {
+            "file": "responsive/madame-tussauds-las-vegas-1/fce8680e577e-w768.webp",
+            "width": 768,
+            "bytes": 38762
+          },
+          {
+            "file": "responsive/madame-tussauds-las-vegas-1/fce8680e577e-w1200.webp",
+            "width": 1200,
+            "bytes": 79148
+          }
+        ]
+      }
+    },
+    "madame-tussauds-las-vegas-portada.jpg": {
+      "sha256": "5d053fce9fd1edf1483d9a71de04a7a1e3da35534e5475ddd3568d82c73ff999",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/madame-tussauds-las-vegas-portada/5d053fce9fd1-w480.avif",
+            "width": 480,
+            "bytes": 9666
+          },
+          {
+            "file": "responsive/madame-tussauds-las-vegas-portada/5d053fce9fd1-w768.avif",
+            "width": 768,
+            "bytes": 17009
+          },
+          {
+            "file": "responsive/madame-tussauds-las-vegas-portada/5d053fce9fd1-w1200.avif",
+            "width": 1200,
+            "bytes": 29122
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/madame-tussauds-las-vegas-portada/5d053fce9fd1-w480.webp",
+            "width": 480,
+            "bytes": 16690
+          },
+          {
+            "file": "responsive/madame-tussauds-las-vegas-portada/5d053fce9fd1-w768.webp",
+            "width": 768,
+            "bytes": 32358
+          },
+          {
+            "file": "responsive/madame-tussauds-las-vegas-portada/5d053fce9fd1-w1200.webp",
+            "width": 1200,
+            "bytes": 60938
           }
         ]
       }
@@ -55500,6 +56444,183 @@
         ]
       }
     },
+    "maui-ocean-center-1.jpg": {
+      "sha256": "bef6121f647b3bd88a245a65d1b7cbfe80fb34e5e893b856355feb1dee1ed30e",
+      "original_width": 1200,
+      "original_height": 800,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/maui-ocean-center-1/bef6121f647b-w480.avif",
+            "width": 480,
+            "bytes": 7290
+          },
+          {
+            "file": "responsive/maui-ocean-center-1/bef6121f647b-w768.avif",
+            "width": 768,
+            "bytes": 12911
+          },
+          {
+            "file": "responsive/maui-ocean-center-1/bef6121f647b-w1200.avif",
+            "width": 1200,
+            "bytes": 23551
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/maui-ocean-center-1/bef6121f647b-w480.webp",
+            "width": 480,
+            "bytes": 13982
+          },
+          {
+            "file": "responsive/maui-ocean-center-1/bef6121f647b-w768.webp",
+            "width": 768,
+            "bytes": 27088
+          },
+          {
+            "file": "responsive/maui-ocean-center-1/bef6121f647b-w1200.webp",
+            "width": 1200,
+            "bytes": 53082
+          }
+        ]
+      }
+    },
+    "maui-ocean-center-2.jpg": {
+      "sha256": "97732a7bd705d10a04062fb41011d6e12799541386c6b613baea8ecfcc7a0b4b",
+      "original_width": 1200,
+      "original_height": 800,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/maui-ocean-center-2/97732a7bd705-w480.avif",
+            "width": 480,
+            "bytes": 9549
+          },
+          {
+            "file": "responsive/maui-ocean-center-2/97732a7bd705-w768.avif",
+            "width": 768,
+            "bytes": 21520
+          },
+          {
+            "file": "responsive/maui-ocean-center-2/97732a7bd705-w1200.avif",
+            "width": 1200,
+            "bytes": 56034
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/maui-ocean-center-2/97732a7bd705-w480.webp",
+            "width": 480,
+            "bytes": 18598
+          },
+          {
+            "file": "responsive/maui-ocean-center-2/97732a7bd705-w768.webp",
+            "width": 768,
+            "bytes": 43114
+          },
+          {
+            "file": "responsive/maui-ocean-center-2/97732a7bd705-w1200.webp",
+            "width": 1200,
+            "bytes": 105544
+          }
+        ]
+      }
+    },
+    "maui-ocean-center-portada.jpg": {
+      "sha256": "e06e147740a1399eb54991860d6bd8a9795a44f7c38d8c8183fe38521d471130",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/maui-ocean-center-portada/e06e147740a1-w480.avif",
+            "width": 480,
+            "bytes": 10424
+          },
+          {
+            "file": "responsive/maui-ocean-center-portada/e06e147740a1-w768.avif",
+            "width": 768,
+            "bytes": 19882
+          },
+          {
+            "file": "responsive/maui-ocean-center-portada/e06e147740a1-w1200.avif",
+            "width": 1200,
+            "bytes": 36599
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/maui-ocean-center-portada/e06e147740a1-w480.webp",
+            "width": 480,
+            "bytes": 18310
+          },
+          {
+            "file": "responsive/maui-ocean-center-portada/e06e147740a1-w768.webp",
+            "width": 768,
+            "bytes": 38018
+          },
+          {
+            "file": "responsive/maui-ocean-center-portada/e06e147740a1-w1200.webp",
+            "width": 1200,
+            "bytes": 74752
+          }
+        ]
+      }
+    },
     "mejor-epoca-portaventura-1.jpg": {
       "sha256": "820b73825f1ca4133987a327e2da35db2df05e9efb17b9795ccdfc1e1cf28682",
       "original_width": 2528,
@@ -56204,6 +57325,242 @@
             "file": "responsive/melbourne-zoo-portada/1cad65206f13-w1200.webp",
             "width": 1200,
             "bytes": 93202
+          }
+        ]
+      }
+    },
+    "meow-wolf-denver-portada.jpg": {
+      "sha256": "70ea5fa30edccf665e3e8e78d7cf1d5280224f713c9796a23c92bddcee03c3af",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/meow-wolf-denver-portada/70ea5fa30edc-w480.avif",
+            "width": 480,
+            "bytes": 20507
+          },
+          {
+            "file": "responsive/meow-wolf-denver-portada/70ea5fa30edc-w768.avif",
+            "width": 768,
+            "bytes": 44325
+          },
+          {
+            "file": "responsive/meow-wolf-denver-portada/70ea5fa30edc-w1200.avif",
+            "width": 1200,
+            "bytes": 92506
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/meow-wolf-denver-portada/70ea5fa30edc-w480.webp",
+            "width": 480,
+            "bytes": 30480
+          },
+          {
+            "file": "responsive/meow-wolf-denver-portada/70ea5fa30edc-w768.webp",
+            "width": 768,
+            "bytes": 70402
+          },
+          {
+            "file": "responsive/meow-wolf-denver-portada/70ea5fa30edc-w1200.webp",
+            "width": 1200,
+            "bytes": 154080
+          }
+        ]
+      }
+    },
+    "meow-wolf-las-vegas-portada.jpg": {
+      "sha256": "487923adb495473777b7c8a3320b006376bc255623e41fb66b30d1d2265bff77",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/meow-wolf-las-vegas-portada/487923adb495-w480.avif",
+            "width": 480,
+            "bytes": 17691
+          },
+          {
+            "file": "responsive/meow-wolf-las-vegas-portada/487923adb495-w768.avif",
+            "width": 768,
+            "bytes": 31271
+          },
+          {
+            "file": "responsive/meow-wolf-las-vegas-portada/487923adb495-w1200.avif",
+            "width": 1200,
+            "bytes": 53564
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/meow-wolf-las-vegas-portada/487923adb495-w480.webp",
+            "width": 480,
+            "bytes": 25994
+          },
+          {
+            "file": "responsive/meow-wolf-las-vegas-portada/487923adb495-w768.webp",
+            "width": 768,
+            "bytes": 51426
+          },
+          {
+            "file": "responsive/meow-wolf-las-vegas-portada/487923adb495-w1200.webp",
+            "width": 1200,
+            "bytes": 96692
+          }
+        ]
+      }
+    },
+    "meow-wolf-santa-fe-1.jpg": {
+      "sha256": "fb442f4a3f2d065bb18692f4dd9ab549c206adf8017e292f3e146ee551e75357",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/meow-wolf-santa-fe-1/fb442f4a3f2d-w480.avif",
+            "width": 480,
+            "bytes": 10244
+          },
+          {
+            "file": "responsive/meow-wolf-santa-fe-1/fb442f4a3f2d-w768.avif",
+            "width": 768,
+            "bytes": 17871
+          },
+          {
+            "file": "responsive/meow-wolf-santa-fe-1/fb442f4a3f2d-w1200.avif",
+            "width": 1200,
+            "bytes": 32558
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/meow-wolf-santa-fe-1/fb442f4a3f2d-w480.webp",
+            "width": 480,
+            "bytes": 17852
+          },
+          {
+            "file": "responsive/meow-wolf-santa-fe-1/fb442f4a3f2d-w768.webp",
+            "width": 768,
+            "bytes": 34168
+          },
+          {
+            "file": "responsive/meow-wolf-santa-fe-1/fb442f4a3f2d-w1200.webp",
+            "width": 1200,
+            "bytes": 66686
+          }
+        ]
+      }
+    },
+    "meow-wolf-santa-fe-portada.jpg": {
+      "sha256": "172f6e960ba667e618396ea23785a9795a1aa43388826526b88955c51e4a1531",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/meow-wolf-santa-fe-portada/172f6e960ba6-w480.avif",
+            "width": 480,
+            "bytes": 4676
+          },
+          {
+            "file": "responsive/meow-wolf-santa-fe-portada/172f6e960ba6-w768.avif",
+            "width": 768,
+            "bytes": 8885
+          },
+          {
+            "file": "responsive/meow-wolf-santa-fe-portada/172f6e960ba6-w1200.avif",
+            "width": 1200,
+            "bytes": 17969
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/meow-wolf-santa-fe-portada/172f6e960ba6-w480.webp",
+            "width": 480,
+            "bytes": 8592
+          },
+          {
+            "file": "responsive/meow-wolf-santa-fe-portada/172f6e960ba6-w768.webp",
+            "width": 768,
+            "bytes": 17576
+          },
+          {
+            "file": "responsive/meow-wolf-santa-fe-portada/172f6e960ba6-w1200.webp",
+            "width": 1200,
+            "bytes": 39402
           }
         ]
       }
@@ -57270,6 +58627,183 @@
         ]
       }
     },
+    "moody-gardens-1.jpg": {
+      "sha256": "75bb0677447c3f38d34abcaeae6cbc20e0040e35c8b9ee4247caa210e8948d49",
+      "original_width": 1200,
+      "original_height": 896,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/moody-gardens-1/75bb0677447c-w480.avif",
+            "width": 480,
+            "bytes": 14459
+          },
+          {
+            "file": "responsive/moody-gardens-1/75bb0677447c-w768.avif",
+            "width": 768,
+            "bytes": 30028
+          },
+          {
+            "file": "responsive/moody-gardens-1/75bb0677447c-w1200.avif",
+            "width": 1200,
+            "bytes": 62407
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/moody-gardens-1/75bb0677447c-w480.webp",
+            "width": 480,
+            "bytes": 25460
+          },
+          {
+            "file": "responsive/moody-gardens-1/75bb0677447c-w768.webp",
+            "width": 768,
+            "bytes": 54122
+          },
+          {
+            "file": "responsive/moody-gardens-1/75bb0677447c-w1200.webp",
+            "width": 1200,
+            "bytes": 113056
+          }
+        ]
+      }
+    },
+    "moody-gardens-2.jpg": {
+      "sha256": "f03db7ad129512e4d27d2a3ec9e655651375bbc8eaeebd48804baa351f472336",
+      "original_width": 1200,
+      "original_height": 908,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/moody-gardens-2/f03db7ad1295-w480.avif",
+            "width": 480,
+            "bytes": 10285
+          },
+          {
+            "file": "responsive/moody-gardens-2/f03db7ad1295-w768.avif",
+            "width": 768,
+            "bytes": 21141
+          },
+          {
+            "file": "responsive/moody-gardens-2/f03db7ad1295-w1200.avif",
+            "width": 1200,
+            "bytes": 43873
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/moody-gardens-2/f03db7ad1295-w480.webp",
+            "width": 480,
+            "bytes": 19160
+          },
+          {
+            "file": "responsive/moody-gardens-2/f03db7ad1295-w768.webp",
+            "width": 768,
+            "bytes": 43836
+          },
+          {
+            "file": "responsive/moody-gardens-2/f03db7ad1295-w1200.webp",
+            "width": 1200,
+            "bytes": 90188
+          }
+        ]
+      }
+    },
+    "moody-gardens-portada.jpg": {
+      "sha256": "ec360b7010d25d0d17e4a5f3f2bb303fc5def15e30e1f30810e1cf6817535fed",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/moody-gardens-portada/ec360b7010d2-w480.avif",
+            "width": 480,
+            "bytes": 12997
+          },
+          {
+            "file": "responsive/moody-gardens-portada/ec360b7010d2-w768.avif",
+            "width": 768,
+            "bytes": 30081
+          },
+          {
+            "file": "responsive/moody-gardens-portada/ec360b7010d2-w1200.avif",
+            "width": 1200,
+            "bytes": 71010
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/moody-gardens-portada/ec360b7010d2-w480.webp",
+            "width": 480,
+            "bytes": 20526
+          },
+          {
+            "file": "responsive/moody-gardens-portada/ec360b7010d2-w768.webp",
+            "width": 768,
+            "bytes": 49668
+          },
+          {
+            "file": "responsive/moody-gardens-portada/ec360b7010d2-w1200.webp",
+            "width": 1200,
+            "bytes": 120290
+          }
+        ]
+      }
+    },
     "motiongate-dubai-1.jpg": {
       "sha256": "e3e9df1edf7d97327596a4adb2d17ee237d1cd486749a7e17491cb4bf7160696",
       "original_width": 1200,
@@ -57915,6 +59449,65 @@
             "file": "responsive/mundomar-portada/85efff48f12b-w1200.webp",
             "width": 1200,
             "bytes": 191244
+          }
+        ]
+      }
+    },
+    "museum-of-ice-cream-portada.jpg": {
+      "sha256": "06afb19fdef99b511420e2e128ea62c392d784b7fbc5912d65080e946a65e17e",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/museum-of-ice-cream-portada/06afb19fdef9-w480.avif",
+            "width": 480,
+            "bytes": 11130
+          },
+          {
+            "file": "responsive/museum-of-ice-cream-portada/06afb19fdef9-w768.avif",
+            "width": 768,
+            "bytes": 21749
+          },
+          {
+            "file": "responsive/museum-of-ice-cream-portada/06afb19fdef9-w1200.avif",
+            "width": 1200,
+            "bytes": 40438
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/museum-of-ice-cream-portada/06afb19fdef9-w480.webp",
+            "width": 480,
+            "bytes": 19292
+          },
+          {
+            "file": "responsive/museum-of-ice-cream-portada/06afb19fdef9-w768.webp",
+            "width": 768,
+            "bytes": 39834
+          },
+          {
+            "file": "responsive/museum-of-ice-cream-portada/06afb19fdef9-w1200.webp",
+            "width": 1200,
+            "bytes": 80182
           }
         ]
       }
@@ -59390,6 +60983,183 @@
             "file": "responsive/new-england-aquarium-portada/ac6d769bada4-w1200.webp",
             "width": 1200,
             "bytes": 103684
+          }
+        ]
+      }
+    },
+    "new-york-aquarium-1.jpg": {
+      "sha256": "cfa20fbef2cf1c38efdaa21f5904fd3e5522452680a7b66e753771c2e3a7e61d",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/new-york-aquarium-1/cfa20fbef2cf-w480.avif",
+            "width": 480,
+            "bytes": 27203
+          },
+          {
+            "file": "responsive/new-york-aquarium-1/cfa20fbef2cf-w768.avif",
+            "width": 768,
+            "bytes": 59384
+          },
+          {
+            "file": "responsive/new-york-aquarium-1/cfa20fbef2cf-w1200.avif",
+            "width": 1200,
+            "bytes": 128680
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/new-york-aquarium-1/cfa20fbef2cf-w480.webp",
+            "width": 480,
+            "bytes": 40662
+          },
+          {
+            "file": "responsive/new-york-aquarium-1/cfa20fbef2cf-w768.webp",
+            "width": 768,
+            "bytes": 90796
+          },
+          {
+            "file": "responsive/new-york-aquarium-1/cfa20fbef2cf-w1200.webp",
+            "width": 1200,
+            "bytes": 197180
+          }
+        ]
+      }
+    },
+    "new-york-aquarium-2.jpg": {
+      "sha256": "1f1904b1d15b880df29bb3c49b1f64be13b995a3ae9905ae9bbb7f177d989ca9",
+      "original_width": 1200,
+      "original_height": 903,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/new-york-aquarium-2/1f1904b1d15b-w480.avif",
+            "width": 480,
+            "bytes": 12735
+          },
+          {
+            "file": "responsive/new-york-aquarium-2/1f1904b1d15b-w768.avif",
+            "width": 768,
+            "bytes": 26821
+          },
+          {
+            "file": "responsive/new-york-aquarium-2/1f1904b1d15b-w1200.avif",
+            "width": 1200,
+            "bytes": 60314
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/new-york-aquarium-2/1f1904b1d15b-w480.webp",
+            "width": 480,
+            "bytes": 20736
+          },
+          {
+            "file": "responsive/new-york-aquarium-2/1f1904b1d15b-w768.webp",
+            "width": 768,
+            "bytes": 46048
+          },
+          {
+            "file": "responsive/new-york-aquarium-2/1f1904b1d15b-w1200.webp",
+            "width": 1200,
+            "bytes": 102600
+          }
+        ]
+      }
+    },
+    "new-york-aquarium-portada.jpg": {
+      "sha256": "06bd0fb610ae07c3cf777801589831965c0f299cbd7bf7ecde64f6e32428b59c",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/new-york-aquarium-portada/06bd0fb610ae-w480.avif",
+            "width": 480,
+            "bytes": 5813
+          },
+          {
+            "file": "responsive/new-york-aquarium-portada/06bd0fb610ae-w768.avif",
+            "width": 768,
+            "bytes": 9941
+          },
+          {
+            "file": "responsive/new-york-aquarium-portada/06bd0fb610ae-w1200.avif",
+            "width": 1200,
+            "bytes": 16787
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/new-york-aquarium-portada/06bd0fb610ae-w480.webp",
+            "width": 480,
+            "bytes": 11136
+          },
+          {
+            "file": "responsive/new-york-aquarium-portada/06bd0fb610ae-w768.webp",
+            "width": 768,
+            "bytes": 20886
+          },
+          {
+            "file": "responsive/new-york-aquarium-portada/06bd0fb610ae-w1200.webp",
+            "width": 1200,
+            "bytes": 37354
           }
         ]
       }
@@ -63347,6 +65117,183 @@
         ]
       }
     },
+    "pacific-park-santa-monica-1.jpg": {
+      "sha256": "1a71ecd27943a4bb982d7a04d50dceb389bf58954664f2486eb9acba8a0e400f",
+      "original_width": 1200,
+      "original_height": 668,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/pacific-park-santa-monica-1/1a71ecd27943-w480.avif",
+            "width": 480,
+            "bytes": 10964
+          },
+          {
+            "file": "responsive/pacific-park-santa-monica-1/1a71ecd27943-w768.avif",
+            "width": 768,
+            "bytes": 24348
+          },
+          {
+            "file": "responsive/pacific-park-santa-monica-1/1a71ecd27943-w1200.avif",
+            "width": 1200,
+            "bytes": 58107
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/pacific-park-santa-monica-1/1a71ecd27943-w480.webp",
+            "width": 480,
+            "bytes": 18802
+          },
+          {
+            "file": "responsive/pacific-park-santa-monica-1/1a71ecd27943-w768.webp",
+            "width": 768,
+            "bytes": 43912
+          },
+          {
+            "file": "responsive/pacific-park-santa-monica-1/1a71ecd27943-w1200.webp",
+            "width": 1200,
+            "bytes": 99416
+          }
+        ]
+      }
+    },
+    "pacific-park-santa-monica-2.jpg": {
+      "sha256": "2dcfb8072c040dfbb1e02ad78b0b570a16f3a609b9c8647a93f262757fb1f4ef",
+      "original_width": 1200,
+      "original_height": 487,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/pacific-park-santa-monica-2/2dcfb8072c04-w480.avif",
+            "width": 480,
+            "bytes": 9234
+          },
+          {
+            "file": "responsive/pacific-park-santa-monica-2/2dcfb8072c04-w768.avif",
+            "width": 768,
+            "bytes": 20726
+          },
+          {
+            "file": "responsive/pacific-park-santa-monica-2/2dcfb8072c04-w1200.avif",
+            "width": 1200,
+            "bytes": 50201
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/pacific-park-santa-monica-2/2dcfb8072c04-w480.webp",
+            "width": 480,
+            "bytes": 14968
+          },
+          {
+            "file": "responsive/pacific-park-santa-monica-2/2dcfb8072c04-w768.webp",
+            "width": 768,
+            "bytes": 34838
+          },
+          {
+            "file": "responsive/pacific-park-santa-monica-2/2dcfb8072c04-w1200.webp",
+            "width": 1200,
+            "bytes": 80472
+          }
+        ]
+      }
+    },
+    "pacific-park-santa-monica-portada.jpg": {
+      "sha256": "36d37dc1035195f6cc859b77b4775d7af81dbd36254da8bab348e49d20aebac2",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/pacific-park-santa-monica-portada/36d37dc10351-w480.avif",
+            "width": 480,
+            "bytes": 15546
+          },
+          {
+            "file": "responsive/pacific-park-santa-monica-portada/36d37dc10351-w768.avif",
+            "width": 768,
+            "bytes": 34864
+          },
+          {
+            "file": "responsive/pacific-park-santa-monica-portada/36d37dc10351-w1200.avif",
+            "width": 1200,
+            "bytes": 75913
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/pacific-park-santa-monica-portada/36d37dc10351-w480.webp",
+            "width": 480,
+            "bytes": 23726
+          },
+          {
+            "file": "responsive/pacific-park-santa-monica-portada/36d37dc10351-w768.webp",
+            "width": 768,
+            "bytes": 54506
+          },
+          {
+            "file": "responsive/pacific-park-santa-monica-portada/36d37dc10351-w1200.webp",
+            "width": 1200,
+            "bytes": 125600
+          }
+        ]
+      }
+    },
     "pairi-daiza-1.jpg": {
       "sha256": "5b213f975cd414b610f628619402b34eb5e1b64f02445b8efa08731bc83edd5f",
       "original_width": 1200,
@@ -64110,6 +66057,183 @@
             "file": "responsive/pam-abismo/f5c73fbfb56f-w800.webp",
             "width": 800,
             "bytes": 39810
+          }
+        ]
+      }
+    },
+    "panama-biomuseo-1.jpg": {
+      "sha256": "7e8308ede23521996d16041acd2a9417b45fd39b217ddde4b1fa852e74eff355",
+      "original_width": 1200,
+      "original_height": 800,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/panama-biomuseo-1/7e8308ede235-w480.avif",
+            "width": 480,
+            "bytes": 8353
+          },
+          {
+            "file": "responsive/panama-biomuseo-1/7e8308ede235-w768.avif",
+            "width": 768,
+            "bytes": 17676
+          },
+          {
+            "file": "responsive/panama-biomuseo-1/7e8308ede235-w1200.avif",
+            "width": 1200,
+            "bytes": 35570
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/panama-biomuseo-1/7e8308ede235-w480.webp",
+            "width": 480,
+            "bytes": 15804
+          },
+          {
+            "file": "responsive/panama-biomuseo-1/7e8308ede235-w768.webp",
+            "width": 768,
+            "bytes": 34916
+          },
+          {
+            "file": "responsive/panama-biomuseo-1/7e8308ede235-w1200.webp",
+            "width": 1200,
+            "bytes": 72762
+          }
+        ]
+      }
+    },
+    "panama-biomuseo-2.jpg": {
+      "sha256": "fc2b5a74b50e148b1323501483cbc4a6954fff4f3f7c6cb3aa2bb210a0435bcc",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/panama-biomuseo-2/fc2b5a74b50e-w480.avif",
+            "width": 480,
+            "bytes": 11269
+          },
+          {
+            "file": "responsive/panama-biomuseo-2/fc2b5a74b50e-w768.avif",
+            "width": 768,
+            "bytes": 22653
+          },
+          {
+            "file": "responsive/panama-biomuseo-2/fc2b5a74b50e-w1200.avif",
+            "width": 1200,
+            "bytes": 47760
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/panama-biomuseo-2/fc2b5a74b50e-w480.webp",
+            "width": 480,
+            "bytes": 21468
+          },
+          {
+            "file": "responsive/panama-biomuseo-2/fc2b5a74b50e-w768.webp",
+            "width": 768,
+            "bytes": 44812
+          },
+          {
+            "file": "responsive/panama-biomuseo-2/fc2b5a74b50e-w1200.webp",
+            "width": 1200,
+            "bytes": 95216
+          }
+        ]
+      }
+    },
+    "panama-biomuseo-portada.jpg": {
+      "sha256": "d285b1bcb66dc1d91754850bac5cbef30583e914a7d059f5f222509504cc6d5f",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/panama-biomuseo-portada/d285b1bcb66d-w480.avif",
+            "width": 480,
+            "bytes": 6152
+          },
+          {
+            "file": "responsive/panama-biomuseo-portada/d285b1bcb66d-w768.avif",
+            "width": 768,
+            "bytes": 12729
+          },
+          {
+            "file": "responsive/panama-biomuseo-portada/d285b1bcb66d-w1200.avif",
+            "width": 1200,
+            "bytes": 28681
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/panama-biomuseo-portada/d285b1bcb66d-w480.webp",
+            "width": 480,
+            "bytes": 12116
+          },
+          {
+            "file": "responsive/panama-biomuseo-portada/d285b1bcb66d-w768.webp",
+            "width": 768,
+            "bytes": 26476
+          },
+          {
+            "file": "responsive/panama-biomuseo-portada/d285b1bcb66d-w1200.webp",
+            "width": 1200,
+            "bytes": 60486
           }
         ]
       }
@@ -65176,6 +67300,183 @@
         ]
       }
     },
+    "parque-das-aves-1.jpg": {
+      "sha256": "e546dba4ffebf33f685e6c07ee1a1fae7cccfdf6f5501abf15e5dd7d7647d4f0",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/parque-das-aves-1/e546dba4ffeb-w480.avif",
+            "width": 480,
+            "bytes": 42515
+          },
+          {
+            "file": "responsive/parque-das-aves-1/e546dba4ffeb-w768.avif",
+            "width": 768,
+            "bytes": 93379
+          },
+          {
+            "file": "responsive/parque-das-aves-1/e546dba4ffeb-w1200.avif",
+            "width": 1200,
+            "bytes": 191753
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/parque-das-aves-1/e546dba4ffeb-w480.webp",
+            "width": 480,
+            "bytes": 59056
+          },
+          {
+            "file": "responsive/parque-das-aves-1/e546dba4ffeb-w768.webp",
+            "width": 768,
+            "bytes": 131962
+          },
+          {
+            "file": "responsive/parque-das-aves-1/e546dba4ffeb-w1200.webp",
+            "width": 1200,
+            "bytes": 277138
+          }
+        ]
+      }
+    },
+    "parque-das-aves-2.jpg": {
+      "sha256": "73277dd34f5fc25bf711d5dd1ad85fe53c86c1d074c11fbdc4318ca1f1dbf2d9",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/parque-das-aves-2/73277dd34f5f-w480.avif",
+            "width": 480,
+            "bytes": 48670
+          },
+          {
+            "file": "responsive/parque-das-aves-2/73277dd34f5f-w768.avif",
+            "width": 768,
+            "bytes": 85472
+          },
+          {
+            "file": "responsive/parque-das-aves-2/73277dd34f5f-w1200.avif",
+            "width": 1200,
+            "bytes": 135781
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/parque-das-aves-2/73277dd34f5f-w480.webp",
+            "width": 480,
+            "bytes": 65664
+          },
+          {
+            "file": "responsive/parque-das-aves-2/73277dd34f5f-w768.webp",
+            "width": 768,
+            "bytes": 127622
+          },
+          {
+            "file": "responsive/parque-das-aves-2/73277dd34f5f-w1200.webp",
+            "width": 1200,
+            "bytes": 213552
+          }
+        ]
+      }
+    },
+    "parque-das-aves-portada.jpg": {
+      "sha256": "69ba7efb34a3643670c7945f17b0f79eaf9a207ca5af5b6d920bcc36d6eb146e",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/parque-das-aves-portada/69ba7efb34a3-w480.avif",
+            "width": 480,
+            "bytes": 8234
+          },
+          {
+            "file": "responsive/parque-das-aves-portada/69ba7efb34a3-w768.avif",
+            "width": 768,
+            "bytes": 12910
+          },
+          {
+            "file": "responsive/parque-das-aves-portada/69ba7efb34a3-w1200.avif",
+            "width": 1200,
+            "bytes": 20503
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/parque-das-aves-portada/69ba7efb34a3-w480.webp",
+            "width": 480,
+            "bytes": 15642
+          },
+          {
+            "file": "responsive/parque-das-aves-portada/69ba7efb34a3-w768.webp",
+            "width": 768,
+            "bytes": 28252
+          },
+          {
+            "file": "responsive/parque-das-aves-portada/69ba7efb34a3-w1200.webp",
+            "width": 1200,
+            "bytes": 51872
+          }
+        ]
+      }
+    },
     "parque-de-atracciones-madrid-2.jpg": {
       "sha256": "894ac6bf4bf9cecec6288aebf8c8ee997ff5016b7f3e86cb000363c02aac686f",
       "original_width": 1376,
@@ -65467,6 +67768,183 @@
             "file": "responsive/parque-de-la-costa-portada/28282ae2c79f-w1200.webp",
             "width": 1200,
             "bytes": 127982
+          }
+        ]
+      }
+    },
+    "parque-explora-medellin-1.jpg": {
+      "sha256": "13d6d322c5159c1e04492ff7215eeceb9cf52dd168c97d725c01d3ea595883ed",
+      "original_width": 1200,
+      "original_height": 675,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/parque-explora-medellin-1/13d6d322c515-w480.avif",
+            "width": 480,
+            "bytes": 16975
+          },
+          {
+            "file": "responsive/parque-explora-medellin-1/13d6d322c515-w768.avif",
+            "width": 768,
+            "bytes": 37061
+          },
+          {
+            "file": "responsive/parque-explora-medellin-1/13d6d322c515-w1200.avif",
+            "width": 1200,
+            "bytes": 83067
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/parque-explora-medellin-1/13d6d322c515-w480.webp",
+            "width": 480,
+            "bytes": 26590
+          },
+          {
+            "file": "responsive/parque-explora-medellin-1/13d6d322c515-w768.webp",
+            "width": 768,
+            "bytes": 59136
+          },
+          {
+            "file": "responsive/parque-explora-medellin-1/13d6d322c515-w1200.webp",
+            "width": 1200,
+            "bytes": 131546
+          }
+        ]
+      }
+    },
+    "parque-explora-medellin-2.jpg": {
+      "sha256": "d81073db8e3d1bbabe6e7cf88fe193a95803aba717f9c6548605b4b958306996",
+      "original_width": 1200,
+      "original_height": 797,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/parque-explora-medellin-2/d81073db8e3d-w480.avif",
+            "width": 480,
+            "bytes": 6706
+          },
+          {
+            "file": "responsive/parque-explora-medellin-2/d81073db8e3d-w768.avif",
+            "width": 768,
+            "bytes": 10645
+          },
+          {
+            "file": "responsive/parque-explora-medellin-2/d81073db8e3d-w1200.avif",
+            "width": 1200,
+            "bytes": 16603
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/parque-explora-medellin-2/d81073db8e3d-w480.webp",
+            "width": 480,
+            "bytes": 14344
+          },
+          {
+            "file": "responsive/parque-explora-medellin-2/d81073db8e3d-w768.webp",
+            "width": 768,
+            "bytes": 25402
+          },
+          {
+            "file": "responsive/parque-explora-medellin-2/d81073db8e3d-w1200.webp",
+            "width": 1200,
+            "bytes": 45272
+          }
+        ]
+      }
+    },
+    "parque-explora-medellin-portada.jpg": {
+      "sha256": "e67b80d4e334b8e275c6f5c2c7a7335bb04d5f97dd05993c4cec4caca73fe157",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/parque-explora-medellin-portada/e67b80d4e334-w480.avif",
+            "width": 480,
+            "bytes": 17027
+          },
+          {
+            "file": "responsive/parque-explora-medellin-portada/e67b80d4e334-w768.avif",
+            "width": 768,
+            "bytes": 39112
+          },
+          {
+            "file": "responsive/parque-explora-medellin-portada/e67b80d4e334-w1200.avif",
+            "width": 1200,
+            "bytes": 81023
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/parque-explora-medellin-portada/e67b80d4e334-w480.webp",
+            "width": 480,
+            "bytes": 26066
+          },
+          {
+            "file": "responsive/parque-explora-medellin-portada/e67b80d4e334-w768.webp",
+            "width": 768,
+            "bytes": 61072
+          },
+          {
+            "file": "responsive/parque-explora-medellin-portada/e67b80d4e334-w1200.webp",
+            "width": 1200,
+            "bytes": 132828
           }
         ]
       }
@@ -74848,6 +77326,183 @@
             "file": "responsive/san-diego-zoo-safari-park-portada/14db3eeb48b6-w1200.webp",
             "width": 1200,
             "bytes": 176102
+          }
+        ]
+      }
+    },
+    "san-francisco-zoo-1.jpg": {
+      "sha256": "7c9ff78df61a751acae7b3d658a5adb6134db3321166003b9728dac0da739803",
+      "original_width": 1200,
+      "original_height": 800,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/san-francisco-zoo-1/7c9ff78df61a-w480.avif",
+            "width": 480,
+            "bytes": 30680
+          },
+          {
+            "file": "responsive/san-francisco-zoo-1/7c9ff78df61a-w768.avif",
+            "width": 768,
+            "bytes": 74211
+          },
+          {
+            "file": "responsive/san-francisco-zoo-1/7c9ff78df61a-w1200.avif",
+            "width": 1200,
+            "bytes": 166396
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/san-francisco-zoo-1/7c9ff78df61a-w480.webp",
+            "width": 480,
+            "bytes": 44456
+          },
+          {
+            "file": "responsive/san-francisco-zoo-1/7c9ff78df61a-w768.webp",
+            "width": 768,
+            "bytes": 111476
+          },
+          {
+            "file": "responsive/san-francisco-zoo-1/7c9ff78df61a-w1200.webp",
+            "width": 1200,
+            "bytes": 245404
+          }
+        ]
+      }
+    },
+    "san-francisco-zoo-2.jpg": {
+      "sha256": "00152be84c974e2b2ecdb2396c3e9029a2c5ea7735bc3663dd493c2ae6538d9f",
+      "original_width": 1200,
+      "original_height": 800,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/san-francisco-zoo-2/00152be84c97-w480.avif",
+            "width": 480,
+            "bytes": 13315
+          },
+          {
+            "file": "responsive/san-francisco-zoo-2/00152be84c97-w768.avif",
+            "width": 768,
+            "bytes": 30393
+          },
+          {
+            "file": "responsive/san-francisco-zoo-2/00152be84c97-w1200.avif",
+            "width": 1200,
+            "bytes": 71419
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/san-francisco-zoo-2/00152be84c97-w480.webp",
+            "width": 480,
+            "bytes": 21218
+          },
+          {
+            "file": "responsive/san-francisco-zoo-2/00152be84c97-w768.webp",
+            "width": 768,
+            "bytes": 48948
+          },
+          {
+            "file": "responsive/san-francisco-zoo-2/00152be84c97-w1200.webp",
+            "width": 1200,
+            "bytes": 111914
+          }
+        ]
+      }
+    },
+    "san-francisco-zoo-portada.jpg": {
+      "sha256": "dea8dbbe284a2b52f6a97a0f478780e7646f0e295a9bc9a4d2fbe3956e78b5c3",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/san-francisco-zoo-portada/dea8dbbe284a-w480.avif",
+            "width": 480,
+            "bytes": 28160
+          },
+          {
+            "file": "responsive/san-francisco-zoo-portada/dea8dbbe284a-w768.avif",
+            "width": 768,
+            "bytes": 75026
+          },
+          {
+            "file": "responsive/san-francisco-zoo-portada/dea8dbbe284a-w1200.avif",
+            "width": 1200,
+            "bytes": 188192
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/san-francisco-zoo-portada/dea8dbbe284a-w480.webp",
+            "width": 480,
+            "bytes": 40980
+          },
+          {
+            "file": "responsive/san-francisco-zoo-portada/dea8dbbe284a-w768.webp",
+            "width": 768,
+            "bytes": 111390
+          },
+          {
+            "file": "responsive/san-francisco-zoo-portada/dea8dbbe284a-w1200.webp",
+            "width": 1200,
+            "bytes": 274698
           }
         ]
       }
@@ -109647,6 +112302,124 @@
             "file": "responsive/wonderworks-orlando-portada/e787fc56283b-w1200.webp",
             "width": 1200,
             "bytes": 100176
+          }
+        ]
+      }
+    },
+    "woodland-park-zoo-1.jpg": {
+      "sha256": "d765022952f7e6481b4911e71fe99254e9a17af8a4938110c1304132e382a407",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/woodland-park-zoo-1/d765022952f7-w480.avif",
+            "width": 480,
+            "bytes": 25042
+          },
+          {
+            "file": "responsive/woodland-park-zoo-1/d765022952f7-w768.avif",
+            "width": 768,
+            "bytes": 46762
+          },
+          {
+            "file": "responsive/woodland-park-zoo-1/d765022952f7-w1200.avif",
+            "width": 1200,
+            "bytes": 82607
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/woodland-park-zoo-1/d765022952f7-w480.webp",
+            "width": 480,
+            "bytes": 39102
+          },
+          {
+            "file": "responsive/woodland-park-zoo-1/d765022952f7-w768.webp",
+            "width": 768,
+            "bytes": 77436
+          },
+          {
+            "file": "responsive/woodland-park-zoo-1/d765022952f7-w1200.webp",
+            "width": 1200,
+            "bytes": 141124
+          }
+        ]
+      }
+    },
+    "woodland-park-zoo-portada.jpg": {
+      "sha256": "8f39e171479b39e8f62baf812580908d009273ac6ebd41c2ad96773e4606cdd8",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/woodland-park-zoo-portada/8f39e171479b-w480.avif",
+            "width": 480,
+            "bytes": 22069
+          },
+          {
+            "file": "responsive/woodland-park-zoo-portada/8f39e171479b-w768.avif",
+            "width": 768,
+            "bytes": 44499
+          },
+          {
+            "file": "responsive/woodland-park-zoo-portada/8f39e171479b-w1200.avif",
+            "width": 1200,
+            "bytes": 82414
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/woodland-park-zoo-portada/8f39e171479b-w480.webp",
+            "width": 480,
+            "bytes": 32828
+          },
+          {
+            "file": "responsive/woodland-park-zoo-portada/8f39e171479b-w768.webp",
+            "width": 768,
+            "bytes": 70594
+          },
+          {
+            "file": "responsive/woodland-park-zoo-portada/8f39e171479b-w1200.webp",
+            "width": 1200,
+            "bytes": 137312
           }
         ]
       }

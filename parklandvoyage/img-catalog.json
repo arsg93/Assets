@@ -25883,6 +25883,617 @@
    "uses": [
     "guia"
    ]
+  },
+  "meow-wolf-santa-fe-portada.jpg": {
+   "park": "meow-wolf-santa-fe",
+   "ride": null,
+   "shows": "El edificio de Meow Wolf en Santa Fe con su logotipo en la fachada",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "meow-wolf-santa-fe-1.jpg": {
+   "park": "meow-wolf-santa-fe",
+   "ride": null,
+   "shows": "La fachada de Meow Wolf Santa Fe decorada con velas gigantes de colores",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "meow-wolf-las-vegas-portada.jpg": {
+   "park": "meow-wolf-las-vegas",
+   "ride": null,
+   "shows": "La entrada de Omega Mart, de Meow Wolf, dentro de AREA15 en Las Vegas",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "meow-wolf-denver-portada.jpg": {
+   "park": "meow-wolf-denver",
+   "ride": null,
+   "shows": "El edificio de Meow Wolf Convergence Station en Denver, con su mural y el logotipo",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "panama-biomuseo-portada.jpg": {
+   "park": "panama-biomuseo",
+   "ride": null,
+   "shows": "El Biomuseo de Panamá, con sus tejados de colores, en la Calzada de Amador",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "panama-biomuseo-1.jpg": {
+   "park": "panama-biomuseo",
+   "ride": null,
+   "shows": "El Biomuseo visto desde el agua en la Calzada de Amador",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "panama-biomuseo-2.jpg": {
+   "park": "panama-biomuseo",
+   "ride": null,
+   "shows": "La escalera de entrada del Biomuseo bajo sus cubiertas de colores",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "brookfield-zoo-portada.jpg": {
+   "park": "brookfield-zoo",
+   "ride": null,
+   "shows": "La entrada norte del Brookfield Zoo, cerca de Chicago, al atardecer",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "brookfield-zoo-1.jpg": {
+   "park": "brookfield-zoo",
+   "ride": null,
+   "shows": "La entrada del Hamill Family Play Zoo, la zona infantil del Brookfield Zoo",
+   "width": 1200,
+   "height": 839,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "brookfield-zoo-2.jpg": {
+   "park": "brookfield-zoo",
+   "ride": null,
+   "shows": "Una cecilia acuática en uno de los tanques del Brookfield Zoo",
+   "width": 1200,
+   "height": 704,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "san-francisco-zoo-portada.jpg": {
+   "park": "san-francisco-zoo",
+   "ride": null,
+   "shows": "Un capibara pastando en el zoo de San Francisco",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "san-francisco-zoo-1.jpg": {
+   "park": "san-francisco-zoo",
+   "ride": null,
+   "shows": "Un mandril en el zoo de San Francisco",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "san-francisco-zoo-2.jpg": {
+   "park": "san-francisco-zoo",
+   "ride": null,
+   "shows": "La cafetería The Station Cafe del zoo de San Francisco",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "woodland-park-zoo-portada.jpg": {
+   "park": "woodland-park-zoo",
+   "ride": null,
+   "shows": "El carrusel del Woodland Park Zoo de Seattle",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "woodland-park-zoo-1.jpg": {
+   "park": "woodland-park-zoo",
+   "ride": null,
+   "shows": "Caballos pintados del carrusel del Woodland Park Zoo",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "madame-tussauds-hollywood-portada.jpg": {
+   "park": "madame-tussauds-hollywood",
+   "ride": null,
+   "shows": "La entrada de Madame Tussauds Hollywood en Hollywood Boulevard",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "madame-tussauds-hollywood-1.jpg": {
+   "park": "madame-tussauds-hollywood",
+   "ride": null,
+   "shows": "Madame Tussauds Hollywood junto al Paseo de la Fama",
+   "width": 1200,
+   "height": 884,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "madame-tussauds-las-vegas-portada.jpg": {
+   "park": "madame-tussauds-las-vegas",
+   "ride": null,
+   "shows": "El campanario de The Venetian, en Las Vegas, donde está Madame Tussauds",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "madame-tussauds-las-vegas-1.jpg": {
+   "park": "madame-tussauds-las-vegas",
+   "ride": null,
+   "shows": "El Strip de Las Vegas de noche junto a The Venetian",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "maui-ocean-center-portada.jpg": {
+   "park": "maui-ocean-center",
+   "ride": null,
+   "shows": "La entrada del Maui Ocean Center en Maalaea, Maui",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "maui-ocean-center-1.jpg": {
+   "park": "maui-ocean-center",
+   "ride": null,
+   "shows": "El túnel bajo el gran tanque del Maui Ocean Center",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "maui-ocean-center-2.jpg": {
+   "park": "maui-ocean-center",
+   "ride": null,
+   "shows": "La escultura de la ballena jorobada del Maui Ocean Center",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "new-york-aquarium-portada.jpg": {
+   "park": "new-york-aquarium",
+   "ride": null,
+   "shows": "El gran tanque de tiburones y peces del New York Aquarium",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "new-york-aquarium-1.jpg": {
+   "park": "new-york-aquarium",
+   "ride": null,
+   "shows": "La entrada del New York Aquarium en el paseo de Coney Island",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "new-york-aquarium-2.jpg": {
+   "park": "new-york-aquarium",
+   "ride": null,
+   "shows": "Un tanque de arrecife de coral en el New York Aquarium",
+   "width": 1200,
+   "height": 903,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "pacific-park-santa-monica-portada.jpg": {
+   "park": "pacific-park-santa-monica",
+   "ride": null,
+   "shows": "Pacific Park y su noria sobre el muelle de Santa Mónica",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "pacific-park-santa-monica-1.jpg": {
+   "park": "pacific-park-santa-monica",
+   "ride": null,
+   "shows": "Las atracciones de Pacific Park en el muelle de Santa Mónica",
+   "width": 1200,
+   "height": 668,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "pacific-park-santa-monica-2.jpg": {
+   "park": "pacific-park-santa-monica",
+   "ride": null,
+   "shows": "El muelle de Santa Mónica y la playa con la noria de Pacific Park",
+   "width": 1200,
+   "height": 487,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "fun-spot-america-portada.jpg": {
+   "park": "fun-spot-america",
+   "ride": null,
+   "shows": "Fun Spot America en Orlando de noche, con la montaña rusa y las atracciones iluminadas",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "fun-spot-america-1.jpg": {
+   "park": "fun-spot-america",
+   "ride": null,
+   "shows": "La noria iluminada de Fun Spot America",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "fun-spot-america-2.jpg": {
+   "park": "fun-spot-america",
+   "ride": null,
+   "shows": "El carrusel de dos pisos de Fun Spot America",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "moody-gardens-portada.jpg": {
+   "park": "moody-gardens",
+   "ride": null,
+   "shows": "Las tres pirámides de Moody Gardens en Galveston, Texas",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "moody-gardens-1.jpg": {
+   "park": "moody-gardens",
+   "ride": null,
+   "shows": "La pirámide de cristal de la selva tropical de Moody Gardens",
+   "width": 1200,
+   "height": 896,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "moody-gardens-2.jpg": {
+   "park": "moody-gardens",
+   "ride": null,
+   "shows": "La pirámide azul del acuario de Moody Gardens",
+   "width": 1200,
+   "height": 908,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "legoland-discovery-center-dallas-portada.jpg": {
+   "park": "legoland-discovery-center-dallas",
+   "ride": null,
+   "shows": "La entrada de LEGOLAND Discovery Center Dallas/Fort Worth en Grapevine Mills",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "parque-das-aves-portada.jpg": {
+   "park": "parque-das-aves",
+   "ride": null,
+   "shows": "Un tucán toco en el Parque das Aves de Foz do Iguaçu",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "parque-das-aves-1.jpg": {
+   "park": "parque-das-aves",
+   "ride": null,
+   "shows": "Un pájaro en el aviario de selva del Parque das Aves",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "parque-das-aves-2.jpg": {
+   "park": "parque-das-aves",
+   "ride": null,
+   "shows": "Un tucán en una rama del aviario del Parque das Aves",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "parque-explora-medellin-portada.jpg": {
+   "park": "parque-explora-medellin",
+   "ride": null,
+   "shows": "Los edificios rojos del Parque Explora con Medellín y las montañas al fondo",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "parque-explora-medellin-1.jpg": {
+   "park": "parque-explora-medellin",
+   "ride": null,
+   "shows": "El Parque Explora junto a la avenida, en el norte de Medellín",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "parque-explora-medellin-2.jpg": {
+   "park": "parque-explora-medellin",
+   "ride": null,
+   "shows": "Ranas doradas en el acuario-vivario del Parque Explora",
+   "width": 1200,
+   "height": 797,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "aquario-de-sao-paulo-portada.jpg": {
+   "park": "aquario-de-sao-paulo",
+   "ride": null,
+   "shows": "La fachada de cristal del Aquário de São Paulo",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "aquario-de-sao-paulo-1.jpg": {
+   "park": "aquario-de-sao-paulo",
+   "ride": null,
+   "shows": "Peces en uno de los tanques del Aquário de São Paulo",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "lowry-park-zoo-portada.jpg": {
+   "park": "lowry-park-zoo",
+   "ride": null,
+   "shows": "La entrada principal de ZooTampa at Lowry Park",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "lowry-park-zoo-1.jpg": {
+   "park": "lowry-park-zoo",
+   "ride": null,
+   "shows": "Las piscinas del centro de cuidados de manatíes de ZooTampa",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "lowry-park-zoo-2.jpg": {
+   "park": "lowry-park-zoo",
+   "ride": null,
+   "shows": "Una vista del zoo de Lowry Park en Tampa",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "museum-of-ice-cream-portada.jpg": {
+   "park": "museum-of-ice-cream",
+   "ride": null,
+   "shows": "La fachada del Museum of Ice Cream en el 558 de Broadway, en el SoHo de Nueva York",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
   }
  }
 }
