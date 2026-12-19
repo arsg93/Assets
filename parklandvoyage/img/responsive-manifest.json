@@ -1548,6 +1548,124 @@
         ]
       }
     },
+    "adventure-aquarium-1.jpg": {
+      "sha256": "4e8ae5703a0c0de4fd92e981908ec22457c024f6f0ed9c97e4c09ea6893b164d",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/adventure-aquarium-1/4e8ae5703a0c-w480.avif",
+            "width": 480,
+            "bytes": 27617
+          },
+          {
+            "file": "responsive/adventure-aquarium-1/4e8ae5703a0c-w768.avif",
+            "width": 768,
+            "bytes": 70610
+          },
+          {
+            "file": "responsive/adventure-aquarium-1/4e8ae5703a0c-w1200.avif",
+            "width": 1200,
+            "bytes": 164469
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/adventure-aquarium-1/4e8ae5703a0c-w480.webp",
+            "width": 480,
+            "bytes": 42380
+          },
+          {
+            "file": "responsive/adventure-aquarium-1/4e8ae5703a0c-w768.webp",
+            "width": 768,
+            "bytes": 107518
+          },
+          {
+            "file": "responsive/adventure-aquarium-1/4e8ae5703a0c-w1200.webp",
+            "width": 1200,
+            "bytes": 246986
+          }
+        ]
+      }
+    },
+    "adventure-aquarium-portada.jpg": {
+      "sha256": "2b7f6925eef8bbbb5485bda9d75cf9a6200e2ac601370c939bc0d12c8b2c48a7",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/adventure-aquarium-portada/2b7f6925eef8-w480.avif",
+            "width": 480,
+            "bytes": 8815
+          },
+          {
+            "file": "responsive/adventure-aquarium-portada/2b7f6925eef8-w768.avif",
+            "width": 768,
+            "bytes": 18311
+          },
+          {
+            "file": "responsive/adventure-aquarium-portada/2b7f6925eef8-w1200.avif",
+            "width": 1200,
+            "bytes": 40622
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/adventure-aquarium-portada/2b7f6925eef8-w480.webp",
+            "width": 480,
+            "bytes": 16518
+          },
+          {
+            "file": "responsive/adventure-aquarium-portada/2b7f6925eef8-w768.webp",
+            "width": 768,
+            "bytes": 35888
+          },
+          {
+            "file": "responsive/adventure-aquarium-portada/2b7f6925eef8-w1200.webp",
+            "width": 1200,
+            "bytes": 80312
+          }
+        ]
+      }
+    },
     "adventure-world-shirahama-1.jpg": {
       "sha256": "528e22486f3a2da50971aa97b99440b35f7f9af8f8a654e19fd4a55a7cc150f3",
       "original_width": 1200,
@@ -10376,6 +10494,124 @@
         ]
       }
     },
+    "birch-aquarium-1.jpg": {
+      "sha256": "fcdfe74ad5ab8735198821852f8f872acea51d565885947cd5cc0e1cb1b7b663",
+      "original_width": 1200,
+      "original_height": 909,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/birch-aquarium-1/fcdfe74ad5ab-w480.avif",
+            "width": 480,
+            "bytes": 13303
+          },
+          {
+            "file": "responsive/birch-aquarium-1/fcdfe74ad5ab-w768.avif",
+            "width": 768,
+            "bytes": 27874
+          },
+          {
+            "file": "responsive/birch-aquarium-1/fcdfe74ad5ab-w1200.avif",
+            "width": 1200,
+            "bytes": 57793
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/birch-aquarium-1/fcdfe74ad5ab-w480.webp",
+            "width": 480,
+            "bytes": 22382
+          },
+          {
+            "file": "responsive/birch-aquarium-1/fcdfe74ad5ab-w768.webp",
+            "width": 768,
+            "bytes": 47464
+          },
+          {
+            "file": "responsive/birch-aquarium-1/fcdfe74ad5ab-w1200.webp",
+            "width": 1200,
+            "bytes": 97818
+          }
+        ]
+      }
+    },
+    "birch-aquarium-portada.jpg": {
+      "sha256": "38f0f36f57e5d038d6ca8494e241183922ecc0b8d1d533793ab9b9fec69e3e1e",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/birch-aquarium-portada/38f0f36f57e5-w480.avif",
+            "width": 480,
+            "bytes": 13200
+          },
+          {
+            "file": "responsive/birch-aquarium-portada/38f0f36f57e5-w768.avif",
+            "width": 768,
+            "bytes": 24060
+          },
+          {
+            "file": "responsive/birch-aquarium-portada/38f0f36f57e5-w1200.avif",
+            "width": 1200,
+            "bytes": 39305
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/birch-aquarium-portada/38f0f36f57e5-w480.webp",
+            "width": 480,
+            "bytes": 21882
+          },
+          {
+            "file": "responsive/birch-aquarium-portada/38f0f36f57e5-w768.webp",
+            "width": 768,
+            "bytes": 42760
+          },
+          {
+            "file": "responsive/birch-aquarium-portada/38f0f36f57e5-w1200.webp",
+            "width": 1200,
+            "bytes": 77324
+          }
+        ]
+      }
+    },
     "bird-paradise-1.jpg": {
       "sha256": "e9ca464a6b2b3da3b0e9817704b6671dc7854eabfd0dcdae5480c031680da8b0",
       "original_width": 1200,
@@ -14148,6 +14384,124 @@
             "file": "responsive/cairns-aquarium-portada/7b39fd02c274-w1200.webp",
             "width": 1200,
             "bytes": 122232
+          }
+        ]
+      }
+    },
+    "calgary-zoo-1.jpg": {
+      "sha256": "fc54d303abc82808b16bcbd7ed01ac528e23ad408d5ebbd2ef2a6d1d35513933",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/calgary-zoo-1/fc54d303abc8-w480.avif",
+            "width": 480,
+            "bytes": 29449
+          },
+          {
+            "file": "responsive/calgary-zoo-1/fc54d303abc8-w768.avif",
+            "width": 768,
+            "bytes": 77497
+          },
+          {
+            "file": "responsive/calgary-zoo-1/fc54d303abc8-w1200.avif",
+            "width": 1200,
+            "bytes": 186990
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/calgary-zoo-1/fc54d303abc8-w480.webp",
+            "width": 480,
+            "bytes": 43564
+          },
+          {
+            "file": "responsive/calgary-zoo-1/fc54d303abc8-w768.webp",
+            "width": 768,
+            "bytes": 110594
+          },
+          {
+            "file": "responsive/calgary-zoo-1/fc54d303abc8-w1200.webp",
+            "width": 1200,
+            "bytes": 264268
+          }
+        ]
+      }
+    },
+    "calgary-zoo-portada.jpg": {
+      "sha256": "4b38db7b3717996795f296e9e683422d807e234a8751576bc014ca22c02d87f5",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/calgary-zoo-portada/4b38db7b3717-w480.avif",
+            "width": 480,
+            "bytes": 11666
+          },
+          {
+            "file": "responsive/calgary-zoo-portada/4b38db7b3717-w768.avif",
+            "width": 768,
+            "bytes": 25896
+          },
+          {
+            "file": "responsive/calgary-zoo-portada/4b38db7b3717-w1200.avif",
+            "width": 1200,
+            "bytes": 53268
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/calgary-zoo-portada/4b38db7b3717-w480.webp",
+            "width": 480,
+            "bytes": 19354
+          },
+          {
+            "file": "responsive/calgary-zoo-portada/4b38db7b3717-w768.webp",
+            "width": 768,
+            "bytes": 43798
+          },
+          {
+            "file": "responsive/calgary-zoo-portada/4b38db7b3717-w1200.webp",
+            "width": 1200,
+            "bytes": 92974
           }
         ]
       }
@@ -18278,6 +18632,124 @@
             "file": "responsive/cite-de-l-espace-portada/e74fcb5bc598-w1200.webp",
             "width": 1200,
             "bytes": 91758
+          }
+        ]
+      }
+    },
+    "clearwater-marine-aquarium-1.jpg": {
+      "sha256": "7d722172b823756d47138b86b01a7ac348e602a807d41744e30bf0d8d4665e46",
+      "original_width": 1200,
+      "original_height": 993,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/clearwater-marine-aquarium-1/7d722172b823-w480.avif",
+            "width": 480,
+            "bytes": 6373
+          },
+          {
+            "file": "responsive/clearwater-marine-aquarium-1/7d722172b823-w768.avif",
+            "width": 768,
+            "bytes": 9819
+          },
+          {
+            "file": "responsive/clearwater-marine-aquarium-1/7d722172b823-w1200.avif",
+            "width": 1200,
+            "bytes": 15386
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/clearwater-marine-aquarium-1/7d722172b823-w480.webp",
+            "width": 480,
+            "bytes": 13134
+          },
+          {
+            "file": "responsive/clearwater-marine-aquarium-1/7d722172b823-w768.webp",
+            "width": 768,
+            "bytes": 23704
+          },
+          {
+            "file": "responsive/clearwater-marine-aquarium-1/7d722172b823-w1200.webp",
+            "width": 1200,
+            "bytes": 45666
+          }
+        ]
+      }
+    },
+    "clearwater-marine-aquarium-portada.jpg": {
+      "sha256": "6b0833c786cf3d65e0a75c9634519741e8c4aa2a7e064e6b8b63b3fc7c4ca272",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/clearwater-marine-aquarium-portada/6b0833c786cf-w480.avif",
+            "width": 480,
+            "bytes": 16490
+          },
+          {
+            "file": "responsive/clearwater-marine-aquarium-portada/6b0833c786cf-w768.avif",
+            "width": 768,
+            "bytes": 34002
+          },
+          {
+            "file": "responsive/clearwater-marine-aquarium-portada/6b0833c786cf-w1200.avif",
+            "width": 1200,
+            "bytes": 64891
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/clearwater-marine-aquarium-portada/6b0833c786cf-w480.webp",
+            "width": 480,
+            "bytes": 26852
+          },
+          {
+            "file": "responsive/clearwater-marine-aquarium-portada/6b0833c786cf-w768.webp",
+            "width": 768,
+            "bytes": 58484
+          },
+          {
+            "file": "responsive/clearwater-marine-aquarium-portada/6b0833c786cf-w1200.webp",
+            "width": 1200,
+            "bytes": 119780
           }
         ]
       }
@@ -33386,6 +33858,124 @@
         ]
       }
     },
+    "field-museum-1.jpg": {
+      "sha256": "96537340139d565935a22a4e3a395a70ec66434f030f8b986825c96f6ffcff66",
+      "original_width": 1200,
+      "original_height": 800,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/field-museum-1/96537340139d-w480.avif",
+            "width": 480,
+            "bytes": 12268
+          },
+          {
+            "file": "responsive/field-museum-1/96537340139d-w768.avif",
+            "width": 768,
+            "bytes": 23072
+          },
+          {
+            "file": "responsive/field-museum-1/96537340139d-w1200.avif",
+            "width": 1200,
+            "bytes": 42325
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/field-museum-1/96537340139d-w480.webp",
+            "width": 480,
+            "bytes": 20882
+          },
+          {
+            "file": "responsive/field-museum-1/96537340139d-w768.webp",
+            "width": 768,
+            "bytes": 41546
+          },
+          {
+            "file": "responsive/field-museum-1/96537340139d-w1200.webp",
+            "width": 1200,
+            "bytes": 78262
+          }
+        ]
+      }
+    },
+    "field-museum-portada.jpg": {
+      "sha256": "a5d416d514060b9d3575a03f36256a2be183d573236ae0c922580bd605227aa5",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/field-museum-portada/a5d416d51406-w480.avif",
+            "width": 480,
+            "bytes": 17898
+          },
+          {
+            "file": "responsive/field-museum-portada/a5d416d51406-w768.avif",
+            "width": 768,
+            "bytes": 38749
+          },
+          {
+            "file": "responsive/field-museum-portada/a5d416d51406-w1200.avif",
+            "width": 1200,
+            "bytes": 80141
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/field-museum-portada/a5d416d51406-w480.webp",
+            "width": 480,
+            "bytes": 27364
+          },
+          {
+            "file": "responsive/field-museum-portada/a5d416d51406-w768.webp",
+            "width": 768,
+            "bytes": 60916
+          },
+          {
+            "file": "responsive/field-museum-portada/a5d416d51406-w1200.webp",
+            "width": 1200,
+            "bytes": 132680
+          }
+        ]
+      }
+    },
     "fl-boomerang.jpg": {
       "sha256": "385e9dd015d5567e85e8f3d9c231639e89c1643d4a68f0547db7447d74e8feac",
       "original_width": 800,
@@ -33563,6 +34153,183 @@
         ]
       }
     },
+    "florida-aquarium-1.jpg": {
+      "sha256": "52b9af9b72f75e5e22cdcf29aae2bdfbaf03e176f152d773d6fca31423bc7f32",
+      "original_width": 1200,
+      "original_height": 675,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/florida-aquarium-1/52b9af9b72f7-w480.avif",
+            "width": 480,
+            "bytes": 10813
+          },
+          {
+            "file": "responsive/florida-aquarium-1/52b9af9b72f7-w768.avif",
+            "width": 768,
+            "bytes": 19323
+          },
+          {
+            "file": "responsive/florida-aquarium-1/52b9af9b72f7-w1200.avif",
+            "width": 1200,
+            "bytes": 34359
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/florida-aquarium-1/52b9af9b72f7-w480.webp",
+            "width": 480,
+            "bytes": 18744
+          },
+          {
+            "file": "responsive/florida-aquarium-1/52b9af9b72f7-w768.webp",
+            "width": 768,
+            "bytes": 36108
+          },
+          {
+            "file": "responsive/florida-aquarium-1/52b9af9b72f7-w1200.webp",
+            "width": 1200,
+            "bytes": 69560
+          }
+        ]
+      }
+    },
+    "florida-aquarium-2.jpg": {
+      "sha256": "4074c387c5a42ad83603be17dfd6fca4261f94a06a3195d9ea50fcd76d94b2d4",
+      "original_width": 1200,
+      "original_height": 675,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/florida-aquarium-2/4074c387c5a4-w480.avif",
+            "width": 480,
+            "bytes": 8849
+          },
+          {
+            "file": "responsive/florida-aquarium-2/4074c387c5a4-w768.avif",
+            "width": 768,
+            "bytes": 17530
+          },
+          {
+            "file": "responsive/florida-aquarium-2/4074c387c5a4-w1200.avif",
+            "width": 1200,
+            "bytes": 35565
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/florida-aquarium-2/4074c387c5a4-w480.webp",
+            "width": 480,
+            "bytes": 15928
+          },
+          {
+            "file": "responsive/florida-aquarium-2/4074c387c5a4-w768.webp",
+            "width": 768,
+            "bytes": 33976
+          },
+          {
+            "file": "responsive/florida-aquarium-2/4074c387c5a4-w1200.webp",
+            "width": 1200,
+            "bytes": 74064
+          }
+        ]
+      }
+    },
+    "florida-aquarium-portada.jpg": {
+      "sha256": "d3567ec25e214db344136a356d6859e7997f2a916f0d0a713453b464710c3ff6",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/florida-aquarium-portada/d3567ec25e21-w480.avif",
+            "width": 480,
+            "bytes": 9826
+          },
+          {
+            "file": "responsive/florida-aquarium-portada/d3567ec25e21-w768.avif",
+            "width": 768,
+            "bytes": 19865
+          },
+          {
+            "file": "responsive/florida-aquarium-portada/d3567ec25e21-w1200.avif",
+            "width": 1200,
+            "bytes": 39144
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/florida-aquarium-portada/d3567ec25e21-w480.webp",
+            "width": 480,
+            "bytes": 16540
+          },
+          {
+            "file": "responsive/florida-aquarium-portada/d3567ec25e21-w768.webp",
+            "width": 768,
+            "bytes": 35330
+          },
+          {
+            "file": "responsive/florida-aquarium-portada/d3567ec25e21-w1200.webp",
+            "width": 1200,
+            "bytes": 74388
+          }
+        ]
+      }
+    },
     "forbidden-journey-hogwarts.jpg": {
       "sha256": "540fc17b9f189e876e43a77d6d5d4cd24a4a01817ee435cfad5667d7fab30d9e",
       "original_width": 2528,
@@ -33736,6 +34503,183 @@
             "file": "responsive/formula-rossa-ferrari/0a815099d892-w1200.webp",
             "width": 1200,
             "bytes": 53928
+          }
+        ]
+      }
+    },
+    "frost-science-1.jpg": {
+      "sha256": "55697d6542ab95611ef8b5ad3451e8fd8f1a858453e9dc57d7d5c1987ea7affc",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/frost-science-1/55697d6542ab-w480.avif",
+            "width": 480,
+            "bytes": 13431
+          },
+          {
+            "file": "responsive/frost-science-1/55697d6542ab-w768.avif",
+            "width": 768,
+            "bytes": 26285
+          },
+          {
+            "file": "responsive/frost-science-1/55697d6542ab-w1200.avif",
+            "width": 1200,
+            "bytes": 51344
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/frost-science-1/55697d6542ab-w480.webp",
+            "width": 480,
+            "bytes": 25158
+          },
+          {
+            "file": "responsive/frost-science-1/55697d6542ab-w768.webp",
+            "width": 768,
+            "bytes": 51096
+          },
+          {
+            "file": "responsive/frost-science-1/55697d6542ab-w1200.webp",
+            "width": 1200,
+            "bytes": 99604
+          }
+        ]
+      }
+    },
+    "frost-science-2.jpg": {
+      "sha256": "185147bd890319e40a3ac0f1d817e28178ab3c155a918d0a6e6b6db9908e25df",
+      "original_width": 1200,
+      "original_height": 800,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/frost-science-2/185147bd8903-w480.avif",
+            "width": 480,
+            "bytes": 13968
+          },
+          {
+            "file": "responsive/frost-science-2/185147bd8903-w768.avif",
+            "width": 768,
+            "bytes": 26723
+          },
+          {
+            "file": "responsive/frost-science-2/185147bd8903-w1200.avif",
+            "width": 1200,
+            "bytes": 52949
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/frost-science-2/185147bd8903-w480.webp",
+            "width": 480,
+            "bytes": 24972
+          },
+          {
+            "file": "responsive/frost-science-2/185147bd8903-w768.webp",
+            "width": 768,
+            "bytes": 51488
+          },
+          {
+            "file": "responsive/frost-science-2/185147bd8903-w1200.webp",
+            "width": 1200,
+            "bytes": 102984
+          }
+        ]
+      }
+    },
+    "frost-science-portada.jpg": {
+      "sha256": "e9630ec21ac8ba1982abf9e61c3b403197f06742cc7459e71d51e1d58ab752b6",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/frost-science-portada/e9630ec21ac8-w480.avif",
+            "width": 480,
+            "bytes": 10240
+          },
+          {
+            "file": "responsive/frost-science-portada/e9630ec21ac8-w768.avif",
+            "width": 768,
+            "bytes": 18852
+          },
+          {
+            "file": "responsive/frost-science-portada/e9630ec21ac8-w1200.avif",
+            "width": 1200,
+            "bytes": 34912
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/frost-science-portada/e9630ec21ac8-w480.webp",
+            "width": 480,
+            "bytes": 18002
+          },
+          {
+            "file": "responsive/frost-science-portada/e9630ec21ac8-w768.webp",
+            "width": 768,
+            "bytes": 36002
+          },
+          {
+            "file": "responsive/frost-science-portada/e9630ec21ac8-w1200.webp",
+            "width": 1200,
+            "bytes": 70728
           }
         ]
       }
@@ -55028,6 +55972,124 @@
         ]
       }
     },
+    "madame-tussauds-orlando-1.jpg": {
+      "sha256": "cdfe857073df4f3fd116ffe1043baf48d23f9e31d9f318cab21a23bba8213268",
+      "original_width": 1200,
+      "original_height": 675,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/madame-tussauds-orlando-1/cdfe857073df-w480.avif",
+            "width": 480,
+            "bytes": 3989
+          },
+          {
+            "file": "responsive/madame-tussauds-orlando-1/cdfe857073df-w768.avif",
+            "width": 768,
+            "bytes": 7339
+          },
+          {
+            "file": "responsive/madame-tussauds-orlando-1/cdfe857073df-w1200.avif",
+            "width": 1200,
+            "bytes": 13415
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/madame-tussauds-orlando-1/cdfe857073df-w480.webp",
+            "width": 480,
+            "bytes": 8432
+          },
+          {
+            "file": "responsive/madame-tussauds-orlando-1/cdfe857073df-w768.webp",
+            "width": 768,
+            "bytes": 16744
+          },
+          {
+            "file": "responsive/madame-tussauds-orlando-1/cdfe857073df-w1200.webp",
+            "width": 1200,
+            "bytes": 32868
+          }
+        ]
+      }
+    },
+    "madame-tussauds-orlando-portada.jpg": {
+      "sha256": "319707f1e398e5696e5fd278d3b924e810388febe737da0922248e82ffad9ec1",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/madame-tussauds-orlando-portada/319707f1e398-w480.avif",
+            "width": 480,
+            "bytes": 8364
+          },
+          {
+            "file": "responsive/madame-tussauds-orlando-portada/319707f1e398-w768.avif",
+            "width": 768,
+            "bytes": 17371
+          },
+          {
+            "file": "responsive/madame-tussauds-orlando-portada/319707f1e398-w1200.avif",
+            "width": 1200,
+            "bytes": 30390
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/madame-tussauds-orlando-portada/319707f1e398-w480.webp",
+            "width": 480,
+            "bytes": 13930
+          },
+          {
+            "file": "responsive/madame-tussauds-orlando-portada/319707f1e398-w768.webp",
+            "width": 768,
+            "bytes": 28910
+          },
+          {
+            "file": "responsive/madame-tussauds-orlando-portada/319707f1e398-w1200.webp",
+            "width": 1200,
+            "bytes": 54076
+          }
+        ]
+      }
+    },
     "madame-tussauds-singapore-1.jpg": {
       "sha256": "547d8687c5a686b7f57cfd8432f77a5c4e831bd7eb2381212fdaacb7e7d364cf",
       "original_width": 1200,
@@ -57384,6 +58446,65 @@
             "file": "responsive/meow-wolf-denver-portada/70ea5fa30edc-w1200.webp",
             "width": 1200,
             "bytes": 154080
+          }
+        ]
+      }
+    },
+    "meow-wolf-houston-portada.jpg": {
+      "sha256": "86d7639e2f1c493ed1304292e47df78eec0a414b925d41d36f6b71898512acc9",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/meow-wolf-houston-portada/86d7639e2f1c-w480.avif",
+            "width": 480,
+            "bytes": 17917
+          },
+          {
+            "file": "responsive/meow-wolf-houston-portada/86d7639e2f1c-w768.avif",
+            "width": 768,
+            "bytes": 36464
+          },
+          {
+            "file": "responsive/meow-wolf-houston-portada/86d7639e2f1c-w1200.avif",
+            "width": 1200,
+            "bytes": 74287
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/meow-wolf-houston-portada/86d7639e2f1c-w480.webp",
+            "width": 480,
+            "bytes": 29438
+          },
+          {
+            "file": "responsive/meow-wolf-houston-portada/86d7639e2f1c-w768.webp",
+            "width": 768,
+            "bytes": 65634
+          },
+          {
+            "file": "responsive/meow-wolf-houston-portada/86d7639e2f1c-w1200.webp",
+            "width": 1200,
+            "bytes": 148314
           }
         ]
       }
@@ -69660,6 +70781,124 @@
         ]
       }
     },
+    "peppa-pig-theme-park-florida-1.jpg": {
+      "sha256": "fab1e776f0bb83bb1cffcd4307e9c32626ca8e2e1a5957f093fbe018282993dd",
+      "original_width": 1200,
+      "original_height": 903,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/peppa-pig-theme-park-florida-1/fab1e776f0bb-w480.avif",
+            "width": 480,
+            "bytes": 19567
+          },
+          {
+            "file": "responsive/peppa-pig-theme-park-florida-1/fab1e776f0bb-w768.avif",
+            "width": 768,
+            "bytes": 40090
+          },
+          {
+            "file": "responsive/peppa-pig-theme-park-florida-1/fab1e776f0bb-w1200.avif",
+            "width": 1200,
+            "bytes": 84315
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/peppa-pig-theme-park-florida-1/fab1e776f0bb-w480.webp",
+            "width": 480,
+            "bytes": 32530
+          },
+          {
+            "file": "responsive/peppa-pig-theme-park-florida-1/fab1e776f0bb-w768.webp",
+            "width": 768,
+            "bytes": 69190
+          },
+          {
+            "file": "responsive/peppa-pig-theme-park-florida-1/fab1e776f0bb-w1200.webp",
+            "width": 1200,
+            "bytes": 146492
+          }
+        ]
+      }
+    },
+    "peppa-pig-theme-park-florida-portada.jpg": {
+      "sha256": "a88044d5c58b26387bc75d9fec43220248b05151663b8a2e11a78c6602d76347",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/peppa-pig-theme-park-florida-portada/a88044d5c58b-w480.avif",
+            "width": 480,
+            "bytes": 19091
+          },
+          {
+            "file": "responsive/peppa-pig-theme-park-florida-portada/a88044d5c58b-w768.avif",
+            "width": 768,
+            "bytes": 44077
+          },
+          {
+            "file": "responsive/peppa-pig-theme-park-florida-portada/a88044d5c58b-w1200.avif",
+            "width": 1200,
+            "bytes": 99803
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/peppa-pig-theme-park-florida-portada/a88044d5c58b-w480.webp",
+            "width": 480,
+            "bytes": 29372
+          },
+          {
+            "file": "responsive/peppa-pig-theme-park-florida-portada/a88044d5c58b-w768.webp",
+            "width": 768,
+            "bytes": 69376
+          },
+          {
+            "file": "responsive/peppa-pig-theme-park-florida-portada/a88044d5c58b-w1200.webp",
+            "width": 1200,
+            "bytes": 159794
+          }
+        ]
+      }
+    },
     "perth-zoo-1.jpg": {
       "sha256": "39e94d465ee2a038c65d79b1147012136c900eeb52111b5e0d953953f6a29bd5",
       "original_width": 1200,
@@ -75501,6 +76740,183 @@
         ]
       }
     },
+    "ripleys-aquarium-myrtle-beach-1.jpg": {
+      "sha256": "9c62b9f93078321070f138fcfbe8d1d41816c811fa6c55d0438809c6d5f0abc6",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/ripleys-aquarium-myrtle-beach-1/9c62b9f93078-w480.avif",
+            "width": 480,
+            "bytes": 16383
+          },
+          {
+            "file": "responsive/ripleys-aquarium-myrtle-beach-1/9c62b9f93078-w768.avif",
+            "width": 768,
+            "bytes": 30519
+          },
+          {
+            "file": "responsive/ripleys-aquarium-myrtle-beach-1/9c62b9f93078-w1200.avif",
+            "width": 1200,
+            "bytes": 53795
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/ripleys-aquarium-myrtle-beach-1/9c62b9f93078-w480.webp",
+            "width": 480,
+            "bytes": 28340
+          },
+          {
+            "file": "responsive/ripleys-aquarium-myrtle-beach-1/9c62b9f93078-w768.webp",
+            "width": 768,
+            "bytes": 56656
+          },
+          {
+            "file": "responsive/ripleys-aquarium-myrtle-beach-1/9c62b9f93078-w1200.webp",
+            "width": 1200,
+            "bytes": 106798
+          }
+        ]
+      }
+    },
+    "ripleys-aquarium-myrtle-beach-2.jpg": {
+      "sha256": "00d63b3ed156fb5bfd72e0fa1330b01b621e6ad5ccc8775b10903ea542e41fec",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/ripleys-aquarium-myrtle-beach-2/00d63b3ed156-w480.avif",
+            "width": 480,
+            "bytes": 12598
+          },
+          {
+            "file": "responsive/ripleys-aquarium-myrtle-beach-2/00d63b3ed156-w768.avif",
+            "width": 768,
+            "bytes": 24792
+          },
+          {
+            "file": "responsive/ripleys-aquarium-myrtle-beach-2/00d63b3ed156-w1200.avif",
+            "width": 1200,
+            "bytes": 46205
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/ripleys-aquarium-myrtle-beach-2/00d63b3ed156-w480.webp",
+            "width": 480,
+            "bytes": 23742
+          },
+          {
+            "file": "responsive/ripleys-aquarium-myrtle-beach-2/00d63b3ed156-w768.webp",
+            "width": 768,
+            "bytes": 49654
+          },
+          {
+            "file": "responsive/ripleys-aquarium-myrtle-beach-2/00d63b3ed156-w1200.webp",
+            "width": 1200,
+            "bytes": 97302
+          }
+        ]
+      }
+    },
+    "ripleys-aquarium-myrtle-beach-portada.jpg": {
+      "sha256": "e2e8d0d732d23837496353591c0f680004b5633d0c8317e36327b3f64ccc68ba",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/ripleys-aquarium-myrtle-beach-portada/e2e8d0d732d2-w480.avif",
+            "width": 480,
+            "bytes": 12663
+          },
+          {
+            "file": "responsive/ripleys-aquarium-myrtle-beach-portada/e2e8d0d732d2-w768.avif",
+            "width": 768,
+            "bytes": 21001
+          },
+          {
+            "file": "responsive/ripleys-aquarium-myrtle-beach-portada/e2e8d0d732d2-w1200.avif",
+            "width": 1200,
+            "bytes": 33920
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/ripleys-aquarium-myrtle-beach-portada/e2e8d0d732d2-w480.webp",
+            "width": 480,
+            "bytes": 21972
+          },
+          {
+            "file": "responsive/ripleys-aquarium-myrtle-beach-portada/e2e8d0d732d2-w768.webp",
+            "width": 768,
+            "bytes": 39586
+          },
+          {
+            "file": "responsive/ripleys-aquarium-myrtle-beach-portada/e2e8d0d732d2-w1200.webp",
+            "width": 1200,
+            "bytes": 72230
+          }
+        ]
+      }
+    },
     "ripleys-aquarium-of-the-smokies-1.jpg": {
       "sha256": "dec581fb9e26bdeee43d1fe2d9b0d96b320c2310017d5c3371d7b3d94fefcdd3",
       "original_width": 1200,
@@ -75851,6 +77267,301 @@
             "file": "responsive/ripleys-aquarium-toronto-portada/03c9167407d0-w1200.webp",
             "width": 1200,
             "bytes": 186256
+          }
+        ]
+      }
+    },
+    "ripleys-branson-portada.jpg": {
+      "sha256": "c8a8cab837a88d3749c65afe2e8e397e7b61ef87119879b8259d8288c765bc5b",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/ripleys-branson-portada/c8a8cab837a8-w480.avif",
+            "width": 480,
+            "bytes": 22469
+          },
+          {
+            "file": "responsive/ripleys-branson-portada/c8a8cab837a8-w768.avif",
+            "width": 768,
+            "bytes": 59070
+          },
+          {
+            "file": "responsive/ripleys-branson-portada/c8a8cab837a8-w1200.avif",
+            "width": 1200,
+            "bytes": 143109
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/ripleys-branson-portada/c8a8cab837a8-w480.webp",
+            "width": 480,
+            "bytes": 33240
+          },
+          {
+            "file": "responsive/ripleys-branson-portada/c8a8cab837a8-w768.webp",
+            "width": 768,
+            "bytes": 86172
+          },
+          {
+            "file": "responsive/ripleys-branson-portada/c8a8cab837a8-w1200.webp",
+            "width": 1200,
+            "bytes": 210220
+          }
+        ]
+      }
+    },
+    "ripleys-hollywood-1.jpg": {
+      "sha256": "42d901e3e0f759884102b6b0b58c2acc71e04ca9b29214043cf5dd1f83502e2f",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/ripleys-hollywood-1/42d901e3e0f7-w480.avif",
+            "width": 480,
+            "bytes": 3146
+          },
+          {
+            "file": "responsive/ripleys-hollywood-1/42d901e3e0f7-w768.avif",
+            "width": 768,
+            "bytes": 5184
+          },
+          {
+            "file": "responsive/ripleys-hollywood-1/42d901e3e0f7-w1200.avif",
+            "width": 1200,
+            "bytes": 8758
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/ripleys-hollywood-1/42d901e3e0f7-w480.webp",
+            "width": 480,
+            "bytes": 7702
+          },
+          {
+            "file": "responsive/ripleys-hollywood-1/42d901e3e0f7-w768.webp",
+            "width": 768,
+            "bytes": 15692
+          },
+          {
+            "file": "responsive/ripleys-hollywood-1/42d901e3e0f7-w1200.webp",
+            "width": 1200,
+            "bytes": 40808
+          }
+        ]
+      }
+    },
+    "ripleys-hollywood-portada.jpg": {
+      "sha256": "c780f22c0e790e6e73ed56afd4a6e60f76d01c9a0ab5b2d56a8ef59000b1f4ea",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/ripleys-hollywood-portada/c780f22c0e79-w480.avif",
+            "width": 480,
+            "bytes": 17157
+          },
+          {
+            "file": "responsive/ripleys-hollywood-portada/c780f22c0e79-w768.avif",
+            "width": 768,
+            "bytes": 35525
+          },
+          {
+            "file": "responsive/ripleys-hollywood-portada/c780f22c0e79-w1200.avif",
+            "width": 1200,
+            "bytes": 67937
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/ripleys-hollywood-portada/c780f22c0e79-w480.webp",
+            "width": 480,
+            "bytes": 27152
+          },
+          {
+            "file": "responsive/ripleys-hollywood-portada/c780f22c0e79-w768.webp",
+            "width": 768,
+            "bytes": 58968
+          },
+          {
+            "file": "responsive/ripleys-hollywood-portada/c780f22c0e79-w1200.webp",
+            "width": 1200,
+            "bytes": 119088
+          }
+        ]
+      }
+    },
+    "ripleys-niagara-falls-1.jpg": {
+      "sha256": "5c714f484cb697044477bb0ea53ad8a03800bcf89e2cb625de520c1d397100c6",
+      "original_width": 1200,
+      "original_height": 832,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/ripleys-niagara-falls-1/5c714f484cb6-w480.avif",
+            "width": 480,
+            "bytes": 11327
+          },
+          {
+            "file": "responsive/ripleys-niagara-falls-1/5c714f484cb6-w768.avif",
+            "width": 768,
+            "bytes": 20850
+          },
+          {
+            "file": "responsive/ripleys-niagara-falls-1/5c714f484cb6-w1200.avif",
+            "width": 1200,
+            "bytes": 39639
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/ripleys-niagara-falls-1/5c714f484cb6-w480.webp",
+            "width": 480,
+            "bytes": 20354
+          },
+          {
+            "file": "responsive/ripleys-niagara-falls-1/5c714f484cb6-w768.webp",
+            "width": 768,
+            "bytes": 40824
+          },
+          {
+            "file": "responsive/ripleys-niagara-falls-1/5c714f484cb6-w1200.webp",
+            "width": 1200,
+            "bytes": 81480
+          }
+        ]
+      }
+    },
+    "ripleys-niagara-falls-portada.jpg": {
+      "sha256": "16e0bc07ca92cb4c762c3784cee3a775c085d162b1b9fe3d4f6ee909da9cf407",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/ripleys-niagara-falls-portada/16e0bc07ca92-w480.avif",
+            "width": 480,
+            "bytes": 12097
+          },
+          {
+            "file": "responsive/ripleys-niagara-falls-portada/16e0bc07ca92-w768.avif",
+            "width": 768,
+            "bytes": 23784
+          },
+          {
+            "file": "responsive/ripleys-niagara-falls-portada/16e0bc07ca92-w1200.avif",
+            "width": 1200,
+            "bytes": 45286
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/ripleys-niagara-falls-portada/16e0bc07ca92-w480.webp",
+            "width": 480,
+            "bytes": 20518
+          },
+          {
+            "file": "responsive/ripleys-niagara-falls-portada/16e0bc07ca92-w768.webp",
+            "width": 768,
+            "bytes": 42698
+          },
+          {
+            "file": "responsive/ripleys-niagara-falls-portada/16e0bc07ca92-w1200.webp",
+            "width": 1200,
+            "bytes": 90038
           }
         ]
       }
@@ -83879,6 +85590,183 @@
         ]
       }
     },
+    "shark-reef-las-vegas-1.jpg": {
+      "sha256": "a54179c4c6d2f9b8a29b760ac2b1585a13c6bae35082382ee3efe00222e26919",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/shark-reef-las-vegas-1/a54179c4c6d2-w480.avif",
+            "width": 480,
+            "bytes": 2841
+          },
+          {
+            "file": "responsive/shark-reef-las-vegas-1/a54179c4c6d2-w768.avif",
+            "width": 768,
+            "bytes": 4516
+          },
+          {
+            "file": "responsive/shark-reef-las-vegas-1/a54179c4c6d2-w1200.avif",
+            "width": 1200,
+            "bytes": 8065
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/shark-reef-las-vegas-1/a54179c4c6d2-w480.webp",
+            "width": 480,
+            "bytes": 6722
+          },
+          {
+            "file": "responsive/shark-reef-las-vegas-1/a54179c4c6d2-w768.webp",
+            "width": 768,
+            "bytes": 13576
+          },
+          {
+            "file": "responsive/shark-reef-las-vegas-1/a54179c4c6d2-w1200.webp",
+            "width": 1200,
+            "bytes": 33768
+          }
+        ]
+      }
+    },
+    "shark-reef-las-vegas-2.jpg": {
+      "sha256": "bea23d2d34ccad53375c2b3b472b53a71a5c3182b02ff7b00bcb0f40d1394418",
+      "original_width": 1200,
+      "original_height": 800,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/shark-reef-las-vegas-2/bea23d2d34cc-w480.avif",
+            "width": 480,
+            "bytes": 20825
+          },
+          {
+            "file": "responsive/shark-reef-las-vegas-2/bea23d2d34cc-w768.avif",
+            "width": 768,
+            "bytes": 35894
+          },
+          {
+            "file": "responsive/shark-reef-las-vegas-2/bea23d2d34cc-w1200.avif",
+            "width": 1200,
+            "bytes": 59980
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/shark-reef-las-vegas-2/bea23d2d34cc-w480.webp",
+            "width": 480,
+            "bytes": 35874
+          },
+          {
+            "file": "responsive/shark-reef-las-vegas-2/bea23d2d34cc-w768.webp",
+            "width": 768,
+            "bytes": 67876
+          },
+          {
+            "file": "responsive/shark-reef-las-vegas-2/bea23d2d34cc-w1200.webp",
+            "width": 1200,
+            "bytes": 120036
+          }
+        ]
+      }
+    },
+    "shark-reef-las-vegas-portada.jpg": {
+      "sha256": "db71fddf749b2544c2680ef8fa8bf8e2c95f2779a6832308faec0539e7802531",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/shark-reef-las-vegas-portada/db71fddf749b-w480.avif",
+            "width": 480,
+            "bytes": 6929
+          },
+          {
+            "file": "responsive/shark-reef-las-vegas-portada/db71fddf749b-w768.avif",
+            "width": 768,
+            "bytes": 12204
+          },
+          {
+            "file": "responsive/shark-reef-las-vegas-portada/db71fddf749b-w1200.avif",
+            "width": 1200,
+            "bytes": 21500
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/shark-reef-las-vegas-portada/db71fddf749b-w480.webp",
+            "width": 480,
+            "bytes": 13206
+          },
+          {
+            "file": "responsive/shark-reef-las-vegas-portada/db71fddf749b-w768.webp",
+            "width": 768,
+            "bytes": 25996
+          },
+          {
+            "file": "responsive/shark-reef-las-vegas-portada/db71fddf749b-w1200.webp",
+            "width": 1200,
+            "bytes": 49330
+          }
+        ]
+      }
+    },
     "shikoku-aquarium-1.jpg": {
       "sha256": "0c2df75203b9c460a303be905e07c8291fef809dacc8cbca71206c801adf5bbc",
       "original_width": 1200,
@@ -88890,6 +90778,124 @@
             "file": "responsive/space-center-houston-portada/ae6e690a8c30-w1200.webp",
             "width": 1200,
             "bytes": 91014
+          }
+        ]
+      }
+    },
+    "spy-museum-1.jpg": {
+      "sha256": "2d1f7bc9fa8b44156e4a40bf984457bb0719ca7706db5efc58d70bc16ea3f0b8",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/spy-museum-1/2d1f7bc9fa8b-w480.avif",
+            "width": 480,
+            "bytes": 9295
+          },
+          {
+            "file": "responsive/spy-museum-1/2d1f7bc9fa8b-w768.avif",
+            "width": 768,
+            "bytes": 16786
+          },
+          {
+            "file": "responsive/spy-museum-1/2d1f7bc9fa8b-w1200.avif",
+            "width": 1200,
+            "bytes": 30737
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/spy-museum-1/2d1f7bc9fa8b-w480.webp",
+            "width": 480,
+            "bytes": 15460
+          },
+          {
+            "file": "responsive/spy-museum-1/2d1f7bc9fa8b-w768.webp",
+            "width": 768,
+            "bytes": 32152
+          },
+          {
+            "file": "responsive/spy-museum-1/2d1f7bc9fa8b-w1200.webp",
+            "width": 1200,
+            "bytes": 63668
+          }
+        ]
+      }
+    },
+    "spy-museum-portada.jpg": {
+      "sha256": "bbd98a8d5e31515c90cb67c3edc12b475e4061c481318dd709fadab1684fc4cf",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/spy-museum-portada/bbd98a8d5e31-w480.avif",
+            "width": 480,
+            "bytes": 13423
+          },
+          {
+            "file": "responsive/spy-museum-portada/bbd98a8d5e31-w768.avif",
+            "width": 768,
+            "bytes": 25847
+          },
+          {
+            "file": "responsive/spy-museum-portada/bbd98a8d5e31-w1200.avif",
+            "width": 1200,
+            "bytes": 50205
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/spy-museum-portada/bbd98a8d5e31-w480.webp",
+            "width": 480,
+            "bytes": 22502
+          },
+          {
+            "file": "responsive/spy-museum-portada/bbd98a8d5e31-w768.webp",
+            "width": 768,
+            "bytes": 45786
+          },
+          {
+            "file": "responsive/spy-museum-portada/bbd98a8d5e31-w1200.webp",
+            "width": 1200,
+            "bytes": 96926
           }
         ]
       }
@@ -115783,6 +117789,242 @@
             "file": "responsive/zoo-negara-portada/8e6a63367d80-w1200.webp",
             "width": 1200,
             "bytes": 231352
+          }
+        ]
+      }
+    },
+    "zoologico-sao-paulo-1.jpg": {
+      "sha256": "2812dc2faeb307aa578d3c13b3f22db11a0b5ac1df88df5738de9be7cab70872",
+      "original_width": 1200,
+      "original_height": 714,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/zoologico-sao-paulo-1/2812dc2faeb3-w480.avif",
+            "width": 480,
+            "bytes": 22437
+          },
+          {
+            "file": "responsive/zoologico-sao-paulo-1/2812dc2faeb3-w768.avif",
+            "width": 768,
+            "bytes": 59447
+          },
+          {
+            "file": "responsive/zoologico-sao-paulo-1/2812dc2faeb3-w1200.avif",
+            "width": 1200,
+            "bytes": 154237
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/zoologico-sao-paulo-1/2812dc2faeb3-w480.webp",
+            "width": 480,
+            "bytes": 33558
+          },
+          {
+            "file": "responsive/zoologico-sao-paulo-1/2812dc2faeb3-w768.webp",
+            "width": 768,
+            "bytes": 87068
+          },
+          {
+            "file": "responsive/zoologico-sao-paulo-1/2812dc2faeb3-w1200.webp",
+            "width": 1200,
+            "bytes": 221696
+          }
+        ]
+      }
+    },
+    "zoologico-sao-paulo-2.jpg": {
+      "sha256": "a0abce5e820398cf53046382776264aa5e60f5294f5ba70a861b04adc31d3504",
+      "original_width": 1200,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/zoologico-sao-paulo-2/a0abce5e8203-w480.avif",
+            "width": 480,
+            "bytes": 29314
+          },
+          {
+            "file": "responsive/zoologico-sao-paulo-2/a0abce5e8203-w768.avif",
+            "width": 768,
+            "bytes": 68769
+          },
+          {
+            "file": "responsive/zoologico-sao-paulo-2/a0abce5e8203-w1200.avif",
+            "width": 1200,
+            "bytes": 161283
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/zoologico-sao-paulo-2/a0abce5e8203-w480.webp",
+            "width": 480,
+            "bytes": 43072
+          },
+          {
+            "file": "responsive/zoologico-sao-paulo-2/a0abce5e8203-w768.webp",
+            "width": 768,
+            "bytes": 101856
+          },
+          {
+            "file": "responsive/zoologico-sao-paulo-2/a0abce5e8203-w1200.webp",
+            "width": 1200,
+            "bytes": 237624
+          }
+        ]
+      }
+    },
+    "zoologico-sao-paulo-3.jpg": {
+      "sha256": "afe531353ce2e3ba8a3a000307d96424e3baed4e70518d9ea0caa268ddf796d0",
+      "original_width": 1200,
+      "original_height": 797,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/zoologico-sao-paulo-3/afe531353ce2-w480.avif",
+            "width": 480,
+            "bytes": 5494
+          },
+          {
+            "file": "responsive/zoologico-sao-paulo-3/afe531353ce2-w768.avif",
+            "width": 768,
+            "bytes": 10040
+          },
+          {
+            "file": "responsive/zoologico-sao-paulo-3/afe531353ce2-w1200.avif",
+            "width": 1200,
+            "bytes": 19009
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/zoologico-sao-paulo-3/afe531353ce2-w480.webp",
+            "width": 480,
+            "bytes": 12222
+          },
+          {
+            "file": "responsive/zoologico-sao-paulo-3/afe531353ce2-w768.webp",
+            "width": 768,
+            "bytes": 23972
+          },
+          {
+            "file": "responsive/zoologico-sao-paulo-3/afe531353ce2-w1200.webp",
+            "width": 1200,
+            "bytes": 46654
+          }
+        ]
+      }
+    },
+    "zoologico-sao-paulo-portada.jpg": {
+      "sha256": "2d526bcf36c53bb283dfdbc4c6b64f75fd6be714f9a9e0f3c6c2083b037b5100",
+      "original_width": 1600,
+      "original_height": 900,
+      "widths": [
+        480,
+        768,
+        1200
+      ],
+      "config": {
+        "widths": [
+          480,
+          768,
+          1200
+        ],
+        "logo_widths": [
+          80,
+          160
+        ],
+        "webp_quality": 78,
+        "avif_quality": 50
+      },
+      "variants": {
+        "avif": [
+          {
+            "file": "responsive/zoologico-sao-paulo-portada/2d526bcf36c5-w480.avif",
+            "width": 480,
+            "bytes": 21673
+          },
+          {
+            "file": "responsive/zoologico-sao-paulo-portada/2d526bcf36c5-w768.avif",
+            "width": 768,
+            "bytes": 52999
+          },
+          {
+            "file": "responsive/zoologico-sao-paulo-portada/2d526bcf36c5-w1200.avif",
+            "width": 1200,
+            "bytes": 125424
+          }
+        ],
+        "webp": [
+          {
+            "file": "responsive/zoologico-sao-paulo-portada/2d526bcf36c5-w480.webp",
+            "width": 480,
+            "bytes": 31098
+          },
+          {
+            "file": "responsive/zoologico-sao-paulo-portada/2d526bcf36c5-w768.webp",
+            "width": 768,
+            "bytes": 76422
+          },
+          {
+            "file": "responsive/zoologico-sao-paulo-portada/2d526bcf36c5-w1200.webp",
+            "width": 1200,
+            "bytes": 179896
           }
         ]
       }

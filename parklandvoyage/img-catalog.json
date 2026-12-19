@@ -26494,6 +26494,500 @@
    "uses": [
     "guia"
    ]
+  },
+  "adventure-aquarium-portada.jpg": {
+   "park": "adventure-aquarium",
+   "ride": null,
+   "shows": "La entrada de Adventure Aquarium en el paseo fluvial de Camden, frente a Filadelfia",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "adventure-aquarium-1.jpg": {
+   "park": "adventure-aquarium",
+   "ride": null,
+   "shows": "Rayas en el estanque táctil de Adventure Aquarium",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "florida-aquarium-portada.jpg": {
+   "park": "florida-aquarium",
+   "ride": null,
+   "shows": "La entrada de The Florida Aquarium en el Channel District de Tampa",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "florida-aquarium-1.jpg": {
+   "park": "florida-aquarium",
+   "ride": null,
+   "shows": "Visitantes frente al gran tanque del arrecife de coral de The Florida Aquarium",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "florida-aquarium-2.jpg": {
+   "park": "florida-aquarium",
+   "ride": null,
+   "shows": "Un tiburón toro nada en el tanque de arrecife de The Florida Aquarium",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "birch-aquarium-portada.jpg": {
+   "park": "birch-aquarium",
+   "ride": null,
+   "shows": "La plaza de entrada de Birch Aquarium at Scripps, con la fuente de la ballena gris, en La Jolla",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "birch-aquarium-1.jpg": {
+   "park": "birch-aquarium",
+   "ride": null,
+   "shows": "El tanque del bosque de kelp de Birch Aquarium",
+   "width": 1200,
+   "height": 909,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "clearwater-marine-aquarium-portada.jpg": {
+   "park": "clearwater-marine-aquarium",
+   "ride": null,
+   "shows": "La casa flotante de la película Dolphin Tale, amarrada en Clearwater Marine Aquarium",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "clearwater-marine-aquarium-1.jpg": {
+   "park": "clearwater-marine-aquarium",
+   "ride": null,
+   "shows": "Un delfín asoma la cabeza en una piscina de Clearwater Marine Aquarium",
+   "width": 1200,
+   "height": 993,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "spy-museum-portada.jpg": {
+   "park": "spy-museum",
+   "ride": null,
+   "shows": "El tanque hinchable del Ghost Army expuesto en el International Spy Museum de Washington",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "spy-museum-1.jpg": {
+   "park": "spy-museum",
+   "ride": null,
+   "shows": "Una maqueta de dron espía de la CIA expuesta en el International Spy Museum",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "shark-reef-las-vegas-portada.jpg": {
+   "park": "shark-reef-las-vegas",
+   "ride": null,
+   "shows": "La entrada de Shark Reef Aquarium dentro del hotel Mandalay Bay, en Las Vegas",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "shark-reef-las-vegas-1.jpg": {
+   "park": "shark-reef-las-vegas",
+   "ride": null,
+   "shows": "Un tiburón nada entre peces en Shark Reef Aquarium",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "shark-reef-las-vegas-2.jpg": {
+   "park": "shark-reef-las-vegas",
+   "ride": null,
+   "shows": "Una raya en el estanque táctil de Shark Reef Aquarium",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "ripleys-hollywood-portada.jpg": {
+   "park": "ripleys-hollywood",
+   "ride": null,
+   "shows": "La fachada de Ripley's Believe It or Not! en Hollywood Boulevard, con el dinosaurio en el tejado",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "ripleys-hollywood-1.jpg": {
+   "park": "ripleys-hollywood",
+   "ride": null,
+   "shows": "La capa de Superman expuesta en Ripley's Believe It or Not! Hollywood",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "calgary-zoo-portada.jpg": {
+   "park": "calgary-zoo",
+   "ride": null,
+   "shows": "El invernadero del zoo de Calgary con nieve en invierno",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "calgary-zoo-1.jpg": {
+   "park": "calgary-zoo",
+   "ride": null,
+   "shows": "Un dinosaurio entre los árboles del parque prehistórico del zoo de Calgary",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "zoologico-sao-paulo-portada.jpg": {
+   "park": "zoologico-sao-paulo",
+   "ride": null,
+   "shows": "La plaza del restaurante del Zoológico de São Paulo, entre árboles",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "zoologico-sao-paulo-1.jpg": {
+   "park": "zoologico-sao-paulo",
+   "ride": null,
+   "shows": "La isla de los monos en el lago del Zoológico de São Paulo",
+   "width": 1200,
+   "height": 714,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "zoologico-sao-paulo-2.jpg": {
+   "park": "zoologico-sao-paulo",
+   "ride": null,
+   "shows": "Una jirafa junto a su recinto en el Zoológico de São Paulo",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "zoologico-sao-paulo-3.jpg": {
+   "park": "zoologico-sao-paulo",
+   "ride": null,
+   "shows": "Un flamenco rojo en el Zoológico de São Paulo",
+   "width": 1200,
+   "height": 797,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "peppa-pig-theme-park-florida-portada.jpg": {
+   "park": "peppa-pig-theme-park-florida",
+   "ride": null,
+   "shows": "La montaña rusa Daddy Pig's Roller Coaster de PEPPA PIG Theme Park Florida",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "peppa-pig-theme-park-florida-1.jpg": {
+   "park": "peppa-pig-theme-park-florida",
+   "ride": null,
+   "shows": "Los vagones rojos de Daddy Pig's Roller Coaster con figuras de los personajes de Peppa Pig",
+   "width": 1200,
+   "height": 903,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "madame-tussauds-orlando-portada.jpg": {
+   "park": "madame-tussauds-orlando",
+   "ride": null,
+   "shows": "El photocall con el logotipo de Madame Tussauds Orlando",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "madame-tussauds-orlando-1.jpg": {
+   "park": "madame-tussauds-orlando",
+   "ride": null,
+   "shows": "El logotipo de Madame Tussauds Orlando proyectado en el suelo",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "ripleys-aquarium-myrtle-beach-portada.jpg": {
+   "park": "ripleys-aquarium-myrtle-beach",
+   "ride": null,
+   "shows": "El gran tanque de Ripley's Aquarium of Myrtle Beach con tiburones y peces",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "ripleys-aquarium-myrtle-beach-1.jpg": {
+   "park": "ripleys-aquarium-myrtle-beach",
+   "ride": null,
+   "shows": "Un tiburón nodriza en el fondo de un tanque de Ripley's Aquarium of Myrtle Beach",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "ripleys-aquarium-myrtle-beach-2.jpg": {
+   "park": "ripleys-aquarium-myrtle-beach",
+   "ride": null,
+   "shows": "Una iguana verde sobre una roca en Ripley's Aquarium of Myrtle Beach",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "ripleys-branson-portada.jpg": {
+   "park": "ripleys-branson",
+   "ride": null,
+   "shows": "La gran bola de cuerda expuesta en Ripley's Believe It or Not! Branson",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "ripleys-niagara-falls-portada.jpg": {
+   "park": "ripleys-niagara-falls",
+   "ride": null,
+   "shows": "La fachada de colores de Ripley's Believe It or Not! en Clifton Hill, Niagara Falls",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "ripleys-niagara-falls-1.jpg": {
+   "park": "ripleys-niagara-falls",
+   "ride": null,
+   "shows": "El King Kong del tejado de Ripley's Believe It or Not! en Clifton Hill",
+   "width": 1200,
+   "height": 832,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "meow-wolf-houston-portada.jpg": {
+   "park": "meow-wolf-houston",
+   "ride": null,
+   "shows": "Visitantes dentro de la instalación Radio Tave de Meow Wolf Houston, entre árboles iluminados",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "frost-science-portada.jpg": {
+   "park": "frost-science",
+   "ride": null,
+   "shows": "Una sala de exposición iluminada del Frost Museum of Science de Miami",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "frost-science-1.jpg": {
+   "park": "frost-science",
+   "ride": null,
+   "shows": "El óculo del gran acuario del Frost Museum of Science visto desde abajo, con peces nadando",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "frost-science-2.jpg": {
+   "park": "frost-science",
+   "ride": null,
+   "shows": "Un dinosaurio con plumas colgado en una sala del Frost Museum of Science",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "field-museum-portada.jpg": {
+   "park": "field-museum",
+   "ride": null,
+   "shows": "El Field Museum visto desde el aire, con el lago Míchigan y los rascacielos de Chicago",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "field-museum-1.jpg": {
+   "park": "field-museum",
+   "ride": null,
+   "shows": "La fachada del Field Museum en el Museum Campus de Chicago",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
   }
  }
 }
