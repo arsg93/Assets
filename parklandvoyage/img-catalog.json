@@ -24700,6 +24700,1189 @@
    "uses": [
     "guia"
    ]
+  },
+  "miniatur-wunderland-portada.jpg": {
+   "park": "miniatur-wunderland",
+   "ride": null,
+   "shows": "El aeropuerto de Knuffingen de Miniatur Wunderland, con aviones y vehículos en miniatura en la pista",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "miniatur-wunderland-1.jpg": {
+   "park": "miniatur-wunderland",
+   "ride": null,
+   "shows": "La feria en miniatura de Miniatur Wunderland, con noria, atracciones y cientos de figuras",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "miniatur-wunderland-2.jpg": {
+   "park": "miniatur-wunderland",
+   "ride": null,
+   "shows": "El edificio de ladrillo de la Speicherstadt de Hamburgo donde está Miniatur Wunderland",
+   "width": 1200,
+   "height": 795,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "weta-workshop-portada.jpg": {
+   "park": "weta-workshop",
+   "ride": null,
+   "shows": "La entrada de Weta Cave en Miramar, Wellington, con el letrero de Weta y sus figuras de hierro",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "weta-workshop-1.jpg": {
+   "park": "weta-workshop",
+   "ride": null,
+   "shows": "Una maqueta del Thunderbird 2 dentro del recinto de Weta Workshop",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "weta-workshop-2.jpg": {
+   "park": "weta-workshop",
+   "ride": null,
+   "shows": "Cascos y el guantelete de Sauron expuestos en una vitrina de Weta",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "shima-spain-village-portada.jpg": {
+   "park": "shima-spain-village",
+   "ride": null,
+   "shows": "Los jardines y la fuente de Parque España, con un palacio de estilo español al fondo",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "shima-spain-village-1.jpg": {
+   "park": "shima-spain-village",
+   "ride": null,
+   "shows": "La plaza de entrada de Parque España, con su arcada y la torre",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "shima-spain-village-2.jpg": {
+   "park": "shima-spain-village",
+   "ride": null,
+   "shows": "Un espectáculo con personajes en un escenario de Parque España",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "titanic-belfast-portada.jpg": {
+   "park": "titanic-belfast",
+   "ride": null,
+   "shows": "El edificio de Titanic Belfast visto desde lo alto, con las grúas del astillero Harland & Wolff al fondo",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "titanic-belfast-1.jpg": {
+   "park": "titanic-belfast",
+   "ride": null,
+   "shows": "La fachada de Titanic Belfast, con sus cuatro proas de aluminio",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "titanic-belfast-2.jpg": {
+   "park": "titanic-belfast",
+   "ride": null,
+   "shows": "La silueta del Titanic sobre la sala The Void, dentro del museo",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "popeye-village-portada.jpg": {
+   "park": "popeye-village",
+   "ride": null,
+   "shows": "Las casitas de colores de Popeye Village sobre las rocas de Anchor Bay, con el mar turquesa",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "popeye-village-1.jpg": {
+   "park": "popeye-village",
+   "ride": null,
+   "shows": "Popeye Village al atardecer, en la bahía de Anchor Bay",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "popeye-village-2.jpg": {
+   "park": "popeye-village",
+   "ride": null,
+   "shows": "Las terrazas y casas de madera de Popeye Village junto al agua",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "madame-tussauds-hong-kong-portada.jpg": {
+   "park": "madame-tussauds-hong-kong",
+   "ride": null,
+   "shows": "La entrada de Madame Tussauds Hong Kong en la Peak Tower, con la taquilla y las primeras figuras",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "perth-zoo-portada.jpg": {
+   "park": "perth-zoo",
+   "ride": null,
+   "shows": "El lago principal de Perth Zoo, entre palmeras y vegetación",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "perth-zoo-1.jpg": {
+   "park": "perth-zoo",
+   "ride": null,
+   "shows": "La entrada de Perth Zoo, con su toldo blanco",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "perth-zoo-2.jpg": {
+   "park": "perth-zoo",
+   "ride": null,
+   "shows": "La zona Rainforest Retreat de Perth Zoo, con un koala sobre una escultura de árbol",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "healesville-sanctuary-portada.jpg": {
+   "park": "healesville-sanctuary",
+   "ride": null,
+   "shows": "La escultura de un águila en la entrada de Healesville Sanctuary",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "healesville-sanctuary-1.jpg": {
+   "park": "healesville-sanctuary",
+   "ride": null,
+   "shows": "Una escultura tallada de un pez en un sendero del bosque de Healesville Sanctuary",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "healesville-sanctuary-2.jpg": {
+   "park": "healesville-sanctuary",
+   "ride": null,
+   "shows": "El Australian Wildlife Health Centre, el hospital de fauna de Healesville Sanctuary",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "cretaquarium-portada.jpg": {
+   "park": "cretaquarium",
+   "ride": null,
+   "shows": "El edificio de Cretaquarium en Gournes, Creta, entre adelfas",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "cretaquarium-1.jpg": {
+   "park": "cretaquarium",
+   "ride": null,
+   "shows": "Un pez y corales en uno de los tanques de Cretaquarium",
+   "width": 1200,
+   "height": 803,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "cretaquarium-2.jpg": {
+   "park": "cretaquarium",
+   "ride": null,
+   "shows": "Un tanque grande de Cretaquarium con fondo de arena",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "wonderworks-orlando-portada.jpg": {
+   "park": "wonderworks-orlando",
+   "ride": null,
+   "shows": "El edificio al revés de WonderWorks en International Drive, Orlando",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "wonderworks-orlando-1.jpg": {
+   "park": "wonderworks-orlando",
+   "ride": null,
+   "shows": "WonderWorks Orlando visto desde la calle, con el tejado hundido en el suelo",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "underwater-world-pattaya-portada.jpg": {
+   "park": "underwater-world-pattaya",
+   "ride": null,
+   "shows": "El túnel acrílico de Underwater World Pattaya, con peces grandes nadando por encima",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "underwater-world-pattaya-1.jpg": {
+   "park": "underwater-world-pattaya",
+   "ride": null,
+   "shows": "Los cilindros iluminados con medusas de Underwater World Pattaya",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "underwater-world-pattaya-2.jpg": {
+   "park": "underwater-world-pattaya",
+   "ride": null,
+   "shows": "Niños dando de comer a las carpas koi en el estanque de Underwater World Pattaya",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "den-bla-planet-portada.jpg": {
+   "park": "den-bla-planet",
+   "ride": null,
+   "shows": "El edificio de Den Blå Planet en Kastrup, con su forma de remolino reflejada en el agua",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "den-bla-planet-1.jpg": {
+   "park": "den-bla-planet",
+   "ride": null,
+   "shows": "La fachada curva de aluminio de Den Blå Planet",
+   "width": 1200,
+   "height": 873,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "den-bla-planet-2.jpg": {
+   "park": "den-bla-planet",
+   "ride": null,
+   "shows": "La explanada junto al mar delante de Den Blå Planet",
+   "width": 1200,
+   "height": 893,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "kamogawa-sea-world-portada.jpg": {
+   "park": "kamogawa-sea-world",
+   "ride": null,
+   "shows": "Una orca saltando delante de su cuidador en Kamogawa Sea World",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "kamogawa-sea-world-1.jpg": {
+   "park": "kamogawa-sea-world",
+   "ride": null,
+   "shows": "La entrada de Kamogawa Sea World",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "kamogawa-sea-world-2.jpg": {
+   "park": "kamogawa-sea-world",
+   "ride": null,
+   "shows": "Peces en uno de los tanques de Kamogawa Sea World",
+   "width": 1200,
+   "height": 903,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "dolfinarium-harderwijk-portada.jpg": {
+   "park": "dolfinarium-harderwijk",
+   "ride": null,
+   "shows": "Dos delfines saltando durante una presentación del Dolfinarium, con el público detrás",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "dolfinarium-harderwijk-1.jpg": {
+   "park": "dolfinarium-harderwijk",
+   "ride": null,
+   "shows": "La cúpula azul del Dolfinarium de Harderwijk vista desde el agua",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "dolfinarium-harderwijk-2.jpg": {
+   "park": "dolfinarium-harderwijk",
+   "ride": null,
+   "shows": "La entrada del Dolfinarium de Harderwijk",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "adventure-world-shirahama-portada.jpg": {
+   "park": "adventure-world-shirahama",
+   "ride": null,
+   "shows": "Adventure World visto desde lo alto, con la montaña rusa rosa entre las praderas de los animales",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "adventure-world-shirahama-1.jpg": {
+   "park": "adventure-world-shirahama",
+   "ride": null,
+   "shows": "La entrada de Adventure World en Shirahama",
+   "width": 1200,
+   "height": 798,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "adventure-world-shirahama-2.jpg": {
+   "park": "adventure-world-shirahama",
+   "ride": null,
+   "shows": "Un parterre de flores y setos recortados en los jardines de Adventure World",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "higashiyama-zoo-portada.jpg": {
+   "park": "higashiyama-zoo",
+   "ride": null,
+   "shows": "El invernadero del jardín botánico de Higashiyama, con la torre Higashiyama Sky Tower al fondo",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "higashiyama-zoo-1.jpg": {
+   "park": "higashiyama-zoo",
+   "ride": null,
+   "shows": "Dos koalas en un eucalipto del zoo de Higashiyama",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "higashiyama-zoo-2.jpg": {
+   "park": "higashiyama-zoo",
+   "ride": null,
+   "shows": "El estanque y los bosques del parque de Higashiyama vistos desde lo alto",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "seaworld-san-antonio-portada.jpg": {
+   "park": "seaworld-san-antonio",
+   "ride": null,
+   "shows": "La atracción Tidal Surge junto al lago de SeaWorld San Antonio",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "seaworld-san-antonio-1.jpg": {
+   "park": "seaworld-san-antonio",
+   "ride": null,
+   "shows": "Los rizos de la montaña rusa Great White de SeaWorld San Antonio al atardecer",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "seaworld-san-antonio-2.jpg": {
+   "park": "seaworld-san-antonio",
+   "ride": null,
+   "shows": "La bajada de Journey to Atlantis en SeaWorld San Antonio",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sea-life-sunshine-coast-portada.jpg": {
+   "park": "sea-life-sunshine-coast",
+   "ride": null,
+   "shows": "La fachada de SEA LIFE Sunshine Coast en Mooloolaba, entre palmeras",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sea-life-sunshine-coast-1.jpg": {
+   "park": "sea-life-sunshine-coast",
+   "ride": null,
+   "shows": "La entrada de SEA LIFE Sunshine Coast con sus carteles",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "zoom-torino-portada.jpg": {
+   "park": "zoom-torino",
+   "ride": null,
+   "shows": "La puerta de entrada de ZOOM Torino, en Cumiana, con visitantes",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "zoom-torino-1.jpg": {
+   "park": "zoom-torino",
+   "ride": null,
+   "shows": "Los baobabs y los flamencos junto al agua en ZOOM Torino",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "zoom-torino-2.jpg": {
+   "park": "zoom-torino",
+   "ride": null,
+   "shows": "Las rocas del anfiteatro de ZOOM Torino",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sea-life-park-hawaii-portada.jpg": {
+   "park": "sea-life-park-hawaii",
+   "ride": null,
+   "shows": "La costa de Makapuʻu, en Oahu, con Sea Life Park al pie de los acantilados",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sea-life-park-hawaii-1.jpg": {
+   "park": "sea-life-park-hawaii",
+   "ride": null,
+   "shows": "Delfines saltando en Sea Life Park Hawaii",
+   "width": 1200,
+   "height": 803,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sea-life-park-hawaii-2.jpg": {
+   "park": "sea-life-park-hawaii",
+   "ride": null,
+   "shows": "Sea Life Park y la costa vistos a través de un arco de roca",
+   "width": 1200,
+   "height": 674,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "kobe-suma-sea-world-portada.jpg": {
+   "park": "kobe-suma-sea-world",
+   "ride": null,
+   "shows": "La plaza de entrada de Kobe Suma Sea World, con el monumento de las orcas y el estadio",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "kobe-suma-sea-world-1.jpg": {
+   "park": "kobe-suma-sea-world",
+   "ride": null,
+   "shows": "La piscina de las orcas de Kobe Suma Sea World, con el mar detrás",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "kobe-suma-sea-world-2.jpg": {
+   "park": "kobe-suma-sea-world",
+   "ride": null,
+   "shows": "El monumento de las orcas con el nombre de Kobe Suma Sea World",
+   "width": 1200,
+   "height": 907,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "legoland-discovery-tokyo-portada.jpg": {
+   "park": "legoland-discovery-tokyo",
+   "ride": null,
+   "shows": "El puente Rainbow y los rascacielos de Tokio hechos con LEGO en la Miniland de LEGOLAND Discovery Center Tokyo",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "legoland-discovery-tokyo-1.jpg": {
+   "park": "legoland-discovery-tokyo",
+   "ride": null,
+   "shows": "Edificios de Tokio en piezas de LEGO en la Miniland",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "legoland-discovery-tokyo-2.jpg": {
+   "park": "legoland-discovery-tokyo",
+   "ride": null,
+   "shows": "Dos figuras gigantes de LEGO en bicicleta en LEGOLAND Discovery Center Tokyo",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "beijing-zoo-portada.jpg": {
+   "park": "beijing-zoo",
+   "ride": null,
+   "shows": "El estanque con cascada y aves acuáticas del zoo de Pekín",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "beijing-zoo-1.jpg": {
+   "park": "beijing-zoo",
+   "ride": null,
+   "shows": "Una cascada entre rocas en el zoo de Pekín",
+   "width": 1200,
+   "height": 698,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "beijing-zoo-2.jpg": {
+   "park": "beijing-zoo",
+   "ride": null,
+   "shows": "La cúpula de malla del recinto de los monos dorados en el zoo de Pekín",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "gyeongju-world-portada.jpg": {
+   "park": "gyeongju-world",
+   "ride": null,
+   "shows": "Gyeongju World visto desde lo alto, con sus atracciones y las montañas detrás",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "gyeongju-world-1.jpg": {
+   "park": "gyeongju-world",
+   "ride": null,
+   "shows": "La plaza de entrada de Gyeongju World con la montaña rusa Draken al fondo",
+   "width": 1200,
+   "height": 818,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "gyeongju-world-2.jpg": {
+   "park": "gyeongju-world",
+   "ride": null,
+   "shows": "La atracción Klake y la vía de Draken en Gyeongju World",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "marineland-mallorca-portada.jpg": {
+   "park": "marineland-mallorca",
+   "ride": null,
+   "shows": "La entrada de Marineland Mallorca, en Costa d'en Blanes",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "marineland-mallorca-1.jpg": {
+   "park": "marineland-mallorca",
+   "ride": null,
+   "shows": "Una cuidadora con un delfín en la piscina de Marineland Mallorca",
+   "width": 1200,
+   "height": 797,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "marineland-mallorca-2.jpg": {
+   "park": "marineland-mallorca",
+   "ride": null,
+   "shows": "Un león marino sobre una roca en Marineland Mallorca",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "playmobil-funpark-portada.jpg": {
+   "park": "playmobil-funpark",
+   "ride": null,
+   "shows": "El castillo con el rey y los soldados gigantes de PLAYMOBIL-FunPark, en Zirndorf",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "playmobil-funpark-1.jpg": {
+   "park": "playmobil-funpark",
+   "ride": null,
+   "shows": "El barco pirata en el lago de PLAYMOBIL-FunPark",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "playmobil-funpark-2.jpg": {
+   "park": "playmobil-funpark",
+   "ride": null,
+   "shows": "Una figura de PLAYMOBIL a tamaño gigante en el parque",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "terra-natura-murcia-portada.jpg": {
+   "park": "terra-natura-murcia",
+   "ride": null,
+   "shows": "Bañistas en las pistas de toboganes de Aqua Natura, en Terra Natura Murcia",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "terra-natura-murcia-1.jpg": {
+   "park": "terra-natura-murcia",
+   "ride": null,
+   "shows": "Un leopardo en Terra Natura Murcia",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "terra-natura-murcia-2.jpg": {
+   "park": "terra-natura-murcia",
+   "ride": null,
+   "shows": "Suricatas en Terra Natura Murcia",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "acuario-mazatlan-portada.jpg": {
+   "park": "acuario-mazatlan",
+   "ride": null,
+   "shows": "La entrada del Acuario de Mazatlán, en 2022",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "acuario-mazatlan-1.jpg": {
+   "park": "acuario-mazatlan",
+   "ride": null,
+   "shows": "La fachada del Gran Acuario Mazatlán con el cartel de bienvenida, en 2022",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "safari-ravenna-portada.jpg": {
+   "park": "safari-ravenna",
+   "ride": null,
+   "shows": "Un gamo entre los coches en el recorrido en coche del Safari Ravenna",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "safari-ravenna-1.jpg": {
+   "park": "safari-ravenna",
+   "ride": null,
+   "shows": "Jirafas en el Safari Ravenna",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "safari-ravenna-2.jpg": {
+   "park": "safari-ravenna",
+   "ride": null,
+   "shows": "Un elefante africano bajo su cobertizo en el Safari Ravenna",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "acquario-di-livorno-portada.jpg": {
+   "park": "acquario-di-livorno",
+   "ride": null,
+   "shows": "El edificio del Acquario di Livorno junto a la terraza Mascagni",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "acquario-di-livorno-1.jpg": {
+   "park": "acquario-di-livorno",
+   "ride": null,
+   "shows": "La entrada del Acquario di Livorno",
+   "width": 1200,
+   "height": 795,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "acquario-di-livorno-2.jpg": {
+   "park": "acquario-di-livorno",
+   "ride": null,
+   "shows": "El Acquario di Livorno y el suelo ajedrezado de la terraza Mascagni",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "ocean-adventure-subic-portada.jpg": {
+   "park": "ocean-adventure-subic",
+   "ride": null,
+   "shows": "Un delfín saltando en la bahía de Ocean Adventure, en Subic",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "noboribetsu-bear-park-portada.jpg": {
+   "park": "noboribetsu-bear-park",
+   "ride": null,
+   "shows": "La estación del teleférico de la Noboribetsu Bear Park",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "noboribetsu-bear-park-1.jpg": {
+   "park": "noboribetsu-bear-park",
+   "ride": null,
+   "shows": "Una cabina roja del teleférico que sube a la Noboribetsu Bear Park",
+   "width": 1200,
+   "height": 798,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "okinawa-zoo-portada.jpg": {
+   "park": "okinawa-zoo",
+   "ride": null,
+   "shows": "Una zona del Okinawa Zoo & Museum, en Okinawa City",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "okinawa-zoo-1.jpg": {
+   "park": "okinawa-zoo",
+   "ride": null,
+   "shows": "Visitantes entre plataneras y muros de roca en el Okinawa Zoo",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "okinawa-zoo-2.jpg": {
+   "park": "okinawa-zoo",
+   "ride": null,
+   "shows": "Un muro de piedra con relieves de animales en el Okinawa Zoo",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
   }
  }
 }

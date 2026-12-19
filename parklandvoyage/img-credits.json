@@ -16455,5 +16455,733 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "original_date": "2021-09-08 16:35:01",
     "changes": "redimensionada a 1200 px, JPG"
+  },
+  "miniatur-wunderland-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:2025-Miniatur-Wunderland_Hamburg-8_Knuffingen_Airport.jpg",
+    "author": "Miniatur Wunderland Hamburg GmbH, Kehrwieder 2, Block D, D-20457 Hamburg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2025-05-02",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "miniatur-wunderland-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Kirmes_Miniatur_Wunderland.jpg",
+    "author": "Pedemann",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "miniatur-wunderland-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Miniatur_Wunderland_Hamburg.jpg",
+    "author": "Steven Lek",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2017-07-30 15:15:30",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "weta-workshop-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:The_Weta_Cave.jpg",
+    "author": "Kristina D. C. Hoeppner (Flickr user 4nitsirk)",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "original_date": "2012-01-10 11:37:33",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "weta-workshop-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Weta_Workshop_Thunderbird_2_%2852380264604%29.jpg",
+    "author": "Carlos Pacheco from Toronto, Canada",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "original_date": "2022-09-24 14:58",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "weta-workshop-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Helmets_and_gauntlet_of_Sauron.jpg",
+    "author": "Kigsz",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2018-03-18 10:34:02",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "shima-spain-village-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:%E3%83%91%E3%83%AB%E3%82%B1%E3%82%A8%E3%82%B9%E3%83%91%E3%83%BC%E3%83%8B%E3%83%A3_%E5%BF%97%E6%91%A9%E3%82%B9%E3%83%9A%E3%82%A4%E3%83%B3%E6%9D%91_%2855091674023%29.jpg",
+    "author": "nagi usano from Tokyo, Japan",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "original_date": "2023-01-02 11:11",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "shima-spain-village-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:La_Villa_Espa%C3%B1ola_de_Shima%2C_Parque_Espa%C3%B1a_-_La_entrada.jpg",
+    "author": "Yanajin33",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "original_date": "2013-11-09 09:39:55",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "shima-spain-village-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:La_Villa_Espa%C3%B1ola_de_Shima%2C_Parque_Espa%C3%B1a_-_El_Coliseo.jpg",
+    "author": "Yanajin33",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "original_date": "2014-03-15 10:28:17",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "titanic-belfast-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Aerial-Titanic_Belfast_and_Titanic_Hotel_Belfast_%2837198649996%29.jpg",
+    "author": "Titanic Belfast",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "original_date": "2017-09-20 12:17",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "titanic-belfast-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Titanic_Signature_Building%2C_Belfast_20180427.jpg",
+    "author": "Suicasmo",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2018-04-27 10:24:44",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "titanic-belfast-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Titanic_Belfast_67.jpg",
+    "author": "Simon Burchell",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2026-03-25 13:34:51",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "popeye-village-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Malta_-_Mellieha_-_Triq_tal-Prajjet_-_Anchor_Bay%2BPopeye_Village_01_ies.jpg",
+    "author": "Frank Vincentz",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "original_date": "2014-04-15 16:26:20",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "popeye-village-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Lara_Calleja_06_-_Popeye%27s_Village.jpg",
+    "author": "LaraCalleja",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "popeye-village-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Malta_-_Mellieha_-_Triq_tal-Prajjet_-_Popeye_Village_05_ies.jpg",
+    "author": "Frank Vincentz",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "original_date": "2014-04-15 16:19:36",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "madame-tussauds-hong-kong-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Madame_Tussauds_Hong_Kong_2016.jpg",
+    "author": "Wpcpey",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2016-07-22",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "perth-zoo-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Perth_Zoo_Main_Lake%2C_February_2021_01.jpg",
+    "author": "Calistemon",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2021-02-20 15:12:58",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "perth-zoo-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Perth_Zoo_entrance.jpg",
+    "author": "Shinjiman",
+    "license": "Public domain",
+    "license_url": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+    "original_date": "",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "perth-zoo-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Rainforest_Retreat%2C_Perth_Zoo%2C_October_2024_01.jpg",
+    "author": "Calistemon",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2024-10-07 10:29:58",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "healesville-sanctuary-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Healesville_Sanctuary_bird_sculpture.jpg",
+    "author": "John Vandenberg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "original_date": "2011-07-19",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "healesville-sanctuary-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Healesville_Sanctuary_Carved_sculpture_of_a_fish.jpg",
+    "author": "Ymblanter",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "healesville-sanctuary-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Australian_Wildlife_health_centre_2.jpg",
+    "author": "Gabrielle Dimech",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "original_date": "2014-05-01 11:32:37",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "cretaquarium-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Cretaquarium_01.jpg",
+    "author": "Tomisti",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2024",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "cretaquarium-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Cretaquarium_%2801%29.jpg",
+    "author": "SimcaCZE",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "original_date": "2014-07-16 09:05",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "cretaquarium-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Cretaquarium_%2815%29.jpg",
+    "author": "SimcaCZE",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "original_date": "2014-07-16 09:12",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "wonderworks-orlando-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Wonderworks_orlando_pan.JPG",
+    "author": "Jaroslaw Binczarowski",
+    "license": "Public domain",
+    "license_url": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+    "original_date": "",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "wonderworks-orlando-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:WonderWorks_%28Orlando%2C_Florida%29_001.jpg",
+    "author": "Leonard J. DeFrancisci",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "original_date": "2011-02-25",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "underwater-world-pattaya-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9E%D0%BA%D0%B5%D0%B0%D0%BD%D0%B0%D1%80%D0%B8%D1%83%D0%BC_%D0%BF%D0%BE%D0%B4%D0%B2%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9_%D0%BC%D0%B8%D1%80_%D0%A2%D0%B0%D0%B9%D0%BB%D0%B0%D0%BD%D0%B4_%D0%9F%D0%B0%D1%82%D1%82%D0%B0%D0%B9%D1%8F_%D1%84%D0%BE%D1%82%D0%BE_14.jpg",
+    "author": "Aleksey Maramzin",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2013-08-17 13:32:49",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "underwater-world-pattaya-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9E%D0%BA%D0%B5%D0%B0%D0%BD%D0%B0%D1%80%D0%B8%D1%83%D0%BC_%D0%BF%D0%BE%D0%B4%D0%B2%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9_%D0%BC%D0%B8%D1%80_%D0%A2%D0%B0%D0%B9%D0%BB%D0%B0%D0%BD%D0%B4_%D0%9F%D0%B0%D1%82%D1%82%D0%B0%D0%B9%D1%8F_%D1%84%D0%BE%D1%82%D0%BE_22.jpg",
+    "author": "Aleksey Maramzin",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2013-08-17 13:41:00",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "underwater-world-pattaya-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9E%D0%BA%D0%B5%D0%B0%D0%BD%D0%B0%D1%80%D0%B8%D1%83%D0%BC_%D0%BF%D0%BE%D0%B4%D0%B2%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9_%D0%BC%D0%B8%D1%80_%D0%A2%D0%B0%D0%B9%D0%BB%D0%B0%D0%BD%D0%B4_%D0%9F%D0%B0%D1%82%D1%82%D0%B0%D0%B9%D1%8F_%D1%84%D0%BE%D1%82%D0%BE_1.jpg",
+    "author": "Aleksey Maramzin",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2013-08-17 13:14:51",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "den-bla-planet-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:National_Aquarium_Denmark%2C_Kastrup%2C_Denmark_%28Unsplash%29.jpg",
+    "author": "Sandro Katalina sandrokatalina",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "original_date": "2017-03-09",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "den-bla-planet-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Den_Bl%C3%A5_Planet%2C_Kastrup_%28East_Face_-_02%29.jpg",
+    "author": "Doyle of London",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2026-05-08",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "den-bla-planet-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Den_Bl%C3%A5_Planet_%28Kastrup%29.JPG",
+    "author": "Orf3us",
+    "license": "Public domain",
+    "license_url": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+    "original_date": "2013-03",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "kamogawa-sea-world-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Chiba_Kamogawa_SeaWorld_killer_whale_xl.jpg",
+    "author": "F_Photo",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "original_date": "2023-09-02 13:45:41",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "kamogawa-sea-world-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Kamogawa_Seaworld_01.JPG",
+    "author": "Abasaa",
+    "license": "Public domain",
+    "license_url": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+    "original_date": "2012-08-19",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "kamogawa-sea-world-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Fish_at_Kamogawa_Sea_World_10.jpg",
+    "author": "Syced",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "original_date": "",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "dolfinarium-harderwijk-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Dolfinarium_Harderwijk.jpg",
+    "author": "Friesland2k5",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "original_date": "2006-10-29",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "dolfinarium-harderwijk-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Dome_of_the_Dolfinarium_Harderwijk.JPG",
+    "author": "Crispulop",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "original_date": "2013-08-18 15:56:06",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "dolfinarium-harderwijk-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Entrance_to_the_Dolfinarium_Harderwijk.JPG",
+    "author": "Crispulop",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "original_date": "2013-08-18 15:41:27",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "adventure-world-shirahama-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Pink_rail_of_Roller_coaster_in_Wakayama_2008.jpg",
+    "author": "yoppy",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "original_date": "2008-08-26 15:09",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "adventure-world-shirahama-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Adventure_World%2C_Shirahama%2C_Wakayama_-_Apr_24%2C_2015.jpg",
+    "author": "Hideto KOBAYASHI",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "original_date": "2015-04-24 09:41:07",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "adventure-world-shirahama-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Adventure_world_2016_%2828429255194%29.jpg",
+    "author": "nakashi",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "original_date": "2016-08-14 15:47",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "higashiyama-zoo-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Higashiyama_Zoo_and_Botanical_Gardens_2011-10-08.jpg",
+    "author": "Alpsdake",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "original_date": "",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "higashiyama-zoo-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:191109_Koalas_at_Higashiyama_Zoo.jpg",
+    "author": "名古屋太郎",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "higashiyama-zoo-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Kamiike_in_Higashiyama_Zoo_and_Botanical_Gardens.JPG",
+    "author": "Alpsdake",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "original_date": "",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "seaworld-san-antonio-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Tidal-Surge-SeaWorld-San-Antonio.jpg",
+    "author": "Wasurber",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2022-12-13",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "seaworld-san-antonio-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Great-White-SeaWorld-San-Antonio.jpg",
+    "author": "Wasurber",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2022-12-13",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "seaworld-san-antonio-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Journey_to_Atlantis_%28SeaWorld_San_Antonio%29_1.jpg",
+    "author": "Wacky Windjammer",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2026-04-17 14:38:12",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "sea-life-sunshine-coast-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Sea_Life_Sunshine_Coast%2C_January_2026_03.jpg",
+    "author": "DaHuzyBru",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2026-01-05 13:57:24",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "sea-life-sunshine-coast-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Sea_Life_Sunshine_Coast%2C_January_2026_02.jpg",
+    "author": "DaHuzyBru",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2026-01-05 13:54:53",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "zoom-torino-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Zoom_Torino_01.jpg",
+    "author": "SonoGrazy",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2021-08-19 11:49:28",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "zoom-torino-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:ZoomHabitatNosyKomba.jpg",
+    "author": "Mamertino81",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2013-09-12 11:31:00",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "zoom-torino-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:ZoomAnfiteatroDiPietra.jpg",
+    "author": "Mamertino81",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2013-09-12 12:01:24",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "sea-life-park-hawaii-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Sea_Life_Park_Hawaii_%2816102122019%29.jpg",
+    "author": "Edmund Garman from Salem, Oregon, USA",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "original_date": "2014-12-11 14:16",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "sea-life-park-hawaii-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Dolphins_Sea_Life_Park_2009.JPG",
+    "author": "Sbraden92",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "original_date": "2009-02-28",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "sea-life-park-hawaii-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Sea_Life_Park_Through_Keyhole_-_panoramio.jpg",
+    "author": "futurehorizon1",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "original_date": "",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "kobe-suma-sea-world-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Kobe_Suma_Sea_World_1.jpg",
+    "author": "Totti",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2024-06-29 10:21:02",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "kobe-suma-sea-world-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Kobe_Suma_Sea_World_3.jpg",
+    "author": "Totti",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2024-06-29 13:05:12",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "kobe-suma-sea-world-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:%E7%A5%9E%E6%88%B8%E9%A0%88%E7%A3%A8%E3%82%B7%E3%83%BC%E3%83%AF%E3%83%BC%E3%83%AB%E3%83%89_%E3%82%B7%E3%83%A3%E3%83%81%E3%81%AE%E3%83%A2%E3%83%8B%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88.jpg",
+    "author": "Haiskawa",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "original_date": "2024-07-14",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "legoland-discovery-tokyo-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:%E3%83%AC%E3%82%B4%E3%83%A9%E3%83%B3%E3%83%89%E3%83%BB%E3%83%87%E3%82%A3%E3%82%B9%E3%82%AB%E3%83%90%E3%83%AA%E3%83%BC%E3%83%BB%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E6%9D%B1%E4%BA%AC_%2820253210684%29.jpg",
+    "author": "Tzuhsun Hsu from Taipei, Taiwan",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "original_date": "2015-08-25 10:01",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "legoland-discovery-tokyo-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Legoland_Tokyo_%2829137503094%29.jpg",
+    "author": "nakashi from Chofu, Tokyo, JAPAN",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "original_date": "2016-09-18 14:35",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "legoland-discovery-tokyo-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Legoland_%40_Odaiba_%289227445562%29.jpg",
+    "author": "Guilhem Vellut from Annecy, France",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "original_date": "2013-07-06 18:52",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "beijing-zoo-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Meeting_of_Ornithological_minds.JPG",
+    "author": "Scott Meltzer",
+    "license": "Public domain",
+    "license_url": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+    "original_date": "2008-05-31",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "beijing-zoo-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Beijing_Zoo_Waterfalls.jpg",
+    "author": "Daniel Foster",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "original_date": "2010-06-09 22:26:30",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "beijing-zoo-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:%E9%87%91%E4%B8%9D%E7%8C%B4%E9%A6%86_Golden_Monkey_House_%D0%92%D0%BE%D0%BB%D1%8C%D0%B5%D1%80_%22%D0%97%D0%BE%D0%BB%D0%BE%D1%82%D0%B8%D1%81%D1%82%D0%B0%D1%8F_%D0%BE%D0%B1%D0%B5%D0%B7%D1%8C%D1%8F%D0%BD%D0%B0%22_%288223974842%29.jpg",
+    "author": "Nikolaj Potanin from Russia",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "original_date": "2012-07-03 12:59",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "gyeongju-world-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Gyeongju_World.jpg",
+    "author": "Christophe95",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2018-10-01 14:39:11",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "gyeongju-world-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Entrance_of_Gyeongju_World_and_Draken.jpg",
+    "author": "Christophe95",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2018-10-01 13:17:55",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "gyeongju-world-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Klake_and_Draken.jpg",
+    "author": "Christophe95",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2018-10-01 13:57:10",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "marineland-mallorca-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Marineland_mallorca01.jpg",
+    "author": "Fullet",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "original_date": "",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "marineland-mallorca-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Marineland_Mallorca_%285062224639%29.jpg",
+    "author": "Rinaldo Wurglitsch from Vienna, Austria",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "original_date": "2010-08-28 12:51",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "marineland-mallorca-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Marineland_Majorca_-_panoramio.jpg",
+    "author": "DICKYBOW",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "original_date": "",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "playmobil-funpark-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Playmobil_king_and_soldiers_in_castle_at_Playmobil_FunPark.jpg",
+    "author": "Crosa",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "original_date": "2017-01-29 16:31:26",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "playmobil-funpark-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Giant_Playmobil_pirate_ship_in_a_Playmobil_FunPark%2C_2019.jpg",
+    "author": "Crosa",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "original_date": "2019-12-29 14:39:14",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "playmobil-funpark-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_a_human-sized_Playmobil_figure_in_a_Playmobil_FunPark.jpg",
+    "author": "Crosa",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "original_date": "2013-10-03 12:05:17",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "terra-natura-murcia-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Pistas_blandas_Terra_Natura_Murcia.jpg",
+    "author": "Terra Natura Murcia",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2021-04-08",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "terra-natura-murcia-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Leopardo_Terra_Natura_Murcia.jpg",
+    "author": "Terra Natura Murcia",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "terra-natura-murcia-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Suricatas_Terra_Natura_Murcia.jpg",
+    "author": "Terra Natura Murcia",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2016-06-08 09:28:27",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "acuario-mazatlan-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Acuario_Mazatl%C3%A1n%2C_11_de_septiembre_de_2022.jpg",
+    "author": "El Nuevo Doge",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "original_date": "2022-09-11 14:49:41",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "acuario-mazatlan-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Acuario_Mazatl%C3%A1n%2C_11_de_septiembre_de_2022_03.jpg",
+    "author": "El Nuevo Doge",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "original_date": "2022-09-11 14:49:58",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "safari-ravenna-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Parco_Safari_Ravenna_-_panoramio_%281%29.jpg",
+    "author": "Emanuela Meme Giudic…",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "original_date": "",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "safari-ravenna-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Giraffe_del_Safari_Ravenna_06.jpg",
+    "author": "Andreone93",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2018-06-22 10:10:16",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "safari-ravenna-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Elefanti_africani_Safari_park_Ravenna.jpg",
+    "author": "Andreone93",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2016-06-19 12:36:13",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "acquario-di-livorno-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Acquario_comunale_Diacinto_Cestoni%2C_Livorno%2C_2024%2C_01.jpg",
+    "author": "Marcxosm",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2024-09-28",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "acquario-di-livorno-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Acquario_comunale_Diacinto_Cestoni%2C_Livorno%2C_2024%2C_02.jpg",
+    "author": "Marcxosm",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2024-09-28",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "acquario-di-livorno-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Livorno_Aquarium_Diacinto_Cestoni_01_%40chesi.JPG",
+    "author": "Piergiuliano Chesi",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "original_date": "2015-05-01",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "ocean-adventure-subic-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Dolphin_Jump_%28Ocean_Adventure%29.jpg",
+    "author": "Haopee G from Philippines",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "original_date": "2013-06-07 10:05",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "noboribetsu-bear-park-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Noboribetsu_Bear_Park_ropeway_entrance_2025.jpg",
+    "author": "ノーマルエディタ",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2025-03-16 13:33:12",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "noboribetsu-bear-park-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:%E3%81%AE%E3%81%BC%E3%82%8A%E3%81%B9%E3%81%A4%E3%82%AF%E3%83%9E%E7%89%A7%E5%A0%B412_Noboribetsu_bear_park.jpg",
+    "author": "Ted Chi",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "original_date": "2007-08-05 10:41:50",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "okinawa-zoo-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Okinawa_Zoo_Okinawa_views_hdsr_VLux5_04.jpg",
+    "author": "Hyppolyte de Saint-Rambert",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "original_date": "2025-01-03 03:28:52",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "okinawa-zoo-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Okinawa_Zoo_Okinawa_views_hdsr_VLux5_20.jpg",
+    "author": "Hyppolyte de Saint-Rambert",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "original_date": "2025-01-03 05:40:22",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "okinawa-zoo-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Okinawa_Zoo_Okinawa_views_hdsr_VLux5_17.jpg",
+    "author": "Hyppolyte de Saint-Rambert",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "original_date": "2025-01-03 05:22:01",
+    "changes": "redimensionada a 1200 px, JPG"
   }
 }
