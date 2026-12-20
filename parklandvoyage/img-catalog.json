@@ -26988,6 +26988,357 @@
    "uses": [
     "guia"
    ]
+  },
+  "museu-do-amanha-portada.jpg": {
+   "park": "museu-do-amanha",
+   "ride": null,
+   "shows": "El espejo de agua y la cubierta del Museu do Amanhã frente a la bahía de Guanabara",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "museu-do-amanha-1.jpg": {
+   "park": "museu-do-amanha",
+   "ride": null,
+   "shows": "El vestíbulo del Museu do Amanhã con el logotipo del museo",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "museu-do-amanha-2.jpg": {
+   "park": "museu-do-amanha",
+   "ride": null,
+   "shows": "El edificio del Museu do Amanhã en el muelle de la Praça Mauá",
+   "width": 1200,
+   "height": 333,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "museu-do-futebol-portada.jpg": {
+   "park": "museu-do-futebol",
+   "ride": null,
+   "shows": "La fachada del estadio del Pacaembu, donde está el Museu do Futebol",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "museu-do-futebol-1.jpg": {
+   "park": "museu-do-futebol",
+   "ride": null,
+   "shows": "Una sala del Museu do Futebol con una estructura en forma de balón",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "museu-do-futebol-2.jpg": {
+   "park": "museu-do-futebol",
+   "ride": null,
+   "shows": "La camiseta número 10 de Pelé expuesta en el Museu do Futebol",
+   "width": 1200,
+   "height": 803,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "simba-safari-portada.jpg": {
+   "park": "simba-safari",
+   "ride": null,
+   "shows": "El foso de los hipopótamos entre los árboles del Simba Safari",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "simba-safari-1.jpg": {
+   "park": "simba-safari",
+   "ride": null,
+   "shows": "Gacelas junto a un refugio con techo de paja en el Simba Safari",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "panaca-portada.jpg": {
+   "park": "panaca",
+   "ride": null,
+   "shows": "La caseta de información con un jeep Willys en PANACA",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "panaca-1.jpg": {
+   "park": "panaca",
+   "ride": null,
+   "shows": "Dos avestruces tras una valla de madera en PANACA",
+   "width": 1200,
+   "height": 896,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "zoo-cali-portada.jpg": {
+   "park": "zoo-cali",
+   "ride": null,
+   "shows": "La entrada del Zoológico de Cali con las banderas de Colombia",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "zoo-cali-1.jpg": {
+   "park": "zoo-cali",
+   "ride": null,
+   "shows": "La plaza de acceso y las taquillas del Zoológico de Cali",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "zoo-cali-2.jpg": {
+   "park": "zoo-cali",
+   "ride": null,
+   "shows": "La escultura de un lagarto en un sendero del Zoológico de Cali",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "coral-world-st-thomas-portada.jpg": {
+   "park": "coral-world-st-thomas",
+   "ride": null,
+   "shows": "El observatorio submarino de Coral World Ocean Park en el mar de St. Thomas",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "coral-world-st-thomas-1.jpg": {
+   "park": "coral-world-st-thomas",
+   "ride": null,
+   "shows": "Tortugas marinas en una piscina de Coral World Ocean Park",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "garrafon-park-portada.jpg": {
+   "park": "garrafon-park",
+   "ride": null,
+   "shows": "El paseo junto al arrecife de Garrafón, en Isla Mujeres",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "garrafon-park-1.jpg": {
+   "park": "garrafon-park",
+   "ride": null,
+   "shows": "Las palmeras y el mar del Caribe en Garrafón",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "taman-mini-portada.jpg": {
+   "park": "taman-mini",
+   "ride": null,
+   "shows": "El lago del Archipiélago de Taman Mini Indonesia Indah con el teleférico al fondo",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "taman-mini-1.jpg": {
+   "park": "taman-mini",
+   "ride": null,
+   "shows": "La estación del teleférico Skylift de Taman Mini Indonesia Indah",
+   "width": 1200,
+   "height": 676,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "taman-mini-2.jpg": {
+   "park": "taman-mini",
+   "ride": null,
+   "shows": "El mirador de la torre Saudjana en Taman Mini Indonesia Indah",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "shanghai-happy-valley-portada.jpg": {
+   "park": "shanghai-happy-valley",
+   "ride": null,
+   "shows": "El lago y la atracción Flying Island de Happy Valley Shanghai",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "shanghai-happy-valley-1.jpg": {
+   "park": "shanghai-happy-valley",
+   "ride": null,
+   "shows": "La atracción acuática Shoot the Chute en Happy Valley Shanghai",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "shanghai-happy-valley-2.jpg": {
+   "park": "shanghai-happy-valley",
+   "ride": null,
+   "shows": "El edificio del cine volador Soaring Dragon en Happy Valley Shanghai",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "shanghai-happy-valley-3.jpg": {
+   "park": "shanghai-happy-valley",
+   "ride": null,
+   "shows": "Las mascotas de Happy Valley Shanghai entre flores",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sea-life-grapevine-portada.jpg": {
+   "park": "sea-life-grapevine",
+   "ride": null,
+   "shows": "La fachada azul de SEA LIFE Grapevine junto a la entrada del centro comercial Grapevine Mills",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "orana-wildlife-park-portada.jpg": {
+   "park": "orana-wildlife-park",
+   "ride": null,
+   "shows": "Leones subiendo al camión de visitas a la hora de comer en Orana Wildlife Park",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "orana-wildlife-park-1.jpg": {
+   "park": "orana-wildlife-park",
+   "ride": null,
+   "shows": "Un grupo de rinocerontes blancos en Orana Wildlife Park",
+   "width": 1200,
+   "height": 836,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
   }
  }
 }
