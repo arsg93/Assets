@@ -27339,6 +27339,1774 @@
    "uses": [
     "guia"
    ]
+  },
+  "science-centre-singapore-2.jpg": {
+   "park": "science-centre-singapore",
+   "ride": null,
+   "shows": "El Kinetic Garden al aire libre del Science Centre Singapore",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "underwater-world-langkawi-portada.jpg": {
+   "park": "underwater-world-langkawi",
+   "ride": null,
+   "shows": "La entrada de Underwater World Langkawi",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "underwater-world-langkawi-1.jpg": {
+   "park": "underwater-world-langkawi",
+   "ride": null,
+   "shows": "Un pez disco amarillo en Underwater World Langkawi",
+   "width": 1200,
+   "height": 969,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "legoland-discovery-hong-kong-portada.jpg": {
+   "park": "legoland-discovery-hong-kong",
+   "ride": null,
+   "shows": "La fachada de cristal de LEGOLAND Discovery Centre Hong Kong en Tsim Sha Tsui",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "nami-island-portada.jpg": {
+   "park": "nami-island",
+   "ride": null,
+   "shows": "Los arces rojos de la isla de Nami en otoño",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "nami-island-1.jpg": {
+   "park": "nami-island",
+   "ride": null,
+   "shows": "Un pabellón de madera junto al río en la isla de Nami",
+   "width": 1200,
+   "height": 676,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "nami-island-2.jpg": {
+   "park": "nami-island",
+   "ride": null,
+   "shows": "Avestruces en la isla de Nami",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "nmmst-keelung-portada.jpg": {
+   "park": "nmmst-keelung",
+   "ride": null,
+   "shows": "El edificio del Museo Nacional de Ciencia y Tecnología Marina en Keelung",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "nmmst-keelung-1.jpg": {
+   "park": "nmmst-keelung",
+   "ride": null,
+   "shows": "El cine IMAX del museo visto desde lo alto, con el puerto de Badouzi al fondo",
+   "width": 1200,
+   "height": 801,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "nmmst-keelung-2.jpg": {
+   "park": "nmmst-keelung",
+   "ride": null,
+   "shows": "La fachada del cine IMAX del Museo Nacional de Ciencia y Tecnología Marina",
+   "width": 1200,
+   "height": 811,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "shang-shun-world-portada.jpg": {
+   "park": "shang-shun-world",
+   "ride": null,
+   "shows": "Las tazas giratorias de Shang Shun World",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "shang-shun-world-1.jpg": {
+   "park": "shang-shun-world",
+   "ride": null,
+   "shows": "El edificio de Shang Shun World en Toufen",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "miniatures-museum-taiwan-portada.jpg": {
+   "park": "miniatures-museum-taiwan",
+   "ride": null,
+   "shows": "Una plaza europea en miniatura en el Miniatures Museum of Taiwan",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "miniatures-museum-taiwan-1.jpg": {
+   "park": "miniatures-museum-taiwan",
+   "ride": null,
+   "shows": "Una tienda japonesa antigua en miniatura en el Miniatures Museum of Taiwan",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "miniatures-museum-taiwan-2.jpg": {
+   "park": "miniatures-museum-taiwan",
+   "ride": null,
+   "shows": "La entrada del Miniatures Museum of Taiwan en Taipéi",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "taipei-astronomical-museum-portada.jpg": {
+   "park": "taipei-astronomical-museum",
+   "ride": null,
+   "shows": "El Museo Astronómico de Taipéi, con su cúpula dorada, detrás del parque Meilun",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "taipei-astronomical-museum-1.jpg": {
+   "park": "taipei-astronomical-museum",
+   "ride": null,
+   "shows": "La entrada del Museo Astronómico de Taipéi",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "legoland-discovery-osaka-portada.jpg": {
+   "park": "legoland-discovery-osaka",
+   "ride": null,
+   "shows": "El letrero de LEGOLAND Discovery Center Osaka en el edificio de Tempozan",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "small-worlds-tokyo-portada.jpg": {
+   "park": "small-worlds-tokyo",
+   "ride": null,
+   "shows": "La maqueta del centro espacial de SMALL WORLDS Tokyo",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "small-worlds-tokyo-1.jpg": {
+   "park": "small-worlds-tokyo",
+   "ride": null,
+   "shows": "Visitantes ante la maqueta del centro espacial de SMALL WORLDS Tokyo",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "unko-museum-tokyo-portada.jpg": {
+   "park": "unko-museum-tokyo",
+   "ride": null,
+   "shows": "Las figuras de colores del Unko Museum Tokyo",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "unko-museum-tokyo-1.jpg": {
+   "park": "unko-museum-tokyo",
+   "ride": null,
+   "shows": "La sala de neones con la palabra «caca» en varios idiomas del Unko Museum Tokyo",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "unko-museum-tokyo-2.jpg": {
+   "park": "unko-museum-tokyo",
+   "ride": null,
+   "shows": "Los refrescos y bolsas de mentira de Unko Mart, en el Unko Museum Tokyo",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "okinawa-world-portada.jpg": {
+   "park": "okinawa-world",
+   "ride": null,
+   "shows": "El taller de teñido con índigo de Okinawa World",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "okinawa-world-1.jpg": {
+   "park": "okinawa-world",
+   "ride": null,
+   "shows": "La plaza donde se bailan los eisa en Okinawa World",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "okinawa-world-2.jpg": {
+   "park": "okinawa-world",
+   "ride": null,
+   "shows": "El estudio de trajes tradicionales de Ryukyu en Okinawa World",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sovereign-hill-portada.jpg": {
+   "park": "sovereign-hill",
+   "ride": null,
+   "shows": "Las calles y casas de madera de Sovereign Hill vistas desde lo alto",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sovereign-hill-1.jpg": {
+   "park": "sovereign-hill",
+   "ride": null,
+   "shows": "Visitantes en Main Street, la calle principal de Sovereign Hill",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sovereign-hill-2.jpg": {
+   "park": "sovereign-hill",
+   "ride": null,
+   "shows": "Una dependienta vestida de época en la tienda de dulces de Sovereign Hill",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "ubud-monkey-forest-portada.jpg": {
+   "park": "ubud-monkey-forest",
+   "ride": null,
+   "shows": "Un macaco entre dos estatuas de monos en el Bosque de los Monos de Ubud",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "ubud-monkey-forest-1.jpg": {
+   "park": "ubud-monkey-forest",
+   "ride": null,
+   "shows": "Un macaco con un envase de bebida en el Bosque de los Monos de Ubud",
+   "width": 1200,
+   "height": 720,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "ubud-monkey-forest-2.jpg": {
+   "park": "ubud-monkey-forest",
+   "ride": null,
+   "shows": "Raíces colgantes sobre la piedra en el Bosque de los Monos de Ubud",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "mother-farm-portada.jpg": {
+   "park": "mother-farm",
+   "ride": null,
+   "shows": "Una ladera cubierta de nemófilas azules en Mother Farm",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "mother-farm-1.jpg": {
+   "park": "mother-farm",
+   "ride": null,
+   "shows": "Una cuidadora con una oveja en un prado de Mother Farm",
+   "width": 1200,
+   "height": 799,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "mother-farm-2.jpg": {
+   "park": "mother-farm",
+   "ride": null,
+   "shows": "El tractor que tira del tren de visitas de Mother Farm",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "shin-yokohama-ramen-museum-portada.jpg": {
+   "park": "shin-yokohama-ramen-museum",
+   "ride": null,
+   "shows": "La fachada del Shin-Yokohama Ramen Museum con sus cuencos gigantes",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "shin-yokohama-ramen-museum-1.jpg": {
+   "park": "shin-yokohama-ramen-museum",
+   "ride": null,
+   "shows": "Un televisor antiguo en el decorado de los años 50 del Shin-Yokohama Ramen Museum",
+   "width": 1200,
+   "height": 801,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "shin-yokohama-ramen-museum-2.jpg": {
+   "park": "shin-yokohama-ramen-museum",
+   "ride": null,
+   "shows": "Un teléfono negro de disco en el decorado del Shin-Yokohama Ramen Museum",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "australian-maritime-museum-portada.jpg": {
+   "park": "australian-maritime-museum",
+   "ride": null,
+   "shows": "El edificio de velas blancas y el faro del Australian National Maritime Museum",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "australian-maritime-museum-1.jpg": {
+   "park": "australian-maritime-museum",
+   "ride": null,
+   "shows": "Un destructor amarrado junto al Australian National Maritime Museum",
+   "width": 1200,
+   "height": 797,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "uss-midway-1.jpg": {
+   "park": "uss-midway",
+   "ride": null,
+   "shows": "El USS Midway navegando frente a la costa de Filipinas cuando estaba en servicio",
+   "width": 1200,
+   "height": 823,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "intrepid-museum-portada.jpg": {
+   "park": "intrepid-museum",
+   "ride": null,
+   "shows": "El portaaviones Intrepid en el muelle de Manhattan",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "intrepid-museum-1.jpg": {
+   "park": "intrepid-museum",
+   "ride": null,
+   "shows": "El puente de mando del portaaviones Intrepid",
+   "width": 1200,
+   "height": 803,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "intrepid-museum-2.jpg": {
+   "park": "intrepid-museum",
+   "ride": null,
+   "shows": "Una maqueta del portaaviones en el Intrepid Museum",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "vasa-museum-portada.jpg": {
+   "park": "vasa-museum",
+   "ride": null,
+   "shows": "El casco de madera del Vasa dentro del museo",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "vasa-museum-1.jpg": {
+   "park": "vasa-museum",
+   "ride": null,
+   "shows": "El Museo Vasa, con sus mástiles, visto desde el agua",
+   "width": 1200,
+   "height": 686,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "vasa-museum-2.jpg": {
+   "park": "vasa-museum",
+   "ride": null,
+   "shows": "La fachada roja del Museo Vasa en la isla de Djurgården",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "hamburg-dungeon-portada.jpg": {
+   "park": "hamburg-dungeon",
+   "ride": null,
+   "shows": "La fachada de ladrillo de The Hamburg Dungeon en la Speicherstadt",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "hamburg-dungeon-1.jpg": {
+   "park": "hamburg-dungeon",
+   "ride": null,
+   "shows": "El almacén de ladrillo de la Speicherstadt donde está The Hamburg Dungeon",
+   "width": 1200,
+   "height": 799,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "ddr-museum-portada.jpg": {
+   "park": "ddr-museum",
+   "ride": null,
+   "shows": "Un despacho con papel pintado naranja en el DDR Museum",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "ddr-museum-1.jpg": {
+   "park": "ddr-museum",
+   "ride": null,
+   "shows": "El interior de un coche oficial en el DDR Museum",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "ddr-museum-2.jpg": {
+   "park": "ddr-museum",
+   "ride": null,
+   "shows": "Un televisor de la Alemania Oriental en el DDR Museum",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "wiener-riesenrad-portada.jpg": {
+   "park": "wiener-riesenrad",
+   "ride": null,
+   "shows": "La noria Wiener Riesenrad en el Prater de Viena",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "wiener-riesenrad-1.jpg": {
+   "park": "wiener-riesenrad",
+   "ride": null,
+   "shows": "Las cabinas de la noria Wiener Riesenrad al atardecer",
+   "width": 1200,
+   "height": 674,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "wiener-riesenrad-2.jpg": {
+   "park": "wiener-riesenrad",
+   "ride": null,
+   "shows": "La noria Wiener Riesenrad entre los árboles del Prater",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "time-travel-vienna-portada.jpg": {
+   "park": "time-travel-vienna",
+   "ride": null,
+   "shows": "La figura del emperador Francisco José en el espectáculo de los Habsburgo de Time Travel Vienna",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "time-travel-vienna-1.jpg": {
+   "park": "time-travel-vienna",
+   "ride": null,
+   "shows": "Una pareja en un café vienés, una de las escenas de Time Travel Vienna",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "time-travel-vienna-2.jpg": {
+   "park": "time-travel-vienna",
+   "ride": null,
+   "shows": "Barriles en la bodega antigua de Time Travel Vienna",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "nemo-science-museum-portada.jpg": {
+   "park": "nemo-science-museum",
+   "ride": null,
+   "shows": "El edificio verde con forma de barco de NEMO en el puerto de Ámsterdam",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "nemo-science-museum-1.jpg": {
+   "park": "nemo-science-museum",
+   "ride": null,
+   "shows": "La sala de experimentos con varias plantas de NEMO",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "nemo-science-museum-2.jpg": {
+   "park": "nemo-science-museum",
+   "ride": null,
+   "shows": "La terraza de la azotea de NEMO",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "museo-ferrari-portada.jpg": {
+   "park": "museo-ferrari",
+   "ride": null,
+   "shows": "La entrada del Museo Ferrari de Maranello con el caballo rampante",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "museo-ferrari-1.jpg": {
+   "park": "museo-ferrari",
+   "ride": null,
+   "shows": "La fachada de cristal y estructura metálica del Museo Ferrari de Maranello",
+   "width": 1200,
+   "height": 974,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "museo-ferrari-2.jpg": {
+   "park": "museo-ferrari",
+   "ride": null,
+   "shows": "El caballo rampante en el exterior del Museo Ferrari de Maranello",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "deutsches-museum-portada.jpg": {
+   "park": "deutsches-museum",
+   "ride": null,
+   "shows": "La torre y el edificio del Deutsches Museum junto al río Isar",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "deutsches-museum-1.jpg": {
+   "park": "deutsches-museum",
+   "ride": null,
+   "shows": "Un generador eléctrico antiguo en el Deutsches Museum",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "klimahaus-portada.jpg": {
+   "park": "klimahaus",
+   "ride": null,
+   "shows": "El edificio ovalado de vidrio del Klimahaus de Bremerhaven",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "klimahaus-1.jpg": {
+   "park": "klimahaus",
+   "ride": null,
+   "shows": "La fachada iluminada del Klimahaus por la noche",
+   "width": 1200,
+   "height": 731,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "klimahaus-2.jpg": {
+   "park": "klimahaus",
+   "ride": null,
+   "shows": "El Klimahaus junto a la dársena de Bremerhaven",
+   "width": 1200,
+   "height": 795,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "swarovski-kristallwelten-portada.jpg": {
+   "park": "swarovski-kristallwelten",
+   "ride": null,
+   "shows": "La Nube de Cristal sobre el estanque de Swarovski Kristallwelten",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "swarovski-kristallwelten-1.jpg": {
+   "park": "swarovski-kristallwelten",
+   "ride": null,
+   "shows": "Una de las cámaras de cristal de Swarovski Kristallwelten",
+   "width": 1200,
+   "height": 901,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "swarovski-kristallwelten-2.jpg": {
+   "park": "swarovski-kristallwelten",
+   "ride": null,
+   "shows": "La torre de juegos de Swarovski Kristallwelten",
+   "width": 1200,
+   "height": 947,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "swiss-museum-of-transport-portada.jpg": {
+   "park": "swiss-museum-of-transport",
+   "ride": null,
+   "shows": "La fachada de señales de tráfico del Museo Suizo del Transporte de Lucerna",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "swiss-museum-of-transport-1.jpg": {
+   "park": "swiss-museum-of-transport",
+   "ride": null,
+   "shows": "Una diligencia amarilla de los Alpes en el Museo Suizo del Transporte",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "swiss-museum-of-transport-2.jpg": {
+   "park": "swiss-museum-of-transport",
+   "ride": null,
+   "shows": "El edificio redondo del Museo Suizo del Transporte de Lucerna",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "technik-museum-speyer-portada.jpg": {
+   "park": "technik-museum-speyer",
+   "ride": null,
+   "shows": "Locomotoras y vehículos al aire libre en el Technik Museum Speyer",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "technik-museum-speyer-1.jpg": {
+   "park": "technik-museum-speyer",
+   "ride": null,
+   "shows": "La nave de ladrillo del Technik Museum Speyer",
+   "width": 1200,
+   "height": 725,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "technik-museum-speyer-2.jpg": {
+   "park": "technik-museum-speyer",
+   "ride": null,
+   "shows": "El Boeing 747 elevado sobre la entrada del Technik Museum Speyer",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "cite-des-sciences-portada.jpg": {
+   "park": "cite-des-sciences",
+   "ride": null,
+   "shows": "La Cité des sciences et de l'industrie con la Géode al fondo",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "cite-des-sciences-1.jpg": {
+   "park": "cite-des-sciences",
+   "ride": null,
+   "shows": "La esfera de espejos de la Géode junto a la Cité des sciences",
+   "width": 1200,
+   "height": 903,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "cite-des-sciences-2.jpg": {
+   "park": "cite-des-sciences",
+   "ride": null,
+   "shows": "La entrada de la Cité des sciences et de l'industrie",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "epic-dublin-portada.jpg": {
+   "park": "epic-dublin",
+   "ride": null,
+   "shows": "Una sala con pantallas en las bóvedas de EPIC, en Dublín",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "epic-dublin-1.jpg": {
+   "park": "epic-dublin",
+   "ride": null,
+   "shows": "Cilindros interactivos en las bóvedas de EPIC",
+   "width": 1200,
+   "height": 801,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "epic-dublin-2.jpg": {
+   "park": "epic-dublin",
+   "ride": null,
+   "shows": "El arco de piedra y el edificio CHQ, donde está EPIC",
+   "width": 1200,
+   "height": 742,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "dublinia-portada.jpg": {
+   "park": "dublinia",
+   "ride": null,
+   "shows": "El Synod Hall, el edificio de piedra donde está Dublinia",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "dublinia-1.jpg": {
+   "park": "dublinia",
+   "ride": null,
+   "shows": "El puente de piedra que une Dublinia con la catedral de Christ Church",
+   "width": 1200,
+   "height": 820,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "cutty-sark-portada.jpg": {
+   "park": "cutty-sark",
+   "ride": null,
+   "shows": "El velero Cutty Sark en su dique seco de Greenwich",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "cutty-sark-1.jpg": {
+   "park": "cutty-sark",
+   "ride": null,
+   "shows": "La proa y el bauprés del Cutty Sark al atardecer",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "cutty-sark-2.jpg": {
+   "park": "cutty-sark",
+   "ride": null,
+   "shows": "El casco del Cutty Sark sobre la cubierta de vidrio del dique",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "camera-obscura-edinburgh-portada.jpg": {
+   "park": "camera-obscura-edinburgh",
+   "ride": null,
+   "shows": "La torre blanca y negra de Camera Obscura en Edimburgo",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "camera-obscura-edinburgh-1.jpg": {
+   "park": "camera-obscura-edinburgh",
+   "ride": null,
+   "shows": "El laberinto de espejos de Camera Obscura",
+   "width": 1200,
+   "height": 801,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "camera-obscura-edinburgh-2.jpg": {
+   "park": "camera-obscura-edinburgh",
+   "ride": null,
+   "shows": "Un espejo curvo de colores en Camera Obscura",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "edinburgh-dungeon-portada.jpg": {
+   "park": "edinburgh-dungeon",
+   "ride": null,
+   "shows": "El letrero de The Edinburgh Dungeon",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "edinburgh-dungeon-1.jpg": {
+   "park": "edinburgh-dungeon",
+   "ride": null,
+   "shows": "El coche fúnebre de caballos de The Edinburgh Dungeon en un desfile de Edimburgo",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "york-dungeon-portada.jpg": {
+   "park": "york-dungeon",
+   "ride": null,
+   "shows": "El edificio de Clifford Street donde está The York Dungeon",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "london-transport-museum-portada.jpg": {
+   "park": "london-transport-museum",
+   "ride": null,
+   "shows": "La fachada del London Transport Museum en Covent Garden",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "london-transport-museum-1.jpg": {
+   "park": "london-transport-museum",
+   "ride": null,
+   "shows": "La rampa roja y las bóvedas de hierro del London Transport Museum",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "london-transport-museum-2.jpg": {
+   "park": "london-transport-museum",
+   "ride": null,
+   "shows": "La maqueta de una locomotora de vapor en el London Transport Museum",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "madame-tussauds-vienna-portada.jpg": {
+   "park": "madame-tussauds-vienna",
+   "ride": null,
+   "shows": "La entrada de Madame Tussauds Vienna en el Prater",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "madame-tussauds-vienna-1.jpg": {
+   "park": "madame-tussauds-vienna",
+   "ride": null,
+   "shows": "El edificio de Madame Tussauds Vienna visto desde la noria",
+   "width": 1200,
+   "height": 797,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "madame-tussauds-budapest-portada.jpg": {
+   "park": "madame-tussauds-budapest",
+   "ride": null,
+   "shows": "El palacio de la calle Dorottya donde está Madame Tussauds Budapest",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "madame-tussauds-budapest-1.jpg": {
+   "park": "madame-tussauds-budapest",
+   "ride": null,
+   "shows": "El camerino de Madame Tussauds Budapest",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "madame-tussauds-budapest-2.jpg": {
+   "park": "madame-tussauds-budapest",
+   "ride": null,
+   "shows": "La tienda de Madame Tussauds Budapest",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "therme-bucuresti-portada.jpg": {
+   "park": "therme-bucuresti",
+   "ride": null,
+   "shows": "El edificio de vidrio de Therme București",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "cueva-de-nerja-portada.jpg": {
+   "park": "cueva-de-nerja",
+   "ride": null,
+   "shows": "Columnas y estalactitas en una sala de la Cueva de Nerja",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "cueva-de-nerja-1.jpg": {
+   "park": "cueva-de-nerja",
+   "ride": null,
+   "shows": "Formaciones iluminadas en la Cueva de Nerja",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "cueva-de-nerja-2.jpg": {
+   "park": "cueva-de-nerja",
+   "ride": null,
+   "shows": "Una galería iluminada de verde en la Cueva de Nerja",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "poble-espanyol-portada.jpg": {
+   "park": "poble-espanyol",
+   "ride": null,
+   "shows": "La plaza Mayor del Poble Espanyol de Barcelona",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "poble-espanyol-1.jpg": {
+   "park": "poble-espanyol",
+   "ride": null,
+   "shows": "El Poble Espanyol de Montjuïc visto desde el aire",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "poble-espanyol-2.jpg": {
+   "park": "poble-espanyol",
+   "ride": null,
+   "shows": "Una calle del barrio andaluz del Poble Espanyol",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "avicii-experience-portada.jpg": {
+   "park": "avicii-experience",
+   "ride": null,
+   "shows": "La fachada de Avicii Experience en Estocolmo",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "avicii-experience-1.jpg": {
+   "park": "avicii-experience",
+   "ride": null,
+   "shows": "Cola de visitantes ante Avicii Experience durante la Kulturnatten",
+   "width": 1200,
+   "height": 903,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "kew-gardens-portada.jpg": {
+   "park": "kew-gardens",
+   "ride": null,
+   "shows": "Los parterres de flores delante de la Palm House de Kew Gardens",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "kew-gardens-1.jpg": {
+   "park": "kew-gardens",
+   "ride": null,
+   "shows": "La Temperate House, el gran invernadero victoriano de Kew Gardens",
+   "width": 1200,
+   "height": 432,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "kew-gardens-2.jpg": {
+   "park": "kew-gardens",
+   "ride": null,
+   "shows": "Una cascada entre plantas tropicales en un invernadero de Kew Gardens",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "amsterdam-dungeon-portada.jpg": {
+   "park": "amsterdam-dungeon",
+   "ride": null,
+   "shows": "El letrero iluminado de The Amsterdam Dungeon de noche",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "amsterdam-dungeon-1.jpg": {
+   "park": "amsterdam-dungeon",
+   "ride": null,
+   "shows": "El toldo de la entrada de The Amsterdam Dungeon en la calle Rokin",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "perlan-portada.jpg": {
+   "park": "perlan",
+   "ride": null,
+   "shows": "Los depósitos de agua de Perlan sobre la colina de Öskjuhlíð",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "perlan-1.jpg": {
+   "park": "perlan",
+   "ride": null,
+   "shows": "Perlan al atardecer",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "perlan-2.jpg": {
+   "park": "perlan",
+   "ride": null,
+   "shows": "Los prismáticos de la terraza panorámica de Perlan",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "schokoladenmuseum-portada.jpg": {
+   "park": "schokoladenmuseum",
+   "ride": null,
+   "shows": "El Museo del Chocolate de Colonia en su península del Rin",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "schokoladenmuseum-1.jpg": {
+   "park": "schokoladenmuseum",
+   "ride": null,
+   "shows": "La entrada del Museo del Chocolate de Colonia",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "schokoladenmuseum-2.jpg": {
+   "park": "schokoladenmuseum",
+   "ride": null,
+   "shows": "La terraza del Museo del Chocolate con la catedral de Colonia al fondo",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "artscience-museum-portada.jpg": {
+   "park": "artscience-museum",
+   "ride": null,
+   "shows": "El ArtScience Museum, con forma de flor de loto, frente a la bahía de Marina Bay",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "artscience-museum-1.jpg": {
+   "park": "artscience-museum",
+   "ride": null,
+   "shows": "Los pétalos blancos del ArtScience Museum vistos de cerca",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "artscience-museum-2.jpg": {
+   "park": "artscience-museum",
+   "ride": null,
+   "shows": "El ArtScience Museum junto a las tres torres de Marina Bay Sands",
+   "width": 1200,
+   "height": 639,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "science-centre-singapore-portada.jpg": {
+   "park": "science-centre-singapore",
+   "ride": null,
+   "shows": "La entrada del Science Centre Singapore con sus dos torres",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "science-centre-singapore-1.jpg": {
+   "park": "science-centre-singapore",
+   "ride": null,
+   "shows": "Waterworks, la zona de juegos de agua del Science Centre Singapore",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "australian-maritime-museum-2.jpg": {
+   "park": "australian-maritime-museum",
+   "ride": null,
+   "shows": "El muelle y los barcos del Australian National Maritime Museum en Darling Harbour",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "kyoto-manga-museum-portada.jpg": {
+   "park": "kyoto-manga-museum",
+   "ride": null,
+   "shows": "El césped y la antigua escuela del Museo Internacional del Manga de Kioto",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "kyoto-manga-museum-1.jpg": {
+   "park": "kyoto-manga-museum",
+   "ride": null,
+   "shows": "La antigua escuela y la fachada de cristal del Museo Internacional del Manga de Kioto",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "kyoto-manga-museum-2.jpg": {
+   "park": "kyoto-manga-museum",
+   "ride": null,
+   "shows": "El muro con el nombre del Museo Internacional del Manga de Kioto",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "hakone-open-air-museum-portada.jpg": {
+   "park": "hakone-open-air-museum",
+   "ride": null,
+   "shows": "Un arce en otoño entre las esculturas del Hakone Open-Air Museum",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "hakone-open-air-museum-1.jpg": {
+   "park": "hakone-open-air-museum",
+   "ride": null,
+   "shows": "Una escultura de rombos de colores en el jardín del Hakone Open-Air Museum",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "hakone-open-air-museum-2.jpg": {
+   "park": "hakone-open-air-museum",
+   "ride": null,
+   "shows": "Una escultura roja entre árboles de otoño en el Hakone Open-Air Museum",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "uss-midway-portada.jpg": {
+   "park": "uss-midway",
+   "ride": null,
+   "shows": "El portaaviones USS Midway en la bahía de San Diego con un barco de la policía portuaria",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
   }
  }
 }
