@@ -30966,6 +30966,2112 @@
    "uses": [
     "guia"
    ]
+  },
+  "tokyo-skytree-portada.jpg": {
+   "park": "tokyo-skytree",
+   "ride": null,
+   "shows": "La TOKYO SKYTREE y un tren de la línea Tobu vistos desde el puente Genmori",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "tokyo-skytree-1.jpg": {
+   "park": "tokyo-skytree",
+   "ride": null,
+   "shows": "La silueta de la TOKYO SKYTREE sobre los edificios de Tokio con el cielo naranja",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "tokyo-skytree-2.jpg": {
+   "park": "tokyo-skytree",
+   "ride": null,
+   "shows": "La base de la TOKYO SKYTREE y las vías del tren al atardecer",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "shibuya-sky-portada.jpg": {
+   "park": "shibuya-sky",
+   "ride": null,
+   "shows": "Vista de Tokio desde la azotea de SHIBUYA SKY",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "shibuya-sky-1.jpg": {
+   "park": "shibuya-sky",
+   "ride": null,
+   "shows": "Visitantes en la azotea de cristal de SHIBUYA SKY",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "shibuya-sky-2.jpg": {
+   "park": "shibuya-sky",
+   "ride": null,
+   "shows": "El mirador de SHIBUYA SKY en lo alto de Shibuya Scramble Square, visto desde el parque Miyashita",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "tokyo-tower-portada.jpg": {
+   "park": "tokyo-tower",
+   "ride": null,
+   "shows": "La Tokyo Tower iluminada de noche entre los árboles",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "tokyo-tower-1.jpg": {
+   "park": "tokyo-tower",
+   "ride": null,
+   "shows": "Tokio visto a través de la estructura roja de la Tokyo Tower",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "tokyo-tower-2.jpg": {
+   "park": "tokyo-tower",
+   "ride": null,
+   "shows": "El suelo de cristal de la Tokyo Tower, con la estructura roja debajo",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "umeda-sky-building-portada.jpg": {
+   "park": "umeda-sky-building",
+   "ride": null,
+   "shows": "El Umeda Sky Building visto desde el parque de Grand Green Osaka",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "umeda-sky-building-1.jpg": {
+   "park": "umeda-sky-building",
+   "ride": null,
+   "shows": "Las dos torres del Umeda Sky Building y el mirador que las une, desde abajo",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "umeda-sky-building-2.jpg": {
+   "park": "umeda-sky-building",
+   "ride": null,
+   "shows": "Las escaleras mecánicas acristaladas del Umeda Sky Building sobre la ciudad",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "abeno-harukas-portada.jpg": {
+   "park": "abeno-harukas",
+   "ride": null,
+   "shows": "Abeno Harukas y los edificios de Tennoji, en Osaka, de noche",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "abeno-harukas-1.jpg": {
+   "park": "abeno-harukas",
+   "ride": null,
+   "shows": "Osaka vista desde el mirador de Abeno Harukas",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "abeno-harukas-2.jpg": {
+   "park": "abeno-harukas",
+   "ride": null,
+   "shows": "Las calles y tejados de Osaka, en vertical, desde Abeno Harukas",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "kyoto-tower-portada.jpg": {
+   "park": "kyoto-tower",
+   "ride": null,
+   "shows": "La Kyoto Tower y el edificio sobre el que se levanta",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "kyoto-tower-1.jpg": {
+   "park": "kyoto-tower",
+   "ride": null,
+   "shows": "La Kyoto Tower y los edificios que rodean la estación",
+   "width": 1200,
+   "height": 798,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "kyoto-tower-2.jpg": {
+   "park": "kyoto-tower",
+   "ride": null,
+   "shows": "La Kyoto Tower vista desde la calle con el cielo rosado",
+   "width": 1200,
+   "height": 904,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "tsutenkaku-portada.jpg": {
+   "park": "tsutenkaku",
+   "ride": null,
+   "shows": "La parte alta de Tsutenkaku, con su reloj",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "tsutenkaku-1.jpg": {
+   "park": "tsutenkaku",
+   "ride": null,
+   "shows": "Tsutenkaku vista desde el templo Isshinji",
+   "width": 1200,
+   "height": 901,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "tsutenkaku-2.jpg": {
+   "park": "tsutenkaku",
+   "ride": null,
+   "shows": "Las patas de Tsutenkaku y la entrada desde la calle",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "kyoto-railway-museum-portada.jpg": {
+   "park": "kyoto-railway-museum",
+   "ride": null,
+   "shows": "La entrada del Kyoto Railway Museum",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "kyoto-railway-museum-1.jpg": {
+   "park": "kyoto-railway-museum",
+   "ride": null,
+   "shows": "El depósito semicircular de locomotoras de vapor del Kyoto Railway Museum",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "kyoto-railway-museum-2.jpg": {
+   "park": "kyoto-railway-museum",
+   "ride": null,
+   "shows": "Una locomotora de vapor C61 con vagones de paseo en el Kyoto Railway Museum",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "shimoda-aquarium-portada.jpg": {
+   "park": "shimoda-aquarium",
+   "ride": null,
+   "shows": "Un pequeño tiburón alitán en un tanque del Shimoda Aquarium",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "chimei-museum-portada.jpg": {
+   "park": "chimei-museum",
+   "ride": null,
+   "shows": "El Chimei Museum y su lago al anochecer",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "chimei-museum-1.jpg": {
+   "park": "chimei-museum",
+   "ride": null,
+   "shows": "La fachada de columnas del Chimei Museum",
+   "width": 1200,
+   "height": 793,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "chimei-museum-2.jpg": {
+   "park": "chimei-museum",
+   "ride": null,
+   "shows": "La cúpula del Chimei Museum vista desde dentro",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "green-world-farm-portada.jpg": {
+   "park": "green-world-farm",
+   "ride": null,
+   "shows": "El jardín con palmeras de Green World Ecological Farm",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "green-world-farm-1.jpg": {
+   "park": "green-world-farm",
+   "ride": null,
+   "shows": "La pasarela elevada entre los árboles de Green World Ecological Farm",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "green-world-farm-2.jpg": {
+   "park": "green-world-farm",
+   "ride": null,
+   "shows": "Una bromelia en Green World Ecological Farm",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "peak-tram-portada.jpg": {
+   "park": "peak-tram",
+   "ride": null,
+   "shows": "Un vagón rojo de la quinta generación y uno verde de la sexta del Peak Tram",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "peak-tram-1.jpg": {
+   "park": "peak-tram",
+   "ride": null,
+   "shows": "El Peak Tram subiendo por la vía en pendiente entre árboles",
+   "width": 1200,
+   "height": 795,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "peak-tram-2.jpg": {
+   "park": "peak-tram",
+   "ride": null,
+   "shows": "Un vagón rojo antiguo del Peak Tram en la estación de Garden Road",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "studio-city-water-park-portada.jpg": {
+   "park": "studio-city-water-park",
+   "ride": null,
+   "shows": "El complejo Studio City de Macao, donde está el parque acuático",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "studio-city-water-park-1.jpg": {
+   "park": "studio-city-water-park",
+   "ride": null,
+   "shows": "La entrada del complejo Studio City iluminada",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "studio-city-water-park-2.jpg": {
+   "park": "studio-city-water-park",
+   "ride": null,
+   "shows": "La noria en forma de ocho en la fachada de Studio City",
+   "width": 1200,
+   "height": 856,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "singapore-flyer-portada.jpg": {
+   "park": "singapore-flyer",
+   "ride": null,
+   "shows": "El Singapore Flyer detrás de los rascacielos al atardecer",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "singapore-flyer-1.jpg": {
+   "park": "singapore-flyer",
+   "ride": null,
+   "shows": "El Singapore Flyer visto desde un edificio cercano",
+   "width": 1200,
+   "height": 797,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "singapore-flyer-2.jpg": {
+   "park": "singapore-flyer",
+   "ride": null,
+   "shows": "El Singapore Flyer visto desde Gardens by the Bay",
+   "width": 1200,
+   "height": 880,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "marina-bay-sands-skypark-portada.jpg": {
+   "park": "marina-bay-sands-skypark",
+   "ride": null,
+   "shows": "Las tres torres de Marina Bay Sands con el SkyPark encima",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "marina-bay-sands-skypark-1.jpg": {
+   "park": "marina-bay-sands-skypark",
+   "ride": null,
+   "shows": "Visitantes en la plataforma del SkyPark, con Singapur al fondo",
+   "width": 1200,
+   "height": 729,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "marina-bay-sands-skypark-2.jpg": {
+   "park": "marina-bay-sands-skypark",
+   "ride": null,
+   "shows": "Marina Bay y las torres de Marina Bay Sands de noche",
+   "width": 1200,
+   "height": 720,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "lee-kong-chian-portada.jpg": {
+   "park": "lee-kong-chian",
+   "ride": null,
+   "shows": "El edificio del Lee Kong Chian Natural History Museum en la universidad de Singapur",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "lee-kong-chian-1.jpg": {
+   "park": "lee-kong-chian",
+   "ride": null,
+   "shows": "El cartel de entrada del Lee Kong Chian Natural History Museum",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "lee-kong-chian-2.jpg": {
+   "park": "lee-kong-chian",
+   "ride": null,
+   "shows": "El jardín vertical de la fachada del Lee Kong Chian Natural History Museum",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "petronas-twin-towers-portada.jpg": {
+   "park": "petronas-twin-towers",
+   "ride": null,
+   "shows": "Las PETRONAS Twin Towers vistas desde abajo",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "petronas-twin-towers-1.jpg": {
+   "park": "petronas-twin-towers",
+   "ride": null,
+   "shows": "El puente que une las PETRONAS Twin Towers, visto desde la entrada",
+   "width": 1200,
+   "height": 801,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "petronas-twin-towers-2.jpg": {
+   "park": "petronas-twin-towers",
+   "ride": null,
+   "shows": "Las PETRONAS Twin Towers y los edificios de alrededor",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "langkawi-skycab-portada.jpg": {
+   "park": "langkawi-skycab",
+   "ride": null,
+   "shows": "Una cabina roja del Langkawi SkyCab sobre el bosque",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "langkawi-skycab-1.jpg": {
+   "park": "langkawi-skycab",
+   "ride": null,
+   "shows": "Cabinas del Langkawi SkyCab con la costa al fondo",
+   "width": 1200,
+   "height": 798,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "langkawi-skycab-2.jpg": {
+   "park": "langkawi-skycab",
+   "ride": null,
+   "shows": "El mirador de la cima del Langkawi SkyCab",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "busan-x-the-sky-portada.jpg": {
+   "park": "busan-x-the-sky",
+   "ride": null,
+   "shows": "La playa de Haeundae y las torres LCT, donde está BUSAN X the SKY",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "busan-x-the-sky-1.jpg": {
+   "park": "busan-x-the-sky",
+   "ride": null,
+   "shows": "Las torres LCT vistas desde Haeundae",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "busan-x-the-sky-2.jpg": {
+   "park": "busan-x-the-sky",
+   "ride": null,
+   "shows": "La playa de Haeundae con las torres LCT al fondo",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "burj-khalifa-portada.jpg": {
+   "park": "burj-khalifa",
+   "ride": null,
+   "shows": "El Burj Khalifa sobre los edificios de Dubái",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "burj-khalifa-1.jpg": {
+   "park": "burj-khalifa",
+   "ride": null,
+   "shows": "El perfil de Dubái con el Burj Khalifa desde la reserva de Ras Al Khor",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "burj-khalifa-2.jpg": {
+   "park": "burj-khalifa",
+   "ride": null,
+   "shows": "El Burj Khalifa y la ciudad con el cielo rojo del atardecer",
+   "width": 1200,
+   "height": 572,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "the-view-at-the-palm-portada.jpg": {
+   "park": "the-view-at-the-palm",
+   "ride": null,
+   "shows": "Las ramas de Palm Jumeirah desde The View at The Palm",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "the-view-at-the-palm-1.jpg": {
+   "park": "the-view-at-the-palm",
+   "ride": null,
+   "shows": "Dubai Marina vista desde The View at The Palm",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "the-view-at-the-palm-2.jpg": {
+   "park": "the-view-at-the-palm",
+   "ride": null,
+   "shows": "La playa y el mar desde The View at The Palm",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "melbourne-museum-portada.jpg": {
+   "park": "melbourne-museum",
+   "ride": null,
+   "shows": "El edificio del Melbourne Museum",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "melbourne-museum-1.jpg": {
+   "park": "melbourne-museum",
+   "ride": null,
+   "shows": "Una ventana del Melbourne Museum con piezas de animales marinos detrás del cristal",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "melbourne-museum-2.jpg": {
+   "park": "melbourne-museum",
+   "ride": null,
+   "shows": "El tejado inclinado del Melbourne Museum y el Royal Exhibition Building",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "old-melbourne-gaol-portada.jpg": {
+   "park": "old-melbourne-gaol",
+   "ride": null,
+   "shows": "El pasillo de celdas de la Old Melbourne Gaol",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "old-melbourne-gaol-1.jpg": {
+   "park": "old-melbourne-gaol",
+   "ride": null,
+   "shows": "La entrada de la Old Melbourne Gaol",
+   "width": 1200,
+   "height": 752,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "old-melbourne-gaol-2.jpg": {
+   "park": "old-melbourne-gaol",
+   "ride": null,
+   "shows": "Capuchas y grilletes de los presos en una vitrina de la Old Melbourne Gaol",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "madame-tussauds-sydney-portada.jpg": {
+   "park": "madame-tussauds-sydney",
+   "ride": null,
+   "shows": "La figura de cera de Harry Styles en Madame Tussauds Sydney",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "madame-tussauds-sydney-1.jpg": {
+   "park": "madame-tussauds-sydney",
+   "ride": null,
+   "shows": "La figura de cera de Taylor Swift en Madame Tussauds Sydney",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "puzzling-world-portada.jpg": {
+   "park": "puzzling-world",
+   "ride": null,
+   "shows": "Las casas inclinadas de la entrada de Puzzling World",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "puzzling-world-1.jpg": {
+   "park": "puzzling-world",
+   "ride": null,
+   "shows": "El edificio de colores de Puzzling World con las montañas detrás",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "puzzling-world-2.jpg": {
+   "park": "puzzling-world",
+   "ride": null,
+   "shows": "La torre inclinada de Puzzling World",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "blue-lagoon-iceland-portada.jpg": {
+   "park": "blue-lagoon-iceland",
+   "ride": null,
+   "shows": "El agua azul de Blue Lagoon entre rocas de lava",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "blue-lagoon-iceland-1.jpg": {
+   "park": "blue-lagoon-iceland",
+   "ride": null,
+   "shows": "Un puente de madera sobre el agua de Blue Lagoon",
+   "width": 1200,
+   "height": 732,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "blue-lagoon-iceland-2.jpg": {
+   "park": "blue-lagoon-iceland",
+   "ride": null,
+   "shows": "Las aguas de Blue Lagoon con el vapor de la central al fondo",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "junibacken-portada.jpg": {
+   "park": "junibacken",
+   "ride": null,
+   "shows": "El edificio de Junibacken junto al agua en Djurgården",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "junibacken-1.jpg": {
+   "park": "junibacken",
+   "ride": null,
+   "shows": "La casa amarilla de Pippi dentro de Junibacken",
+   "width": 1200,
+   "height": 798,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "junibacken-2.jpg": {
+   "park": "junibacken",
+   "ride": null,
+   "shows": "La casa azul de los Mumin en la zona de juegos de Junibacken",
+   "width": 1200,
+   "height": 903,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "nobel-prize-museum-portada.jpg": {
+   "park": "nobel-prize-museum",
+   "ride": null,
+   "shows": "La entrada del Nobel Prize Museum en el casco antiguo de Estocolmo",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "nobel-prize-museum-1.jpg": {
+   "park": "nobel-prize-museum",
+   "ride": null,
+   "shows": "Una sala de exposición del Nobel Prize Museum",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "nobel-prize-museum-2.jpg": {
+   "park": "nobel-prize-museum",
+   "ride": null,
+   "shows": "Una medalla Nobel de gran tamaño en el suelo del Nobel Prize Museum",
+   "width": 1200,
+   "height": 803,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "euromast-portada.jpg": {
+   "park": "euromast",
+   "ride": null,
+   "shows": "El Euromast junto al parque y el río en Róterdam",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "euromast-1.jpg": {
+   "park": "euromast",
+   "ride": null,
+   "shows": "El Euromast visto desde el parque nevado",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "euromast-2.jpg": {
+   "park": "euromast",
+   "ride": null,
+   "shows": "Una persona baja en rápel desde el Euromast",
+   "width": 1200,
+   "height": 797,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "spoorwegmuseum-portada.jpg": {
+   "park": "spoorwegmuseum",
+   "ride": null,
+   "shows": "Trenes en una nave del Spoorwegmuseum",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "spoorwegmuseum-1.jpg": {
+   "park": "spoorwegmuseum",
+   "ride": null,
+   "shows": "El interior de un vagón antiguo en el Spoorwegmuseum",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "spoorwegmuseum-2.jpg": {
+   "park": "spoorwegmuseum",
+   "ride": null,
+   "shows": "La parte trasera del Spoorwegmuseum",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "atelier-des-lumieres-portada.jpg": {
+   "park": "atelier-des-lumieres",
+   "ride": null,
+   "shows": "Proyección sobre Dalí en el Atelier des Lumières",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "atelier-des-lumieres-1.jpg": {
+   "park": "atelier-des-lumieres",
+   "ride": null,
+   "shows": "Proyección sobre Klimt en el Atelier des Lumières",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "atelier-des-lumieres-2.jpg": {
+   "park": "atelier-des-lumieres",
+   "ride": null,
+   "shows": "El público de la proyección sobre Klimt, visto desde arriba, en el Atelier des Lumières",
+   "width": 1200,
+   "height": 633,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "train-world-portada.jpg": {
+   "park": "train-world",
+   "ride": null,
+   "shows": "Los morros de tres trenes en Train World",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "train-world-1.jpg": {
+   "park": "train-world",
+   "ride": null,
+   "shows": "Una locomotora de vapor Type 51 en Train World",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "train-world-2.jpg": {
+   "park": "train-world",
+   "ride": null,
+   "shows": "Un vagón antiguo junto a la estación de Schaerbeek, en Train World",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "grotte-di-castellana-portada.jpg": {
+   "park": "grotte-di-castellana",
+   "ride": null,
+   "shows": "Un rayo de luz entra por la abertura de la Grave, la primera sala de las Grotte di Castellana",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "grotte-di-castellana-1.jpg": {
+   "park": "grotte-di-castellana",
+   "ride": null,
+   "shows": "Formaciones de roca iluminadas en las Grotte di Castellana",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "grotte-di-castellana-2.jpg": {
+   "park": "grotte-di-castellana",
+   "ride": null,
+   "shows": "Estalactitas de la Grotta Bianca en las Grotte di Castellana",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "cuevas-del-drach-portada.jpg": {
+   "park": "cuevas-del-drach",
+   "ride": null,
+   "shows": "El lago subterráneo de las Coves del Drach",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "cuevas-del-drach-1.jpg": {
+   "park": "cuevas-del-drach",
+   "ride": null,
+   "shows": "La salida al aire libre entre rocas de las Coves del Drach",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "cuevas-del-drach-2.jpg": {
+   "park": "cuevas-del-drach",
+   "ride": null,
+   "shows": "Estalactitas y estalagmitas iluminadas en las Coves del Drach",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "amnh-portada.jpg": {
+   "park": "amnh",
+   "ride": null,
+   "shows": "El interior del Gilder Center, en el American Museum of Natural History",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "amnh-1.jpg": {
+   "park": "amnh",
+   "ride": null,
+   "shows": "La fachada del Gilder Center del American Museum of Natural History",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "amnh-2.jpg": {
+   "park": "amnh",
+   "ride": null,
+   "shows": "Los puentes y huecos de piedra del Gilder Center",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "london-eye-portada.jpg": {
+   "park": "london-eye",
+   "ride": null,
+   "shows": "El London Eye junto al Támesis y el County Hall",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "london-eye-1.jpg": {
+   "park": "london-eye",
+   "ride": null,
+   "shows": "Una cabina del London Eye vista desde otra cabina",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "london-eye-2.jpg": {
+   "park": "london-eye",
+   "ride": null,
+   "shows": "El London Eye desde el otro lado del Támesis",
+   "width": 1200,
+   "height": 595,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "empire-state-building-portada.jpg": {
+   "park": "empire-state-building",
+   "ride": null,
+   "shows": "El Empire State Building y el sur de Manhattan",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "empire-state-building-1.jpg": {
+   "park": "empire-state-building",
+   "ride": null,
+   "shows": "El Empire State Building desde el aire",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "empire-state-building-2.jpg": {
+   "park": "empire-state-building",
+   "ride": null,
+   "shows": "La fachada del Empire State Building vista desde la calle",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "top-of-the-rock-portada.jpg": {
+   "park": "top-of-the-rock",
+   "ride": null,
+   "shows": "El Empire State Building al atardecer desde Top of the Rock",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "top-of-the-rock-1.jpg": {
+   "park": "top-of-the-rock",
+   "ride": null,
+   "shows": "Visitantes en la terraza de Top of the Rock",
+   "width": 1200,
+   "height": 718,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "top-of-the-rock-2.jpg": {
+   "park": "top-of-the-rock",
+   "ride": null,
+   "shows": "Central Park visto desde Top of the Rock",
+   "width": 1200,
+   "height": 803,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "one-world-observatory-portada.jpg": {
+   "park": "one-world-observatory",
+   "ride": null,
+   "shows": "Visitantes ante los ventanales de One World Observatory",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "one-world-observatory-1.jpg": {
+   "park": "one-world-observatory",
+   "ride": null,
+   "shows": "Manhattan a través de los ventanales de One World Observatory",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "one-world-observatory-2.jpg": {
+   "park": "one-world-observatory",
+   "ride": null,
+   "shows": "El interior de One World Observatory",
+   "width": 1200,
+   "height": 798,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "skydeck-chicago-portada.jpg": {
+   "park": "skydeck-chicago",
+   "ride": null,
+   "shows": "La Willis Tower, donde está Skydeck Chicago, vista desde las vías del tren",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "skydeck-chicago-1.jpg": {
+   "park": "skydeck-chicago",
+   "ride": null,
+   "shows": "Las calles de Chicago bajo el suelo de cristal de Skydeck Chicago",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "skydeck-chicago-2.jpg": {
+   "park": "skydeck-chicago",
+   "ride": null,
+   "shows": "Chicago y el lago Míchigan en octubre",
+   "width": 1200,
+   "height": 797,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "the-shard-portada.jpg": {
+   "park": "the-shard",
+   "ride": null,
+   "shows": "The Shard y el Támesis desde el muelle Tower Millennium",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "the-shard-1.jpg": {
+   "park": "the-shard",
+   "ride": null,
+   "shows": "Tower Bridge con The Shard al fondo",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "the-shard-2.jpg": {
+   "park": "the-shard",
+   "ride": null,
+   "shows": "The Shard y el antiguo ayuntamiento junto al Támesis",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "berlin-tv-tower-portada.jpg": {
+   "park": "berlin-tv-tower",
+   "ride": null,
+   "shows": "La torre de televisión de Berlín con el cielo naranja",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "berlin-tv-tower-1.jpg": {
+   "park": "berlin-tv-tower",
+   "ride": null,
+   "shows": "La torre de televisión y el Ayuntamiento Rojo desde la catedral de Berlín",
+   "width": 1200,
+   "height": 793,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "berlin-tv-tower-2.jpg": {
+   "park": "berlin-tv-tower",
+   "ride": null,
+   "shows": "La entrada al pie de la torre de televisión de Berlín",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "adam-lookout-portada.jpg": {
+   "park": "adam-lookout",
+   "ride": null,
+   "shows": "La torre A'DAM, con el mirador en lo alto",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "adam-lookout-1.jpg": {
+   "park": "adam-lookout",
+   "ride": null,
+   "shows": "Las letras I'm A'DAM pintadas en la azotea del mirador",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "adam-lookout-2.jpg": {
+   "park": "adam-lookout",
+   "ride": null,
+   "shows": "La parte alta de la torre A'DAM iluminada de noche",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "donauturm-portada.jpg": {
+   "park": "donauturm",
+   "ride": null,
+   "shows": "La cabeza de la Donauturm con el tobogán y los edificios de Donau City",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "donauturm-1.jpg": {
+   "park": "donauturm",
+   "ride": null,
+   "shows": "La Donauturm sobre los árboles, con Viena al fondo",
+   "width": 1200,
+   "height": 849,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "donauturm-2.jpg": {
+   "park": "donauturm",
+   "ride": null,
+   "shows": "El edificio de entrada de la Donauturm iluminado",
+   "width": 1200,
+   "height": 801,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "osaka-castle-portada.jpg": {
+   "park": "osaka-castle",
+   "ride": null,
+   "shows": "La torre principal del castillo de Osaka",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "osaka-castle-1.jpg": {
+   "park": "osaka-castle",
+   "ride": null,
+   "shows": "La torre del castillo de Osaka detrás de la muralla",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "osaka-castle-2.jpg": {
+   "park": "osaka-castle",
+   "ride": null,
+   "shows": "Visitantes en una sala de la torre del castillo de Osaka",
+   "width": 1200,
+   "height": 901,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "dubai-frame-portada.jpg": {
+   "park": "dubai-frame",
+   "ride": null,
+   "shows": "Dubái visto desde lo alto del Dubai Frame",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "dubai-frame-1.jpg": {
+   "park": "dubai-frame",
+   "ride": null,
+   "shows": "El pasillo del mirador del Dubai Frame",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "dubai-frame-2.jpg": {
+   "park": "dubai-frame",
+   "ride": null,
+   "shows": "Zabeel Park, el parque donde está el Dubai Frame",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "skypoint-gold-coast-portada.jpg": {
+   "park": "skypoint-gold-coast",
+   "ride": null,
+   "shows": "La costa de Surfers Paradise y la torre Q1, donde está SkyPoint",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "skypoint-gold-coast-1.jpg": {
+   "park": "skypoint-gold-coast",
+   "ride": null,
+   "shows": "La torre Q1 vista desde la calle",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "skypoint-gold-coast-2.jpg": {
+   "park": "skypoint-gold-coast",
+   "ride": null,
+   "shows": "La costa hacia el norte desde el mirador SkyPoint",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "legoland-discovery-melbourne-portada.jpg": {
+   "park": "legoland-discovery-melbourne",
+   "ride": null,
+   "shows": "El interior del centro comercial Chadstone, donde está LEGOLAND Discovery Centre Melbourne",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "legoland-discovery-melbourne-1.jpg": {
+   "park": "legoland-discovery-melbourne",
+   "ride": null,
+   "shows": "El patio central del centro comercial Chadstone",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "madame-tussauds-prague-portada.jpg": {
+   "park": "madame-tussauds-prague",
+   "ride": null,
+   "shows": "La calle Celetná de Praga, donde está Madame Tussauds Prague",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "madame-tussauds-prague-1.jpg": {
+   "park": "madame-tussauds-prague",
+   "ride": null,
+   "shows": "La calle Celetná, con la torre del ayuntamiento al fondo",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "museo-nazionale-del-cinema-portada.jpg": {
+   "park": "museo-nazionale-del-cinema",
+   "ride": null,
+   "shows": "La Mole Antonelliana, sede del Museo Nazionale del Cinema, sobre los tejados de Turín",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "museo-nazionale-del-cinema-1.jpg": {
+   "park": "museo-nazionale-del-cinema",
+   "ride": null,
+   "shows": "Un laboratorio de revelado con luz roja en el Museo Nazionale del Cinema",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "museo-nazionale-del-cinema-2.jpg": {
+   "park": "museo-nazionale-del-cinema",
+   "ride": null,
+   "shows": "La terraza panorámica de la Mole Antonelliana",
+   "width": 1200,
+   "height": 866,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "leonardo3-museum-portada.jpg": {
+   "park": "leonardo3-museum",
+   "ride": null,
+   "shows": "La Galleria Vittorio Emanuele II de Milán, donde está el Leonardo3 Museum",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "leonardo3-museum-1.jpg": {
+   "park": "leonardo3-museum",
+   "ride": null,
+   "shows": "El arco de entrada de la Galleria Vittorio Emanuele II",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "fifa-museum-portada.jpg": {
+   "park": "fifa-museum",
+   "ride": null,
+   "shows": "La sala circular de camisetas y vitrinas del FIFA Museum",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "fifa-museum-1.jpg": {
+   "park": "fifa-museum",
+   "ride": null,
+   "shows": "El interior del FIFA Museum visto desde arriba",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "fifa-museum-2.jpg": {
+   "park": "fifa-museum",
+   "ride": null,
+   "shows": "El edificio del FIFA Museum en Zúrich",
+   "width": 1200,
+   "height": 583,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "royal-ontario-museum-portada.jpg": {
+   "park": "royal-ontario-museum",
+   "ride": null,
+   "shows": "El edificio de cristal y metal del Royal Ontario Museum",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "royal-ontario-museum-1.jpg": {
+   "park": "royal-ontario-museum",
+   "ride": null,
+   "shows": "Un esqueleto de Camptosaurus en el Royal Ontario Museum",
+   "width": 1200,
+   "height": 875,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "royal-ontario-museum-2.jpg": {
+   "park": "royal-ontario-museum",
+   "ride": null,
+   "shows": "Un esqueleto de mamut en el Royal Ontario Museum",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "edge-hudson-yards-portada.jpg": {
+   "park": "edge-hudson-yards",
+   "ride": null,
+   "shows": "El mirador Edge en 30 Hudson Yards, visto desde SUMMIT One Vanderbilt",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "edge-hudson-yards-1.jpg": {
+   "park": "edge-hudson-yards",
+   "ride": null,
+   "shows": "El rascacielos 30 Hudson Yards con la plataforma de Edge",
+   "width": 1200,
+   "height": 540,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "edge-hudson-yards-2.jpg": {
+   "park": "edge-hudson-yards",
+   "ride": null,
+   "shows": "Vista panorámica desde la escalera exterior de Edge",
+   "width": 1200,
+   "height": 359,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "summit-one-vanderbilt-portada.jpg": {
+   "park": "summit-one-vanderbilt",
+   "ride": null,
+   "shows": "El Empire State Building reflejado en la sala de espejos de SUMMIT One Vanderbilt",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "summit-one-vanderbilt-1.jpg": {
+   "park": "summit-one-vanderbilt",
+   "ride": null,
+   "shows": "Visitantes en la sala de espejos de SUMMIT One Vanderbilt al atardecer",
+   "width": 1200,
+   "height": 799,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "summit-one-vanderbilt-2.jpg": {
+   "park": "summit-one-vanderbilt",
+   "ride": null,
+   "shows": "El rascacielos One Vanderbilt",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "360-chicago-portada.jpg": {
+   "park": "360-chicago",
+   "ride": null,
+   "shows": "El edificio de 360 CHICAGO junto al lago Míchigan helado",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "360-chicago-1.jpg": {
+   "park": "360-chicago",
+   "ride": null,
+   "shows": "El lago Míchigan y Navy Pier desde lo alto del edificio de 360 CHICAGO",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "360-chicago-2.jpg": {
+   "park": "360-chicago",
+   "ride": null,
+   "shows": "Los rascacielos de Chicago desde lo alto del edificio de 360 CHICAGO",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
   }
  }
 }

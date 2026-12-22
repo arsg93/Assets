@@ -21583,5 +21583,661 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "original_date": "2019-08-19 09:42:02",
     "changes": "redimensionada a 1200 px, JPG"
+  },
+  "nobel-prize-museum-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Old_Town_Culture_Crawl_No_2%2C_Nobel_Prize_Museum.jpg",
+    "author": "Audrey Lebioda, Nationalmuseum",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2019-08-15 10:02:37",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "euromast-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Euromast_%2820109617779%29.jpg",
+    "author": "Hanno Lans",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "original_date": "2015-08-04 14:00",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "euromast-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Euromast_-_Scheepvaartkwartier_-_Rotterdam_-_View_from_the_park_-_in_winter_-_2015.jpg",
+    "author": "AgainErick",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2015-02-05 11:22:06",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "euromast-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Abseilen_vanaf_de_Euromast_in_Rotterdam_%2801%29.JPG",
+    "author": "S.J. de Waard",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "original_date": "2013-08-10 15:22:18",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "spoorwegmuseum-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Prorail_in_het_Spoorwegmuseum.jpg",
+    "author": "Sneeuwvlakte",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2025-09-19 15:00:39",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "spoorwegmuseum-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Spoorwegmuseum_-_Parte_I_-_15507802479.jpg",
+    "author": "Juan Enrique Gilardi",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "original_date": "2011-04-09 08:16:59",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "spoorwegmuseum-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Spoorwegmuseum_achterzijde.jpg",
+    "author": "Luctor",
+    "license": "Public domain",
+    "license_url": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+    "original_date": "2008-06-20",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "atelier-des-lumieres-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Salvador_Dal%C3%AC_-_L%27%C3%A9nigme_sans_fin.jpg",
+    "author": "Immersivearteditor",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2020-11-30",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "atelier-des-lumieres-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Atelier_des_Lumi%C3%A8res_Klimt.jpg",
+    "author": "Caroline Léna Becker",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "original_date": "2018-08-05 13:00:02",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "atelier-des-lumieres-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:L%27exposition_Klimt_2018_vue_de_haut.jpg",
+    "author": "Emalquier",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2018-06-24",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "train-world-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Train_World%2C_railway_museum_in_Brussels_04.jpg",
+    "author": "NearEMPTiness",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2016-05-13 13:16:41",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "train-world-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Type_51_1152_Train_World_-_05.jpg",
+    "author": "Stratoswift",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2017-09-16 15:41:04",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "train-world-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Train_World_Schaerbeek_%284%29.JPG",
+    "author": "Smiley.toerist",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2015-10-22 15:28:18",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "grotte-di-castellana-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Castellana_Grotta_-_panoramio.jpg",
+    "author": "Michael Paraskevas",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "original_date": "",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "grotte-di-castellana-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Castellana%27s_caves_wolf.jpg",
+    "author": "Alessandro e Damiano",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "original_date": "2015-12-06 12:52:43",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "grotte-di-castellana-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Grotte_Castellana_%285%29.jpg",
+    "author": "ReMagio at Italian Wikipedia",
+    "license": "Public domain",
+    "license_url": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+    "original_date": "",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "cuevas-del-drach-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Coves_del_Drac_3.jpg",
+    "author": "Anthere",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2022-10-13 15:22:50",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "cuevas-del-drach-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Cuevas_del_Drach_%2835791161431%29.jpg",
+    "author": "Sergiy Galyonkin from Raleigh, USA",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "original_date": "2017-07-14 11:13",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "cuevas-del-drach-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Covas_del_Drac_-_lit_stalagmites_and_stalagtites_10.jpg",
+    "author": "Kritzolina",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2024-02-09 13:33:01",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "amnh-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:At_American_Museum_of_Natural_History_2024_029.jpg",
+    "author": "Photograph by Mike Peel (www.mikepeel.net).",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2024-03-02",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "amnh-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:AMNH_Mar_2026_08.jpg",
+    "author": "Epicgenius",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2026-03-21 12:21:10",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "amnh-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:AMNH_Mar_2026_03.jpg",
+    "author": "Epicgenius",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2026-03-21 12:40:35",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "london-eye-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:At_London_2025_493.jpg",
+    "author": "Photograph by Mike Peel (www.mikepeel.net).",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2025-08-11",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "london-eye-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:A_pod_from_a_pod_on_the_London_Eye_-_geograph.org.uk_-_5066815.jpg",
+    "author": "Martin Dawes",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "original_date": "2008-05-09",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "london-eye-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:London_Eye_%2800776p%29.jpg",
+    "author": "Rhododendrites",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2025-11-20 10:57:44",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "empire-state-building-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:%D7%91%D7%A0%D7%99%D7%99%D7%9F_%D7%94%D7%90%D7%9E%D7%A4%D7%99%D7%99%D7%A8_%D7%A1%D7%98%D7%99%D7%99%D7%98_%D7%A2%D7%9C_%D7%A8%D7%A7%D7%A2_%D7%9E%D7%92%D7%93%D7%9C_%D7%94%D7%A1%D7%97%D7%A8_%D7%94%D7%A2%D7%95%D7%9C%D7%9E%D7%99_%D7%94%D7%97%D7%93%D7%A9.jpg",
+    "author": "Dibumartinez23",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2024-07-10",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "empire-state-building-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Empire_Views_%28Unsplash%29.jpg",
+    "author": "Julio Rivera julioariverajr",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "original_date": "2017-01-04",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "empire-state-building-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Empire_State_Building_November_2021_002.jpg",
+    "author": "Kidfly182",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2021-11-17 13:15:35",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "top-of-the-rock-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu.jpg",
+    "author": "Dllu",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2021-09-20 19:15:26",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "top-of-the-rock-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:View_from_Top_of_the_Rock.jpg",
+    "author": "MateBoy",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "original_date": "",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "top-of-the-rock-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Top_of_the_Rock%2C_Manhattan%2C_New_York_City_%2820100327-DSC01406%29.jpg",
+    "author": "Matti Blume",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2010-03-27 20:29:14",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "one-world-observatory-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:%27See_Forever%27_--_101st_Floor_World_Observatory_Financial_District_New_York_%28NY%29_April_2016_%2826507912740%29.jpg",
+    "author": "Ron Cogswell from Arlington, Virginia, USA",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "original_date": "",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "one-world-observatory-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Midtown_Manhattan_seen_through_the_windows_of_the_One_World_Observatory%2C_New_York_City.jpg",
+    "author": "Christian David",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2026-04-17 20:53:34",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "one-world-observatory-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:One_World_Observatory_-_Inside_the_observatory_2.jpg",
+    "author": "Aude",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "original_date": "2015-06-09",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "skydeck-chicago-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Blue_Water_and_Chicago_skyline%2C_November_2020.jpg",
+    "author": "Joseph Gage",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "original_date": "2020-11-29 11:32",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "skydeck-chicago-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Chicago_Skydeck_%28Unsplash%29.jpg",
+    "author": "Tim Trad timtrad",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "original_date": "2017-01-26",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "skydeck-chicago-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Chicago_%2822493424986%29.jpg",
+    "author": "James Willamor from Raleigh, NC, USA",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "original_date": "2015-10-25 00:33",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "the-shard-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:%27The_Shard%27_from_Tower_Millennium_Pier_River_Thames_London_England.jpg",
+    "author": "Acabashi",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2026-01-04 12:55:50",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "the-shard-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:2017-09-02_Tower_Bridge.jpg",
+    "author": "Bärbel Miemietz",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2017-09-02",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "the-shard-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:City_of_London_from_the_river%2C_image_3.jpg",
+    "author": "Héctor Ochoa 'Robot8A'",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2016-10-01 18:38:13",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "berlin-tv-tower-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Berliner_Fernsehturm%28Berlin%29-2025-09-msu-3833-7689.jpg",
+    "author": "Matthias Süßen",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2025-03-22",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "berlin-tv-tower-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:2022-09-07_09-11_Berlin_060_Rotes_Rathaus%2C_Fernsehturm.jpg",
+    "author": "Allie_Caulfield",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "original_date": "2022-09-07 17:23:12",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "berlin-tv-tower-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Berlin_K%C3%B6rperwelten.jpg",
+    "author": "Geoprofi Lars",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "adam-lookout-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Amsterdam_-_A%E2%80%99DAM_Toren_%2830003926690%29.jpg",
+    "author": "Fred Romero from Paris, France",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "original_date": "",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "adam-lookout-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:I%27m_A%27DAM.JPG",
+    "author": "Marion Golsteijn",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2016-05-11 12:50:58",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "adam-lookout-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:A%27DAM_Toren-03-Night.jpg",
+    "author": "Muck",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2019-07-27 22:03:50",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "donauturm-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Donauturm_Wien_Turmkopf_mit_Rutsche_und_Donau_City.jpg",
+    "author": "Donauturm Wien",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2024-05-09",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "donauturm-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Donauturm_-_Wien.jpg",
+    "author": "Christian Lendl/Donauturm",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2018-05-18 13:43:57",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "donauturm-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Donauturm_Eingangsbereich.JPG",
+    "author": "Linie29",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2014-09-13 21:22:02",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "osaka-castle-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Osaka_castle_3.jpg",
+    "author": "Syced",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "original_date": "",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "osaka-castle-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Castello_di_osaka_01.JPG",
+    "author": "sailko",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "original_date": "2012-05-20 08:14:52",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "osaka-castle-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Innenraum_der_Burg_Osaka.jpg",
+    "author": "Willi Weasel",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2025-10-19",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "dubai-frame-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Dubai_Frame_View-Dubai_UAE-Andres_Larin.jpg",
+    "author": "Saaremees",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2023-03-03",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "dubai-frame-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:The_Dubai_Frame_Observation_Deck_in_Dubai%2C_United_Arab_Emirates.jpg",
+    "author": "Richard N Horne",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2023-04-02",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "dubai-frame-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Zabeel_Park_Dubai.jpg",
+    "author": "Radosław Botev",
+    "license": "CC BY 3.0 pl",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/pl/deed.en",
+    "original_date": "2024-07-24",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "skypoint-gold-coast-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nicegary.jpg",
+    "author": "Jacobstivano",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2017-04-18 06:14:00",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "skypoint-gold-coast-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_paul_bica_-_touching_the_sky.jpg",
+    "author": "paul (dex) bica from toronto, canada",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "original_date": "2010-05-10 23:43",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "skypoint-gold-coast-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Skypoint_Observation_Deck_looking_north_2.jpg",
+    "author": "Phalinn Ooi from Kuala Lumpur, Malaysia",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "original_date": "2012-03-23 13:52",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "legoland-discovery-melbourne-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Interior_of_Chadstone_Shopping_Centre_September_2024.jpg",
+    "author": "Nick-D",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2024-09-23 11:11:33",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "legoland-discovery-melbourne-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Chadstone_Shopping_Centre_Central_Atrium_2017.jpg",
+    "author": "Wpcpey",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2017-08-25",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "madame-tussauds-prague-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Prague_%286365040045%29.jpg",
+    "author": "Moyan Brenn from Italy",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "original_date": "2011-10-17 11:38",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "madame-tussauds-prague-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Celetn%C3%A1_-_panoramio.jpg",
+    "author": "Mister No",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "original_date": "",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "museo-nazionale-del-cinema-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Torino_-_Mole_Antonelliana_-_2026-09-21_13-41-48_001.jpg",
+    "author": "Mario_Forcherio",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2017-12-05",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "museo-nazionale-del-cinema-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Museo_Nazionale_del_Cinema%2C_Turin_-_Red_lab_%284151867815%29.jpg",
+    "author": "Andrea Nanni from Bologna, Italia",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "original_date": "2009-11-28 18:49",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "museo-nazionale-del-cinema-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Torino_Mole_Antonelliana_Esterno_Pitattaforma_superiore_4.jpg",
+    "author": "Zairon",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2020-10-09",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "leonardo3-museum-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Galleria_Vittorio_Emanuele_II_%28Milan%29_-_Exterior.jpg",
+    "author": "Radosław Botev",
+    "license": "CC BY 3.0 pl",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/pl/deed.en",
+    "original_date": "2024-08-02",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "leonardo3-museum-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Galleria_Vittorio_Emanuele_II%2C_Milano_%2830732935171%29.jpg",
+    "author": "Dimitris Kamaras from Athens, Greece",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "original_date": "2016-11-01 09:44",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "fifa-museum-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:FIFA_World_Museum%2C_Zurich_%28_Ank_Kumar%2C_Infosys%29_06.jpg",
+    "author": "Ank Kumar",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2016-01-11 18:45:26",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "fifa-museum-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:FIFA_museum%2C_Zurich_15.jpg",
+    "author": "Ank Kumar",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2018-04-02 14:23:50",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "fifa-museum-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:FIFA_Museum_by_ArmAg_2.jpg",
+    "author": "Armineaghayan",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "royal-ontario-museum-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Royal_Ontario_Museum_%28ROM%29_Projecting_%289162191698%29.jpg",
+    "author": "Richie Diesterheft from Santa Barbara, CA, USA",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "original_date": "2012-08-18 02:32",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "royal-ontario-museum-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Camptosaurus%2C_ROM.jpg",
+    "author": "D. Gordon E. Robertson",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "original_date": "2011-11-03",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "royal-ontario-museum-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Mammoth_from_Toronto_Royal_Ontario_Museum.jpg",
+    "author": "Laslovarga",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "original_date": "2010-12-122",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "edge-hudson-yards-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Edge_from_One_Vanderbilt_New_York_2022.jpg",
+    "author": "Larry D. Moore",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "original_date": "",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "edge-hudson-yards-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:30_Hudson_Yards_August_2024_009.jpg",
+    "author": "Kidfly182",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "original_date": "2024-08-02 11:35:37",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "edge-hudson-yards-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:NewYorkTheEdgePanorama.jpg",
+    "author": "Erik Grönnerud",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "summit-one-vanderbilt-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Summit_One_Vanderbilt_0.jpg",
+    "author": "Corsario CL",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "summit-one-vanderbilt-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Summit_One_Vanderbilt.jpg",
+    "author": "Corsario CL",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "summit-one-vanderbilt-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:One_Vanderbilt_March_2023_003.jpg",
+    "author": "Kidfly182",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2023-03-18 12:43:07",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "360-chicago-portada.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Icy_scene_on_Lake_Michigan_at_Chicago_on_February_14%2C_2010_%E2%80%93073_%285534172534%29.jpg",
+    "author": "Antonio Bovino from chicago, u.s.a",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "original_date": "2010-02-14 01:19",
+    "changes": "recortada a 16:9 y redimensionada a 1600 px, JPG"
+  },
+  "360-chicago-1.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:From_the_Top_of_the_Hancock_Tower_-_panoramio.jpg",
+    "author": "dokaspar",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "original_date": "",
+    "changes": "redimensionada a 1200 px, JPG"
+  },
+  "360-chicago-2.jpg": {
+    "source": "https://commons.wikimedia.org/wiki/File:875_North_Michigan_Avenue_Chicago_Vista_07.jpg",
+    "author": "GualdimG",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original_date": "2017-01-07 12:43:28",
+    "changes": "redimensionada a 1200 px, JPG"
   }
 }
