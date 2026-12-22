@@ -29107,6 +29107,1865 @@
    "uses": [
     "guia"
    ]
+  },
+  "rock-and-roll-hall-of-fame-portada.jpg": {
+   "park": "rock-and-roll-hall-of-fame",
+   "ride": null,
+   "shows": "El Salón de la Fama del Rock and Roll a orillas del lago Erie, con el centro de Cleveland detrás",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "rock-and-roll-hall-of-fame-1.jpg": {
+   "park": "rock-and-roll-hall-of-fame",
+   "ride": null,
+   "shows": "La pirámide de cristal del Rock and Roll Hall of Fame y su torre cilíndrica",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "rock-and-roll-hall-of-fame-2.jpg": {
+   "park": "rock-and-roll-hall-of-fame",
+   "ride": null,
+   "shows": "El museo y los rascacielos de Cleveland",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sea-life-nagoya-portada.jpg": {
+   "park": "sea-life-nagoya",
+   "ride": null,
+   "shows": "El mural de tiburones de la fachada de SEA LIFE Nagoya",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sea-life-nagoya-1.jpg": {
+   "park": "sea-life-nagoya",
+   "ride": null,
+   "shows": "SEA LIFE Nagoya, junto al hotel de LEGOLAND Japan",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sea-life-nagoya-2.jpg": {
+   "park": "sea-life-nagoya",
+   "ride": null,
+   "shows": "La entrada de SEA LIFE Nagoya",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "petersen-automotive-museum-portada.jpg": {
+   "park": "petersen-automotive-museum",
+   "ride": null,
+   "shows": "La fachada de cintas de acero del Petersen Automotive Museum",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "petersen-automotive-museum-1.jpg": {
+   "park": "petersen-automotive-museum",
+   "ride": null,
+   "shows": "El Petersen Automotive Museum iluminado de noche",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "museum-of-flight-seattle-portada.jpg": {
+   "park": "museum-of-flight-seattle",
+   "ride": null,
+   "shows": "El cartel y un caza a la entrada de The Museum of Flight",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "museum-of-flight-seattle-1.jpg": {
+   "park": "museum-of-flight-seattle",
+   "ride": null,
+   "shows": "Una cápsula espacial en The Museum of Flight",
+   "width": 1200,
+   "height": 798,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "museum-of-flight-seattle-2.jpg": {
+   "park": "museum-of-flight-seattle",
+   "ride": null,
+   "shows": "Un coche volador Aerocar en The Museum of Flight",
+   "width": 1200,
+   "height": 895,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "exploratorium-portada.jpg": {
+   "park": "exploratorium",
+   "ride": null,
+   "shows": "El Exploratorium en el Pier 15, sobre la bahía de San Francisco",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "exploratorium-1.jpg": {
+   "park": "exploratorium",
+   "ride": null,
+   "shows": "Un experimento con imanes y limaduras de hierro en el Exploratorium",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "exploratorium-2.jpg": {
+   "park": "exploratorium",
+   "ride": null,
+   "shows": "Una de las salas del Exploratorium vista desde arriba",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "museum-of-the-bible-portada.jpg": {
+   "park": "museum-of-the-bible",
+   "ride": null,
+   "shows": "Las puertas de bronce de la entrada del Museum of the Bible",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "museum-of-the-bible-1.jpg": {
+   "park": "museum-of-the-bible",
+   "ride": null,
+   "shows": "El edificio de ladrillo del Museum of the Bible en Washington",
+   "width": 1200,
+   "height": 906,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "national-wwii-museum-portada.jpg": {
+   "park": "national-wwii-museum",
+   "ride": null,
+   "shows": "El National WWII Museum de Nueva Orleans, con su gran cubierta metálica",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "national-wwii-museum-1.jpg": {
+   "park": "national-wwii-museum",
+   "ride": null,
+   "shows": "Los pabellones de cristal y hormigón del National WWII Museum",
+   "width": 1200,
+   "height": 801,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "national-wwii-museum-2.jpg": {
+   "park": "national-wwii-museum",
+   "ride": null,
+   "shows": "Un jeep en una de las recreaciones del National WWII Museum",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "chihuly-garden-and-glass-portada.jpg": {
+   "park": "chihuly-garden-and-glass",
+   "ride": null,
+   "shows": "El jardín de Chihuly Garden and Glass visto desde arriba",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "chihuly-garden-and-glass-1.jpg": {
+   "park": "chihuly-garden-and-glass",
+   "ride": null,
+   "shows": "La entrada de Chihuly Garden and Glass",
+   "width": 1200,
+   "height": 932,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "atoa-kobe-portada.jpg": {
+   "park": "atoa-kobe",
+   "ride": null,
+   "shows": "Una sala de átoa con luces en forma de peces",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "atoa-kobe-1.jpg": {
+   "park": "atoa-kobe",
+   "ride": null,
+   "shows": "El edificio de hormigón de átoa, en el puerto de Kobe",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "atoa-kobe-2.jpg": {
+   "park": "atoa-kobe",
+   "ride": null,
+   "shows": "Los tanques redondos de átoa",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "bishop-museum-honolulu-portada.jpg": {
+   "park": "bishop-museum-honolulu",
+   "ride": null,
+   "shows": "El edificio histórico de piedra volcánica del Bishop Museum",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "bishop-museum-honolulu-1.jpg": {
+   "park": "bishop-museum-honolulu",
+   "ride": null,
+   "shows": "El planetario del Bishop Museum",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "pearl-harbor-aviation-museum-portada.jpg": {
+   "park": "pearl-harbor-aviation-museum",
+   "ride": null,
+   "shows": "La torre de control roja y blanca y los hangares del Pearl Harbor Aviation Museum",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "pearl-harbor-aviation-museum-1.jpg": {
+   "park": "pearl-harbor-aviation-museum",
+   "ride": null,
+   "shows": "Un Douglas C-47 en restauración en el Pearl Harbor Aviation Museum",
+   "width": 1200,
+   "height": 784,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "pearl-harbor-aviation-museum-2.jpg": {
+   "park": "pearl-harbor-aviation-museum",
+   "ride": null,
+   "shows": "Un hidroavión Republic Seabee en el Pearl Harbor Aviation Museum",
+   "width": 1200,
+   "height": 509,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "the-orlando-eye-portada.jpg": {
+   "park": "the-orlando-eye",
+   "ride": null,
+   "shows": "La noria The Orlando Eye y el césped de ICON Park",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "the-orlando-eye-1.jpg": {
+   "park": "the-orlando-eye",
+   "ride": null,
+   "shows": "La noria vista desde su base",
+   "width": 1200,
+   "height": 598,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "the-orlando-eye-2.jpg": {
+   "park": "the-orlando-eye",
+   "ride": null,
+   "shows": "La noria de Orlando al anochecer",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "portsmouth-historic-dockyard-portada.jpg": {
+   "park": "portsmouth-historic-dockyard",
+   "ride": null,
+   "shows": "El HMS Warrior y el astillero histórico de Portsmouth desde el aire",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "portsmouth-historic-dockyard-1.jpg": {
+   "park": "portsmouth-historic-dockyard",
+   "ride": null,
+   "shows": "Un barco histórico amarrado en el astillero de Portsmouth",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "guinness-storehouse-portada.jpg": {
+   "park": "guinness-storehouse",
+   "ride": null,
+   "shows": "La puerta de St. James's Gate, junto al Guinness Storehouse",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "guinness-storehouse-1.jpg": {
+   "park": "guinness-storehouse",
+   "ride": null,
+   "shows": "Las ventanas del edificio Guinness Storehouse",
+   "width": 1200,
+   "height": 867,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "guinness-storehouse-2.jpg": {
+   "park": "guinness-storehouse",
+   "ride": null,
+   "shows": "La cascada interior del Guinness Storehouse",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "hallim-park-portada.jpg": {
+   "park": "hallim-park",
+   "ride": null,
+   "shows": "El invernadero de buganvillas de Hallim Park",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "hallim-park-1.jpg": {
+   "park": "hallim-park",
+   "ride": null,
+   "shows": "La cueva de lava de Hallim Park",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "hallim-park-2.jpg": {
+   "park": "hallim-park",
+   "ride": null,
+   "shows": "El jardín acuático de Hallim Park",
+   "width": 1200,
+   "height": 908,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "lascaux-iv-portada.jpg": {
+   "park": "lascaux-iv",
+   "ride": null,
+   "shows": "Uno de los paneles pintados de la réplica de Lascaux IV",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "lascaux-iv-1.jpg": {
+   "park": "lascaux-iv",
+   "ride": null,
+   "shows": "Un toro rojo en las paredes reproducidas de Lascaux IV",
+   "width": 1200,
+   "height": 677,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "lascaux-iv-2.jpg": {
+   "park": "lascaux-iv",
+   "ride": null,
+   "shows": "Un caballo de la réplica de la cueva de Lascaux",
+   "width": 1200,
+   "height": 677,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "bran-castle-portada.jpg": {
+   "park": "bran-castle",
+   "ride": null,
+   "shows": "El castillo de Bran sobre su peñasco, entre pinos",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "bran-castle-1.jpg": {
+   "park": "bran-castle",
+   "ride": null,
+   "shows": "Las galerías y tejados del patio interior del castillo de Bran",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "bran-castle-2.jpg": {
+   "park": "bran-castle",
+   "ride": null,
+   "shows": "El patio del castillo de Bran visto desde arriba",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "wieliczka-salt-mine-portada.jpg": {
+   "park": "wieliczka-salt-mine",
+   "ride": null,
+   "shows": "Un relieve tallado en sal en la mina de Wieliczka",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "wieliczka-salt-mine-1.jpg": {
+   "park": "wieliczka-salt-mine",
+   "ride": null,
+   "shows": "Las escaleras de madera de una de las cámaras de la mina",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "wieliczka-salt-mine-2.jpg": {
+   "park": "wieliczka-salt-mine",
+   "ride": null,
+   "shows": "Una galería entibada con troncos en la mina de Wieliczka",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "technik-museum-sinsheim-portada.jpg": {
+   "park": "technik-museum-sinsheim",
+   "ride": null,
+   "shows": "El Concorde y el Tupolev Tu-144 sobre el tejado del Technik Museum Sinsheim",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "technik-museum-sinsheim-1.jpg": {
+   "park": "technik-museum-sinsheim",
+   "ride": null,
+   "shows": "Una nave de coches y motos del Technik Museum Sinsheim",
+   "width": 1200,
+   "height": 723,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "technik-museum-sinsheim-2.jpg": {
+   "park": "technik-museum-sinsheim",
+   "ride": null,
+   "shows": "Coches de carreras en el Technik Museum Sinsheim",
+   "width": 1200,
+   "height": 798,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sea-life-oberhausen-portada.jpg": {
+   "park": "sea-life-oberhausen",
+   "ride": null,
+   "shows": "Tiburones en el gran tanque de SEA LIFE Oberhausen",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sea-life-oberhausen-1.jpg": {
+   "park": "sea-life-oberhausen",
+   "ride": null,
+   "shows": "Medusas en SEA LIFE Oberhausen",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sea-life-oberhausen-2.jpg": {
+   "park": "sea-life-oberhausen",
+   "ride": null,
+   "shows": "El edificio de SEA LIFE Oberhausen junto al puerto",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sea-life-konstanz-portada.jpg": {
+   "park": "sea-life-konstanz",
+   "ride": null,
+   "shows": "Un pez en uno de los tanques de SEA LIFE Konstanz",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sea-life-konstanz-1.jpg": {
+   "park": "sea-life-konstanz",
+   "ride": null,
+   "shows": "El edificio de SEA LIFE Konstanz",
+   "width": 1200,
+   "height": 801,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sea-life-konstanz-2.jpg": {
+   "park": "sea-life-konstanz",
+   "ride": null,
+   "shows": "Peces en el gran tanque de SEA LIFE Konstanz",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "bavaria-filmstadt-portada.jpg": {
+   "park": "bavaria-filmstadt",
+   "ride": null,
+   "shows": "Una exposición de decorados y vestuario en Bavaria Filmstadt",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "bavaria-filmstadt-1.jpg": {
+   "park": "bavaria-filmstadt",
+   "ride": null,
+   "shows": "Decorado de una nave espacial en Bavaria Filmstadt",
+   "width": 1200,
+   "height": 795,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "bavaria-filmstadt-2.jpg": {
+   "park": "bavaria-filmstadt",
+   "ride": null,
+   "shows": "Una carroza de cine en Bavaria Filmstadt",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "chocoversum-hamburg-portada.jpg": {
+   "park": "chocoversum-hamburg",
+   "ride": null,
+   "shows": "Una máquina de rodillos para el chocolate en Chocoversum",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "chocoversum-hamburg-1.jpg": {
+   "park": "chocoversum-hamburg",
+   "ride": null,
+   "shows": "Máquinas antiguas de hacer chocolate en Chocoversum",
+   "width": 1200,
+   "height": 837,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "chocoversum-hamburg-2.jpg": {
+   "park": "chocoversum-hamburg",
+   "ride": null,
+   "shows": "El interior de la tienda y café de Chocoversum",
+   "width": 1200,
+   "height": 674,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "haus-der-musik-vienna-portada.jpg": {
+   "park": "haus-der-musik-vienna",
+   "ride": null,
+   "shows": "Una sala de experimentos con sonido en la Haus der Musik",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "haus-der-musik-vienna-1.jpg": {
+   "park": "haus-der-musik-vienna",
+   "ride": null,
+   "shows": "Un piano histórico en la Haus der Musik",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "haus-der-musik-vienna-2.jpg": {
+   "park": "haus-der-musik-vienna",
+   "ride": null,
+   "shows": "Violines expuestos en la Haus der Musik",
+   "width": 1200,
+   "height": 746,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "technisches-museum-wien-portada.jpg": {
+   "park": "technisches-museum-wien",
+   "ride": null,
+   "shows": "La fachada del Technisches Museum Wien",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "technisches-museum-wien-1.jpg": {
+   "park": "technisches-museum-wien",
+   "ride": null,
+   "shows": "Aviones colgados en el gran patio del Technisches Museum Wien",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "technisches-museum-wien-2.jpg": {
+   "park": "technisches-museum-wien",
+   "ride": null,
+   "shows": "Una gran máquina antigua junto a una escalera de caracol",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "royal-yacht-britannia-portada.jpg": {
+   "park": "royal-yacht-britannia",
+   "ride": null,
+   "shows": "El Royal Yacht Britannia amarrado en Leith, el puerto de Edimburgo",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "royal-yacht-britannia-1.jpg": {
+   "park": "royal-yacht-britannia",
+   "ride": null,
+   "shows": "Una maqueta del Britannia en su vitrina",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "loch-ness-centre-portada.jpg": {
+   "park": "loch-ness-centre",
+   "ride": null,
+   "shows": "El Loch Ness Centre, en el antiguo hotel de Drumnadrochit",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "loch-ness-centre-1.jpg": {
+   "park": "loch-ness-centre",
+   "ride": null,
+   "shows": "Un submarino amarillo de las expediciones, junto al Loch Ness Centre",
+   "width": 1200,
+   "height": 799,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "loch-ness-centre-2.jpg": {
+   "park": "loch-ness-centre",
+   "ride": null,
+   "shows": "Un vehículo de investigación expuesto en el Loch Ness Centre",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "hakone-venetian-glass-museum-portada.jpg": {
+   "park": "hakone-venetian-glass-museum",
+   "ride": null,
+   "shows": "El estanque y las villas del Museo del Cristal Veneciano de Hakone",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "hakone-venetian-glass-museum-1.jpg": {
+   "park": "hakone-venetian-glass-museum",
+   "ride": null,
+   "shows": "Árboles de cristal iluminados de noche en el jardín del museo",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "hakone-venetian-glass-museum-2.jpg": {
+   "park": "hakone-venetian-glass-museum",
+   "ride": null,
+   "shows": "El arco de cristal sobre el estanque del museo",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "ss-great-britain-portada.jpg": {
+   "park": "ss-great-britain",
+   "ride": null,
+   "shows": "El SS Great Britain en su dique de Bristol",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "ss-great-britain-1.jpg": {
+   "park": "ss-great-britain",
+   "ride": null,
+   "shows": "El casco del SS Great Britain bajo la línea de flotación de cristal",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "ss-great-britain-2.jpg": {
+   "park": "ss-great-britain",
+   "ride": null,
+   "shows": "El comedor de primera clase del SS Great Britain",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "the-beatles-story-portada.jpg": {
+   "park": "the-beatles-story",
+   "ride": null,
+   "shows": "La entrada de The Beatles Story en el Royal Albert Dock",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "the-beatles-story-1.jpg": {
+   "park": "the-beatles-story",
+   "ride": null,
+   "shows": "El piano blanco de la sala Imagine en The Beatles Story",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "legoland-discovery-manchester-portada.jpg": {
+   "park": "legoland-discovery-manchester",
+   "ride": null,
+   "shows": "La entrada de LEGOLAND Discovery Centre Manchester",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "legoland-discovery-manchester-1.jpg": {
+   "park": "legoland-discovery-manchester",
+   "ride": null,
+   "shows": "Una maqueta del centro de Chester hecha con piezas LEGO",
+   "width": 1200,
+   "height": 803,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "taipei-101-observatory-portada.jpg": {
+   "park": "taipei-101-observatory",
+   "ride": null,
+   "shows": "Visitantes viendo la puesta de sol desde el mirador de Taipei 101",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "taipei-101-observatory-1.jpg": {
+   "park": "taipei-101-observatory",
+   "ride": null,
+   "shows": "El mirador al aire libre de Taipei 101 al atardecer",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "taipei-101-observatory-2.jpg": {
+   "park": "taipei-101-observatory",
+   "ride": null,
+   "shows": "Una sala con proyecciones en el mirador de Taipei 101",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "macau-tower-portada.jpg": {
+   "park": "macau-tower",
+   "ride": null,
+   "shows": "La Torre de Macao junto al agua",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "macau-tower-1.jpg": {
+   "park": "macau-tower",
+   "ride": null,
+   "shows": "El mirador acristalado de la Torre de Macao",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "macau-tower-2.jpg": {
+   "park": "macau-tower",
+   "ride": null,
+   "shows": "La Torre de Macao reflejada en el lago",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "mahanakhon-skywalk-portada.jpg": {
+   "park": "mahanakhon-skywalk",
+   "ride": null,
+   "shows": "La torre King Power Mahanakhon, con su fachada pixelada",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "mahanakhon-skywalk-1.jpg": {
+   "park": "mahanakhon-skywalk",
+   "ride": null,
+   "shows": "La torre Mahanakhon entre los edificios de Bangkok, vista desde el aire",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "mahanakhon-skywalk-2.jpg": {
+   "park": "mahanakhon-skywalk",
+   "ride": null,
+   "shows": "Las luces de Bangkok de noche desde el mirador",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sanctuary-of-truth-portada.jpg": {
+   "park": "sanctuary-of-truth",
+   "ride": null,
+   "shows": "El Santuario de la Verdad, todo de madera tallada, en Pattaya",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sanctuary-of-truth-1.jpg": {
+   "park": "sanctuary-of-truth",
+   "ride": null,
+   "shows": "El techo de madera tallada del Santuario de la Verdad",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sanctuary-of-truth-2.jpg": {
+   "park": "sanctuary-of-truth",
+   "ride": null,
+   "shows": "El Santuario de la Verdad con un carruaje delante",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sydney-tower-eye-portada.jpg": {
+   "park": "sydney-tower-eye",
+   "ride": null,
+   "shows": "La Sydney Tower sobre los edificios del centro de Sídney",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sydney-tower-eye-1.jpg": {
+   "park": "sydney-tower-eye",
+   "ride": null,
+   "shows": "Sídney visto desde lo alto de la torre",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sydney-tower-eye-2.jpg": {
+   "park": "sydney-tower-eye",
+   "ride": null,
+   "shows": "La cápsula dorada de la Sydney Tower",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "melbourne-skydeck-portada.jpg": {
+   "park": "melbourne-skydeck",
+   "ride": null,
+   "shows": "La Eureka Tower, donde está el Melbourne Skydeck",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "melbourne-skydeck-1.jpg": {
+   "park": "melbourne-skydeck",
+   "ride": null,
+   "shows": "El interior del mirador Melbourne Skydeck",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "skyrail-kuranda-portada.jpg": {
+   "park": "skyrail-kuranda",
+   "ride": null,
+   "shows": "Una cabina del teleférico Skyrail sobre la selva",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "skyrail-kuranda-1.jpg": {
+   "park": "skyrail-kuranda",
+   "ride": null,
+   "shows": "Las cataratas Barron vistas desde el Skyrail",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "skyrail-kuranda-2.jpg": {
+   "park": "skyrail-kuranda",
+   "ride": null,
+   "shows": "Una cabina del Skyrail en una de sus estaciones",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "hartleys-crocodile-adventures-portada.jpg": {
+   "park": "hartleys-crocodile-adventures",
+   "ride": null,
+   "shows": "Un cocodrilo asoma en el agua en Hartley's Crocodile Adventures",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "hartleys-crocodile-adventures-1.jpg": {
+   "park": "hartleys-crocodile-adventures",
+   "ride": null,
+   "shows": "Una pitón verde en Hartley's Crocodile Adventures",
+   "width": 1200,
+   "height": 767,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "wai-o-tapu-portada.jpg": {
+   "park": "wai-o-tapu",
+   "ride": null,
+   "shows": "Las pozas termales de colores del centro de Wai-O-Tapu",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "wai-o-tapu-1.jpg": {
+   "park": "wai-o-tapu",
+   "ride": null,
+   "shows": "Una laguna verde entre rocas en Wai-O-Tapu",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "wai-o-tapu-2.jpg": {
+   "park": "wai-o-tapu",
+   "ride": null,
+   "shows": "La Artist's Palette de Wai-O-Tapu, con sus tonos amarillos y verdes",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "crocosaurus-cove-portada.jpg": {
+   "park": "crocosaurus-cove",
+   "ride": null,
+   "shows": "Un cocodrilo de agua salada tras el cristal en Crocosaurus Cove",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "crocosaurus-cove-1.jpg": {
+   "park": "crocosaurus-cove",
+   "ride": null,
+   "shows": "La entrada de Crocosaurus Cove en el centro de Darwin",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "moominvalley-park-portada.jpg": {
+   "park": "moominvalley-park",
+   "ride": null,
+   "shows": "La casa azul de los Moomin en Moominvalley Park",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "moominvalley-park-1.jpg": {
+   "park": "moominvalley-park",
+   "ride": null,
+   "shows": "La entrada de Moominvalley Park, con forma de libro",
+   "width": 1200,
+   "height": 801,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "moominvalley-park-2.jpg": {
+   "park": "moominvalley-park",
+   "ride": null,
+   "shows": "El faro junto al lago de Moominvalley Park",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "fukui-dinosaur-museum-portada.jpg": {
+   "park": "fukui-dinosaur-museum",
+   "ride": null,
+   "shows": "El dinosaurio con bata blanca y la cúpula del Museo de Dinosaurios de Fukui",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "fukui-dinosaur-museum-1.jpg": {
+   "park": "fukui-dinosaur-museum",
+   "ride": null,
+   "shows": "El edificio plateado del museo de Fukui",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "fukui-dinosaur-museum-2.jpg": {
+   "park": "fukui-dinosaur-museum",
+   "ride": null,
+   "shows": "Visitantes buscando fósiles en la zona de excavación del museo de Fukui",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "n-seoul-tower-portada.jpg": {
+   "park": "n-seoul-tower",
+   "ride": null,
+   "shows": "La N Seoul Tower sobre el monte Namsan, en Seúl",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "n-seoul-tower-1.jpg": {
+   "park": "n-seoul-tower",
+   "ride": null,
+   "shows": "La N Seoul Tower iluminada, con el puente Banpo en primer plano",
+   "width": 1200,
+   "height": 814,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "n-seoul-tower-2.jpg": {
+   "park": "n-seoul-tower",
+   "ride": null,
+   "shows": "Seúl y los bosques de Namsan vistos desde la torre",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "railway-museum-saitama-portada.jpg": {
+   "park": "railway-museum-saitama",
+   "ride": null,
+   "shows": "Vagones históricos junto a un andén en el Museo del Ferrocarril de Ōmiya",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "railway-museum-saitama-1.jpg": {
+   "park": "railway-museum-saitama",
+   "ride": null,
+   "shows": "El interior de madera de un vagón antiguo del museo",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "railway-museum-saitama-2.jpg": {
+   "park": "railway-museum-saitama",
+   "ride": null,
+   "shows": "El vestíbulo del Museo del Ferrocarril",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "nmns-taichung-portada.jpg": {
+   "park": "nmns-taichung",
+   "ride": null,
+   "shows": "La sala de los dinosaurios del Museo Nacional de Ciencias Naturales de Taichung",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "nmns-taichung-1.jpg": {
+   "park": "nmns-taichung",
+   "ride": null,
+   "shows": "Una gran escultura de madera en una sala del museo",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "nmns-taichung-2.jpg": {
+   "park": "nmns-taichung",
+   "ride": null,
+   "shows": "La recreación de una botica tradicional china en el museo",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "museum-of-aeronautical-science-narita-portada.jpg": {
+   "park": "museum-of-aeronautical-science-narita",
+   "ride": null,
+   "shows": "El edificio cilíndrico del Museo de Ciencias Aeronáuticas de Narita",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "museum-of-aeronautical-science-narita-1.jpg": {
+   "park": "museum-of-aeronautical-science-narita",
+   "ride": null,
+   "shows": "Aviones expuestos al aire libre vistos desde la torre del museo",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "museum-of-aeronautical-science-narita-2.jpg": {
+   "park": "museum-of-aeronautical-science-narita",
+   "ride": null,
+   "shows": "La maqueta de un gran avión de pasajeros en la sala central",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "shinagawa-aquarium-portada.jpg": {
+   "park": "shinagawa-aquarium",
+   "ride": null,
+   "shows": "El túnel submarino del acuario de Shinagawa",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "shinagawa-aquarium-1.jpg": {
+   "park": "shinagawa-aquarium",
+   "ride": null,
+   "shows": "Las figuras de pingüinos junto al lago del acuario de Shinagawa",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "shinagawa-aquarium-2.jpg": {
+   "park": "shinagawa-aquarium",
+   "ride": null,
+   "shows": "El acuario de Shinagawa visto desde el parque",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "hakone-yunessun-portada.jpg": {
+   "park": "hakone-yunessun",
+   "ride": null,
+   "shows": "El edificio de Hakone Kowakien Yunessun",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "hakone-yunessun-1.jpg": {
+   "park": "hakone-yunessun",
+   "ride": null,
+   "shows": "La entrada de Yunessun con su cartel",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "ryukyu-mura-portada.jpg": {
+   "park": "ryukyu-mura",
+   "ride": null,
+   "shows": "La entrada de Ryukyu Mura, con sus tejados rojos",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "ryukyu-mura-1.jpg": {
+   "park": "ryukyu-mura",
+   "ride": null,
+   "shows": "Actores con trajes de la corte de Ryukyu en Ryukyu Mura",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "ryukyu-mura-2.jpg": {
+   "park": "ryukyu-mura",
+   "ride": null,
+   "shows": "El interior de una casa tradicional en Ryukyu Mura",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "anpanman-museum-yokohama-portada.jpg": {
+   "park": "anpanman-museum-yokohama",
+   "ride": null,
+   "shows": "El Museo de Anpanman de Yokohama y la figura gigante del personaje",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "anpanman-museum-yokohama-1.jpg": {
+   "park": "anpanman-museum-yokohama",
+   "ride": null,
+   "shows": "La escalera de colores de la entrada del Museo de Anpanman",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "otsuka-museum-of-art-portada.jpg": {
+   "park": "otsuka-museum-of-art",
+   "ride": null,
+   "shows": "El Museo de Arte Otsuka desde el aire, entre bosque y mar",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "otsuka-museum-of-art-1.jpg": {
+   "park": "otsuka-museum-of-art",
+   "ride": null,
+   "shows": "El estanque de nenúfares inspirado en Monet del Museo Otsuka",
+   "width": 1200,
+   "height": 802,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "otsuka-museum-of-art-2.jpg": {
+   "park": "otsuka-museum-of-art",
+   "ride": null,
+   "shows": "El jardín del Museo de Arte Otsuka",
+   "width": 1200,
+   "height": 803,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
   }
  }
 }
