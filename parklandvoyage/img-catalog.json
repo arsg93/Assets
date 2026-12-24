@@ -26342,7 +26342,7 @@
   "parque-das-aves-portada.jpg": {
    "park": "parque-das-aves",
    "ride": null,
-   "shows": "Un tucán toco en el Parque das Aves de Foz do Iguaçu",
+   "shows": "La entrada del Parque das Aves, en Foz do Iguaçu, en 2011",
    "width": 1600,
    "height": 900,
    "orientation": "horizontal",
@@ -26355,7 +26355,7 @@
   "parque-das-aves-1.jpg": {
    "park": "parque-das-aves",
    "ride": null,
-   "shows": "Un pájaro en el aviario de selva del Parque das Aves",
+   "shows": "Un ibis escarlata en el Parque das Aves, en 2025",
    "width": 1200,
    "height": 900,
    "orientation": "horizontal",
@@ -26368,7 +26368,7 @@
   "parque-das-aves-2.jpg": {
    "park": "parque-das-aves",
    "ride": null,
-   "shows": "Un tucán en una rama del aviario del Parque das Aves",
+   "shows": "Flamencos en el Parque das Aves, en 2012",
    "width": 1200,
    "height": 900,
    "orientation": "horizontal",
@@ -33066,6 +33066,5375 @@
    "shows": "Los rascacielos de Chicago desde lo alto del edificio de 360 CHICAGO",
    "width": 1200,
    "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "bernabeu-tour-portada.jpg": {
+   "park": "bernabeu-tour",
+   "ride": null,
+   "shows": "El interior del estadio Santiago Bernabéu después de la reforma, con la nueva cubierta",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "bernabeu-tour-1.jpg": {
+   "park": "bernabeu-tour",
+   "ride": null,
+   "shows": "El campo y las gradas del Bernabéu vistos desde arriba",
+   "width": 1200,
+   "height": 903,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "bernabeu-tour-2.jpg": {
+   "park": "bernabeu-tour",
+   "ride": null,
+   "shows": "Los banquillos del Bernabéu en 2014, antes de la reforma",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "barca-museum-portada.jpg": {
+   "park": "barca-museum",
+   "ride": null,
+   "shows": "Las gradas del Camp Nou en 2009, antes de las obras",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "barca-museum-1.jpg": {
+   "park": "barca-museum",
+   "ride": null,
+   "shows": "Trofeos de La Liga en una vitrina del museo del FC Barcelona",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "barca-museum-2.jpg": {
+   "park": "barca-museum",
+   "ride": null,
+   "shows": "El trofeo de la Supercopa de la UEFA en el museo del FC Barcelona",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "teleferic-montjuic-portada.jpg": {
+   "park": "teleferic-montjuic",
+   "ride": null,
+   "shows": "Las cabinas del Teleférico de Montjuïc con Barcelona al fondo",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "teleferic-montjuic-1.jpg": {
+   "park": "teleferic-montjuic",
+   "ride": null,
+   "shows": "Una cabina del teleférico entrando en la estación inferior",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "teleferic-montjuic-2.jpg": {
+   "park": "teleferic-montjuic",
+   "ride": null,
+   "shows": "Una cabina del Teleférico de Montjuïc sobre la ciudad",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "museu-ciencies-valencia-portada.jpg": {
+   "park": "museu-ciencies-valencia",
+   "ride": null,
+   "shows": "El Museu de les Ciències de Valencia reflejado en el agua",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "museu-ciencies-valencia-1.jpg": {
+   "park": "museu-ciencies-valencia",
+   "ride": null,
+   "shows": "La fachada del Museu de les Ciències",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "museu-ciencies-valencia-2.jpg": {
+   "park": "museu-ciencies-valencia",
+   "ride": null,
+   "shows": "La estructura blanca del museo y la del Ágora",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "park-guell-portada.jpg": {
+   "park": "park-guell",
+   "ride": null,
+   "shows": "Los dos pabellones de la entrada del Park Güell y Barcelona al fondo",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "park-guell-1.jpg": {
+   "park": "park-guell",
+   "ride": null,
+   "shows": "La escalinata de la entrada del Park Güell con visitantes",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "park-guell-2.jpg": {
+   "park": "park-guell",
+   "ride": null,
+   "shows": "La plaza del Park Güell con vistas a la ciudad",
+   "width": 1200,
+   "height": 795,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "mirador-torre-glories-portada.jpg": {
+   "park": "mirador-torre-glories",
+   "ride": null,
+   "shows": "La Torre Glòries de Barcelona",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "mirador-torre-glories-1.jpg": {
+   "park": "mirador-torre-glories",
+   "ride": null,
+   "shows": "La entrada principal de la Torre Glòries en la avenida Diagonal",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "mirador-torre-glories-2.jpg": {
+   "park": "mirador-torre-glories",
+   "ride": null,
+   "shows": "Los cubos de colores al pie de la Torre Glòries",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "museo-de-cera-barcelona-portada.jpg": {
+   "park": "museo-de-cera-barcelona",
+   "ride": null,
+   "shows": "El edificio del Museo de Cera de Barcelona, una antigua sede bancaria",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "museo-de-cera-barcelona-1.jpg": {
+   "park": "museo-de-cera-barcelona",
+   "ride": null,
+   "shows": "La fachada curva del Museo de Cera de Barcelona",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "museo-de-cera-barcelona-2.jpg": {
+   "park": "museo-de-cera-barcelona",
+   "ride": null,
+   "shows": "La parte superior del edificio del Museo de Cera",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "tower-bridge-portada.jpg": {
+   "park": "tower-bridge",
+   "ride": null,
+   "shows": "Tower Bridge visto desde el Támesis",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "tower-bridge-1.jpg": {
+   "park": "tower-bridge",
+   "ride": null,
+   "shows": "La sala de máquinas victoriana de Tower Bridge",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "tower-bridge-2.jpg": {
+   "park": "tower-bridge",
+   "ride": null,
+   "shows": "Tower Bridge con el rascacielos The Shard detrás",
+   "width": 1200,
+   "height": 797,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "anfield-portada.jpg": {
+   "park": "anfield",
+   "ride": null,
+   "shows": "El estadio de Anfield visto desde el aire en 2023",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "anfield-1.jpg": {
+   "park": "anfield",
+   "ride": null,
+   "shows": "El campo y las gradas de Anfield",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "anfield-2.jpg": {
+   "park": "anfield",
+   "ride": null,
+   "shows": "El cartel «This is Anfield»",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "emirates-stadium-portada.jpg": {
+   "park": "emirates-stadium",
+   "ride": null,
+   "shows": "El campo y las gradas del Emirates Stadium",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "emirates-stadium-1.jpg": {
+   "park": "emirates-stadium",
+   "ride": null,
+   "shows": "El vestuario del Arsenal en el Emirates Stadium",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "emirates-stadium-2.jpg": {
+   "park": "emirates-stadium",
+   "ride": null,
+   "shows": "El exterior del Emirates Stadium",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "stamford-bridge-portada.jpg": {
+   "park": "stamford-bridge",
+   "ride": null,
+   "shows": "Stamford Bridge visto desde el aire",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "stamford-bridge-1.jpg": {
+   "park": "stamford-bridge",
+   "ride": null,
+   "shows": "Las gradas de Stamford Bridge vacías",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "stamford-bridge-2.jpg": {
+   "park": "stamford-bridge",
+   "ride": null,
+   "shows": "Los asientos de los banquillos de Stamford Bridge",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "ifs-cloud-cable-car-portada.jpg": {
+   "park": "london-cable-car",
+   "ride": null,
+   "shows": "El teleférico de Londres sobre el Támesis en 2023",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "ifs-cloud-cable-car-1.jpg": {
+   "park": "london-cable-car",
+   "ride": null,
+   "shows": "Las cabinas del teleférico vistas desde abajo, junto a la estación Royal Docks",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "ifs-cloud-cable-car-2.jpg": {
+   "park": "london-cable-car",
+   "ride": null,
+   "shows": "Una cabina en la estación del teleférico de Londres",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "eden-project-portada.jpg": {
+   "park": "eden-project",
+   "ride": null,
+   "shows": "Las cúpulas de los biomas del Eden Project",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "eden-project-1.jpg": {
+   "park": "eden-project",
+   "ride": null,
+   "shows": "Los biomas del Eden Project entre los jardines",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "eden-project-2.jpg": {
+   "park": "eden-project",
+   "ride": null,
+   "shows": "Un estanque con nenúfares gigantes en el Eden Project",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "scotch-whisky-experience-portada.jpg": {
+   "park": "scotch-whisky-experience",
+   "ride": null,
+   "shows": "La tienda de The Scotch Whisky Experience, con una mesa redonda de botellas en miniatura",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "scotch-whisky-experience-1.jpg": {
+   "park": "scotch-whisky-experience",
+   "ride": null,
+   "shows": "Una pared con fotografías y carteles antiguos en The Scotch Whisky Experience",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "scotch-whisky-experience-2.jpg": {
+   "park": "scotch-whisky-experience",
+   "ride": null,
+   "shows": "La calle de Edimburgo donde está The Scotch Whisky Experience",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "eiffel-tower-portada.jpg": {
+   "park": "eiffel-tower",
+   "ride": null,
+   "shows": "La Torre Eiffel y los tejados de París en mayo de 2024",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "eiffel-tower-1.jpg": {
+   "park": "eiffel-tower",
+   "ride": null,
+   "shows": "La estructura de la Torre Eiffel vista desde la primera planta",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "eiffel-tower-2.jpg": {
+   "park": "eiffel-tower",
+   "ride": null,
+   "shows": "La Torre Eiffel desde el Campo de Marte",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "catacombes-paris-portada.jpg": {
+   "park": "catacombes-paris",
+   "ride": null,
+   "shows": "Una galería del osario de las Catacumbas de París",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "catacombes-paris-1.jpg": {
+   "park": "catacombes-paris",
+   "ride": null,
+   "shows": "Una de las salas de la entrada de las Catacumbas de París",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "catacombes-paris-2.jpg": {
+   "park": "catacombes-paris",
+   "ride": null,
+   "shows": "Una inscripción entre los huesos del osario de las Catacumbas",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "stade-de-france-portada.jpg": {
+   "park": "stade-de-france",
+   "ride": null,
+   "shows": "El interior del Stade de France antes de un partido en 2024",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "stade-de-france-1.jpg": {
+   "park": "stade-de-france",
+   "ride": null,
+   "shows": "El Stade de France durante un partido de la selección francesa en 2024",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "cite-du-vin-portada.jpg": {
+   "park": "cite-du-vin",
+   "ride": null,
+   "shows": "El Garona y el puente Jacques-Chaban-Delmas vistos desde la Cité du Vin",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "cite-du-vin-1.jpg": {
+   "park": "cite-du-vin",
+   "ride": null,
+   "shows": "Una sala de la exposición permanente de la Cité du Vin",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "cite-du-vin-2.jpg": {
+   "park": "cite-du-vin",
+   "ride": null,
+   "shows": "Un espacio con luces de la exposición de la Cité du Vin",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "panoptikum-hamburg-portada.jpg": {
+   "park": "panoptikum-hamburg",
+   "ride": null,
+   "shows": "La entrada del Panoptikum de Hamburgo en Spielbudenplatz",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "panoptikum-hamburg-1.jpg": {
+   "park": "panoptikum-hamburg",
+   "ride": null,
+   "shows": "La fachada del Panoptikum en el barrio de St. Pauli",
+   "width": 1200,
+   "height": 960,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "naturkundemuseum-berlin-portada.jpg": {
+   "park": "naturkundemuseum-berlin",
+   "ride": null,
+   "shows": "El esqueleto de un Kentrosaurus en el Museum für Naturkunde de Berlín",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "naturkundemuseum-berlin-1.jpg": {
+   "park": "naturkundemuseum-berlin",
+   "ride": null,
+   "shows": "La cabeza y el cuello del Giraffatitan del Museum für Naturkunde",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "naturkundemuseum-berlin-2.jpg": {
+   "park": "naturkundemuseum-berlin",
+   "ride": null,
+   "shows": "La cabeza del Diplodocus del Museum für Naturkunde",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "allianz-arena-portada.jpg": {
+   "park": "allianz-arena",
+   "ride": null,
+   "shows": "La fachada blanca del Allianz Arena",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "allianz-arena-1.jpg": {
+   "park": "allianz-arena",
+   "ride": null,
+   "shows": "Los paneles de la fachada del Allianz Arena de cerca",
+   "width": 1200,
+   "height": 906,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "allianz-arena-2.jpg": {
+   "park": "allianz-arena",
+   "ride": null,
+   "shows": "El Allianz Arena visto desde la estación de metro de Fröttmaning",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "hohensalzburg-portada.jpg": {
+   "park": "hohensalzburg",
+   "ride": null,
+   "shows": "La fortaleza de Hohensalzburg sobre la ciudad de Salzburgo",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "hohensalzburg-1.jpg": {
+   "park": "hohensalzburg",
+   "ride": null,
+   "shows": "Hohensalzburg vista desde los prados en 2024",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "hohensalzburg-2.jpg": {
+   "park": "hohensalzburg",
+   "ride": null,
+   "shows": "Los muros de la fortaleza de Hohensalzburg desde abajo",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "pilatus-portada.jpg": {
+   "park": "pilatus",
+   "ride": null,
+   "shows": "Un tren cremallera del Pilatus en el túnel de la pared de roca",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "pilatus-1.jpg": {
+   "park": "pilatus",
+   "ride": null,
+   "shows": "El interior de un vagón del tren cremallera del Pilatus en 2024",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "pilatus-2.jpg": {
+   "park": "pilatus",
+   "ride": null,
+   "shows": "La cumbre del Pilatus entre nubes",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "scheepvaartmuseum-portada.jpg": {
+   "park": "scheepvaartmuseum",
+   "ride": null,
+   "shows": "El museo marítimo de Ámsterdam con la réplica del barco Amsterdam",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "scheepvaartmuseum-1.jpg": {
+   "park": "scheepvaartmuseum",
+   "ride": null,
+   "shows": "La cubierta de cristal del patio del museo marítimo",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "scheepvaartmuseum-2.jpg": {
+   "park": "scheepvaartmuseum",
+   "ride": null,
+   "shows": "El sótano abovedado del museo marítimo de Ámsterdam",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "kinderdijk-portada.jpg": {
+   "park": "kinderdijk",
+   "ride": null,
+   "shows": "Los molinos de Kinderdijk junto al canal",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "kinderdijk-1.jpg": {
+   "park": "kinderdijk",
+   "ride": null,
+   "shows": "Visitantes en el camino entre los molinos de Kinderdijk",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "kinderdijk-2.jpg": {
+   "park": "kinderdijk",
+   "ride": null,
+   "shows": "Molinos de Kinderdijk reflejados en el agua",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "choco-story-brugge-portada.jpg": {
+   "park": "choco-story-brugge",
+   "ride": null,
+   "shows": "Una sala de Choco-Story Brugge con figuras y herramientas",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "choco-story-brugge-1.jpg": {
+   "park": "choco-story-brugge",
+   "ride": null,
+   "shows": "Una vitrina con chocolateras en Choco-Story Brugge",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "choco-story-brugge-2.jpg": {
+   "park": "choco-story-brugge",
+   "ride": null,
+   "shows": "Vainas de cacao conservadas en Choco-Story Brugge",
+   "width": 1200,
+   "height": 778,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "livraria-lello-portada.jpg": {
+   "park": "livraria-lello",
+   "ride": null,
+   "shows": "La escalera de la librería Lello",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "livraria-lello-1.jpg": {
+   "park": "livraria-lello",
+   "ride": null,
+   "shows": "Las estanterías de madera de la librería Lello",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "livraria-lello-2.jpg": {
+   "park": "livraria-lello",
+   "ride": null,
+   "shows": "Detalle de la madera tallada de la librería Lello",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "szechenyi-baths-portada.jpg": {
+   "park": "szechenyi-baths",
+   "ride": null,
+   "shows": "Las piscinas al aire libre de los baños Széchenyi",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "szechenyi-baths-1.jpg": {
+   "park": "szechenyi-baths",
+   "ride": null,
+   "shows": "La cúpula de uno de los vestíbulos de los baños Széchenyi",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "szechenyi-baths-2.jpg": {
+   "park": "szechenyi-baths",
+   "ride": null,
+   "shows": "La fachada amarilla de los baños Széchenyi",
+   "width": 1200,
+   "height": 798,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "fenway-park-portada.jpg": {
+   "park": "fenway-park",
+   "ride": null,
+   "shows": "El campo de Fenway Park desde la grada",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "fenway-park-1.jpg": {
+   "park": "fenway-park",
+   "ride": null,
+   "shows": "El Green Monster de Fenway Park con la lona puesta en el campo",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "fenway-park-2.jpg": {
+   "park": "fenway-park",
+   "ride": null,
+   "shows": "El exterior de Fenway Park",
+   "width": 1200,
+   "height": 813,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "view-boston-portada.jpg": {
+   "park": "view-boston",
+   "ride": null,
+   "shows": "Vista aérea de Back Bay con el rascacielos Prudential Tower",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "view-boston-1.jpg": {
+   "park": "view-boston",
+   "ride": null,
+   "shows": "El Prudential Tower, donde está View Boston, desde la calle",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "view-boston-2.jpg": {
+   "park": "view-boston",
+   "ride": null,
+   "shows": "El barrio de Back Bay y el Prudential Tower al atardecer",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "eastern-state-penitentiary-portada.jpg": {
+   "park": "eastern-state-penitentiary",
+   "ride": null,
+   "shows": "Una galería de celdas de Eastern State Penitentiary",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "eastern-state-penitentiary-1.jpg": {
+   "park": "eastern-state-penitentiary",
+   "ride": null,
+   "shows": "La silla del barbero de la antigua cárcel",
+   "width": 1200,
+   "height": 802,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "eastern-state-penitentiary-2.jpg": {
+   "park": "eastern-state-penitentiary",
+   "ride": null,
+   "shows": "El muro exterior de Eastern State Penitentiary",
+   "width": 1200,
+   "height": 903,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "mob-museum-portada.jpg": {
+   "park": "mob-museum",
+   "ride": null,
+   "shows": "El edificio de The Mob Museum, antiguo juzgado de Las Vegas",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "mob-museum-1.jpg": {
+   "park": "mob-museum",
+   "ride": null,
+   "shows": "Una vitrina de The Mob Museum con armas y objetos",
+   "width": 1200,
+   "height": 843,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "mob-museum-2.jpg": {
+   "park": "mob-museum",
+   "ride": null,
+   "shows": "La fachada de The Mob Museum iluminada en 2025",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "genting-awana-skyway-portada.jpg": {
+   "park": "genting-awana-skyway",
+   "ride": null,
+   "shows": "Las cabinas de un teleférico de Genting Highlands sobre la selva",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "genting-awana-skyway-1.jpg": {
+   "park": "genting-awana-skyway",
+   "ride": null,
+   "shows": "Una estación del teleférico de Genting en Resorts World",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "genting-awana-skyway-2.jpg": {
+   "park": "genting-awana-skyway",
+   "ride": null,
+   "shows": "La niebla y la selva desde un teleférico de Genting Highlands",
+   "width": 1200,
+   "height": 803,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "singapore-cable-car-portada.jpg": {
+   "park": "singapore-cable-car",
+   "ride": null,
+   "shows": "Cabinas del Singapore Cable Car en la línea de Sentosa",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "singapore-cable-car-1.jpg": {
+   "park": "singapore-cable-car",
+   "ride": null,
+   "shows": "Una cabina de la línea de Sentosa en la estación",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "singapore-cable-car-2.jpg": {
+   "park": "singapore-cable-car",
+   "ride": null,
+   "shows": "El interior de una cabina SkyOrb con suelo de cristal",
+   "width": 1200,
+   "height": 676,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sun-world-ba-den-portada.jpg": {
+   "park": "sun-world-ba-den",
+   "ride": null,
+   "shows": "Una cabina del teleférico sobre la ladera del monte Bà Đen",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sun-world-ba-den-1.jpg": {
+   "park": "sun-world-ba-den",
+   "ride": null,
+   "shows": "La estatua del Buda Maitreya en el monte Bà Đen",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sun-world-ba-den-2.jpg": {
+   "park": "sun-world-ba-den",
+   "ride": null,
+   "shows": "El interior de la estación Bà Đen del teleférico",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "tokyo-city-view-portada.jpg": {
+   "park": "tokyo-city-view",
+   "ride": null,
+   "shows": "El mirador interior de Tokyo City View en 2023",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "tokyo-city-view-1.jpg": {
+   "park": "tokyo-city-view",
+   "ride": null,
+   "shows": "La Torre de Tokio vista desde Tokyo City View",
+   "width": 1200,
+   "height": 878,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "tokyo-city-view-2.jpg": {
+   "park": "tokyo-city-view",
+   "ride": null,
+   "shows": "Visitantes mirando Tokio desde Tokyo City View",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "the-top-penang-portada.jpg": {
+   "park": "the-top-penang",
+   "ride": null,
+   "shows": "La torre KOMTAR de George Town, donde está The TOP",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "the-top-penang-1.jpg": {
+   "park": "the-top-penang",
+   "ride": null,
+   "shows": "George Town y la torre KOMTAR desde el aire",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "the-top-penang-2.jpg": {
+   "park": "the-top-penang",
+   "ride": null,
+   "shows": "La entrada del centro comercial KOMTAR",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "fukuoka-tower-portada.jpg": {
+   "park": "fukuoka-tower",
+   "ride": null,
+   "shows": "La torre de Fukuoka desde el parque de Seaside Momochi",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "fukuoka-tower-1.jpg": {
+   "park": "fukuoka-tower",
+   "ride": null,
+   "shows": "La playa de Momochi con la torre de Fukuoka",
+   "width": 1200,
+   "height": 797,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "fukuoka-tower-2.jpg": {
+   "park": "fukuoka-tower",
+   "ride": null,
+   "shows": "El «santuario de los enamorados» en el mirador de la torre",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sun-moon-lake-ropeway-portada.jpg": {
+   "park": "sun-moon-lake-ropeway",
+   "ride": null,
+   "shows": "Las cabinas del teleférico del lago del Sol y la Luna sobre el bosque",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sun-moon-lake-ropeway-1.jpg": {
+   "park": "sun-moon-lake-ropeway",
+   "ride": null,
+   "shows": "La estación del teleférico vista desde el lago",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sun-moon-lake-ropeway-2.jpg": {
+   "park": "sun-moon-lake-ropeway",
+   "ride": null,
+   "shows": "El lago del Sol y la Luna visto desde la pagoda Ci'en",
+   "width": 1200,
+   "height": 739,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "hong-kong-observation-wheel-portada.jpg": {
+   "park": "hong-kong-observation-wheel",
+   "ride": null,
+   "shows": "La noria de Hong Kong y los edificios de Central en 2026",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "hong-kong-observation-wheel-1.jpg": {
+   "park": "hong-kong-observation-wheel",
+   "ride": null,
+   "shows": "Una cabina de la noria de Hong Kong",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "hong-kong-observation-wheel-2.jpg": {
+   "park": "hong-kong-observation-wheel",
+   "ride": null,
+   "shows": "La noria de Hong Kong en el paseo marítimo de Central",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "blueline-park-busan-portada.jpg": {
+   "park": "blueline-park-busan",
+   "ride": null,
+   "shows": "Las cabinas de la Sky Capsule de Haeundae Blueline Park junto al mar de Busan",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "kobe-nunobiki-herb-gardens-portada.jpg": {
+   "park": "kobe-nunobiki-herb-gardens",
+   "ride": null,
+   "shows": "El edificio de estilo europeo de los jardines Nunobiki",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "kobe-nunobiki-herb-gardens-1.jpg": {
+   "park": "kobe-nunobiki-herb-gardens",
+   "ride": null,
+   "shows": "Los invernaderos y Kobe en otoño desde los jardines",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "kobe-nunobiki-herb-gardens-2.jpg": {
+   "park": "kobe-nunobiki-herb-gardens",
+   "ride": null,
+   "shows": "Un campo de flores de los jardines Nunobiki",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "fuji-panoramic-ropeway-portada.jpg": {
+   "park": "fuji-panoramic-ropeway",
+   "ride": null,
+   "shows": "La cabina del teleférico sobre el lago Kawaguchi",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "fuji-panoramic-ropeway-1.jpg": {
+   "park": "fuji-panoramic-ropeway",
+   "ride": null,
+   "shows": "El lago Kawaguchi visto desde el teleférico",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "fuji-panoramic-ropeway-2.jpg": {
+   "park": "fuji-panoramic-ropeway",
+   "ride": null,
+   "shows": "El teleférico entre los árboles en otoño",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "macau-eiffel-tower-portada.jpg": {
+   "park": "macau-eiffel-tower",
+   "ride": null,
+   "shows": "La Torre Eiffel de The Parisian Macao y los hoteles de Cotai al atardecer",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "macau-eiffel-tower-1.jpg": {
+   "park": "macau-eiffel-tower",
+   "ride": null,
+   "shows": "La Torre Eiffel de The Parisian Macao de día",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "macau-eiffel-tower-2.jpg": {
+   "park": "macau-eiffel-tower",
+   "ride": null,
+   "shows": "La Torre Eiffel de Macao iluminada en diciembre de 2025",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "skyhelix-sentosa-portada.jpg": {
+   "park": "skyhelix-sentosa",
+   "ride": null,
+   "shows": "La isla de Sentosa vista desde el aire",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "skyhelix-sentosa-1.jpg": {
+   "park": "skyhelix-sentosa",
+   "ride": null,
+   "shows": "Singapur visto desde el mirador de Imbiah, en Sentosa",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "menara-taming-sari-portada.jpg": {
+   "park": "menara-taming-sari",
+   "ride": null,
+   "shows": "La torre Menara Taming Sari sobre los tejados de Malaca",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "menara-taming-sari-1.jpg": {
+   "park": "menara-taming-sari",
+   "ride": null,
+   "shows": "La cabina giratoria de Menara Taming Sari",
+   "width": 1200,
+   "height": 763,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "menara-taming-sari-2.jpg": {
+   "park": "menara-taming-sari",
+   "ride": null,
+   "shows": "El cartel de Menara Taming Sari al pie de la torre",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "kouri-ocean-tower-portada.jpg": {
+   "park": "kouri-ocean-tower",
+   "ride": null,
+   "shows": "El puente de Kouri visto desde Kouri Ocean Tower",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "kouri-ocean-tower-1.jpg": {
+   "park": "kouri-ocean-tower",
+   "ride": null,
+   "shows": "El puente de Kouri, de camino a la isla",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sapporo-tv-tower-portada.jpg": {
+   "park": "sapporo-tv-tower",
+   "ride": null,
+   "shows": "La torre de televisión de Sapporo y el parque Odori",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sapporo-tv-tower-1.jpg": {
+   "park": "sapporo-tv-tower",
+   "ride": null,
+   "shows": "La torre de televisión de Sapporo con nieve",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sapporo-tv-tower-2.jpg": {
+   "park": "sapporo-tv-tower",
+   "ride": null,
+   "shows": "La torre de televisión de Sapporo al anochecer",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "museo-de-cera-madrid-portada.jpg": {
+   "park": "museo-de-cera-madrid",
+   "ride": null,
+   "shows": "Las figuras de los Beatles en el Museo de Cera de Madrid, en 2013",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "museo-de-cera-madrid-1.jpg": {
+   "park": "museo-de-cera-madrid",
+   "ride": null,
+   "shows": "La figura de Miguel de Cervantes escribiendo",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "museo-de-cera-madrid-2.jpg": {
+   "park": "museo-de-cera-madrid",
+   "ride": null,
+   "shows": "Figuras de personajes históricos en una sala del museo, en 2008",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "real-mary-kings-close-portada.jpg": {
+   "park": "real-mary-kings-close",
+   "ride": null,
+   "shows": "La Royal Mile de Edimburgo: The Real Mary King's Close está debajo de sus edificios",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "real-mary-kings-close-1.jpg": {
+   "park": "real-mary-kings-close",
+   "ride": null,
+   "shows": "La High Street con la catedral de St Giles, a un paso de la entrada",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "real-mary-kings-close-2.jpg": {
+   "park": "real-mary-kings-close",
+   "ride": null,
+   "shows": "La High Street de Edimburgo de noche",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "confluences-lyon-portada.jpg": {
+   "park": "confluences-lyon",
+   "ride": null,
+   "shows": "La confluencia del Ródano y la Saona vista desde dentro del Musée des Confluences",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "confluences-lyon-1.jpg": {
+   "park": "confluences-lyon",
+   "ride": null,
+   "shows": "Aparatos antiguos expuestos en una vitrina del museo",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "confluences-lyon-2.jpg": {
+   "park": "confluences-lyon",
+   "ride": null,
+   "shows": "El punto donde se juntan el Ródano y la Saona, junto al museo",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "olympiastadion-berlin-portada.jpg": {
+   "park": "olympiastadion-berlin",
+   "ride": null,
+   "shows": "La puerta olímpica del Olympiastadion de Berlín, con los cinco aros entre las dos torres",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "olympiastadion-berlin-1.jpg": {
+   "park": "olympiastadion-berlin",
+   "ride": null,
+   "shows": "Las gradas y la pista azul del Olympiastadion",
+   "width": 1200,
+   "height": 899,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "olympiastadion-berlin-2.jpg": {
+   "park": "olympiastadion-berlin",
+   "ride": null,
+   "shows": "El Olympiastadion visto desde el aire",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "deutsches-technikmuseum-portada.jpg": {
+   "park": "deutsches-technikmuseum",
+   "ride": null,
+   "shows": "El Deutsches Technikmuseum desde el aire, con el avión del puente aéreo en la terraza",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "deutsches-technikmuseum-1.jpg": {
+   "park": "deutsches-technikmuseum",
+   "ride": null,
+   "shows": "Los restos de una avioneta Dornier Do 27 en el museo",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "deutsches-technikmuseum-2.jpg": {
+   "park": "deutsches-technikmuseum",
+   "ride": null,
+   "shows": "El antiguo depósito de locomotoras de la estación Anhalter, con su torre de agua",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "maritimes-museum-hamburg-portada.jpg": {
+   "park": "maritimes-museum-hamburg",
+   "ride": null,
+   "shows": "El Internationales Maritimes Museum, en un almacén de ladrillo de la HafenCity",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "maritimes-museum-hamburg-1.jpg": {
+   "park": "maritimes-museum-hamburg",
+   "ride": null,
+   "shows": "La hélice de barco que hay delante de la entrada del museo",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "maritimes-museum-hamburg-2.jpg": {
+   "park": "maritimes-museum-hamburg",
+   "ride": null,
+   "shows": "La planta baja del museo, con las escaleras y las galerías",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "cap-san-diego-portada.jpg": {
+   "park": "cap-san-diego",
+   "ride": null,
+   "shows": "El barco museo Cap San Diego en el puerto de Hamburgo",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "cap-san-diego-1.jpg": {
+   "park": "cap-san-diego",
+   "ride": null,
+   "shows": "Un bote salvavidas en la cubierta del Cap San Diego",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "cap-san-diego-2.jpg": {
+   "park": "cap-san-diego",
+   "ride": null,
+   "shows": "El mástil y los ventiladores del barco vistos desde cubierta",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "fernsehturm-stuttgart-portada.jpg": {
+   "park": "fernsehturm-stuttgart",
+   "ride": null,
+   "shows": "La Fernsehturm de Stuttgart vista desde abajo",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "fernsehturm-stuttgart-1.jpg": {
+   "park": "fernsehturm-stuttgart",
+   "ride": null,
+   "shows": "La antena de la torre vista desde la plataforma",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "fernsehturm-stuttgart-2.jpg": {
+   "park": "fernsehturm-stuttgart",
+   "ride": null,
+   "shows": "Uno de los focos de luz de la torre",
+   "width": 1200,
+   "height": 898,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "rheinturm-portada.jpg": {
+   "park": "rheinturm",
+   "ride": null,
+   "shows": "La Rheinturm de Düsseldorf junto al Rin, con los edificios del Medienhafen",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "rheinturm-1.jpg": {
+   "park": "rheinturm",
+   "ride": null,
+   "shows": "La Rheinturm al anochecer, vista desde el Medienhafen",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "rheinturm-2.jpg": {
+   "park": "rheinturm",
+   "ride": null,
+   "shows": "La cabeza de la torre, donde están el mirador y el restaurante",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "deutsches-fussballmuseum-portada.jpg": {
+   "park": "deutsches-fussballmuseum",
+   "ride": null,
+   "shows": "El Deutsches Fußballmuseum de Dortmund, frente a la estación central",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "deutsches-fussballmuseum-1.jpg": {
+   "park": "deutsches-fussballmuseum",
+   "ride": null,
+   "shows": "El balón de la final del Mundial de 2014",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "deutsches-fussballmuseum-2.jpg": {
+   "park": "deutsches-fussballmuseum",
+   "ride": null,
+   "shows": "La fachada del museo iluminada de noche",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "nordkette-portada.jpg": {
+   "park": "nordkette",
+   "ride": null,
+   "shows": "La cabina del teleférico de Seegrube sobre Innsbruck",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "nordkette-1.jpg": {
+   "park": "nordkette",
+   "ride": null,
+   "shows": "El graderío de Seegrube en invierno, con las montañas enfrente",
+   "width": 1200,
+   "height": 799,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "nordkette-2.jpg": {
+   "park": "nordkette",
+   "ride": null,
+   "shows": "El funicular Hungerburgbahn saliendo de un túnel",
+   "width": 1200,
+   "height": 798,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "chaplins-world-portada.jpg": {
+   "park": "chaplins-world",
+   "ride": null,
+   "shows": "El Manoir de Ban, la casa donde vivió Charlie Chaplin, en Corsier-sur-Vevey",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "chaplins-world-1.jpg": {
+   "park": "chaplins-world",
+   "ride": null,
+   "shows": "El comedor del Manoir de Ban",
+   "width": 1200,
+   "height": 916,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "chaplins-world-2.jpg": {
+   "park": "chaplins-world",
+   "ride": null,
+   "shows": "El piano de cola del salón de la familia Chaplin",
+   "width": 1200,
+   "height": 867,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "maison-cailler-portada.jpg": {
+   "park": "maison-cailler",
+   "ride": null,
+   "shows": "El edificio de la fábrica de chocolate Cailler en Broc",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "maison-cailler-1.jpg": {
+   "park": "maison-cailler",
+   "ride": null,
+   "shows": "Bombones y tabletas en la zona de degustación de Maison Cailler",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "maison-cailler-2.jpg": {
+   "park": "maison-cailler",
+   "ride": null,
+   "shows": "Una antigua mezcladora de cacao de la fábrica de Broc",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "gornergrat-portada.jpg": {
+   "park": "gornergrat",
+   "ride": null,
+   "shows": "El tren del Gornergrat con el Matterhorn al fondo, en invierno",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "gornergrat-1.jpg": {
+   "park": "gornergrat",
+   "ride": null,
+   "shows": "Un tren del Gornergrat en la estación de Landtunnel, con el Matterhorn detrás",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "gornergrat-2.jpg": {
+   "park": "gornergrat",
+   "ride": null,
+   "shows": "El Matterhorn visto desde el tren, a la altura de Riffelberg",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "micropia-portada.jpg": {
+   "park": "micropia",
+   "ride": null,
+   "shows": "La pared de microorganismos de Micropia, en Ámsterdam",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "micropia-1.jpg": {
+   "park": "micropia",
+   "ride": null,
+   "shows": "La maqueta gigante de un tardígrado en Micropia",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "micropia-2.jpg": {
+   "park": "micropia",
+   "ride": null,
+   "shows": "Cultivos de microorganismos en placas de cristal",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "san-siro-portada.jpg": {
+   "park": "san-siro",
+   "ride": null,
+   "shows": "El campo y las gradas de San Siro, en Milán",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "san-siro-1.jpg": {
+   "park": "san-siro",
+   "ride": null,
+   "shows": "La grada de San Siro durante un partido de diciembre de 2025",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "san-siro-2.jpg": {
+   "park": "san-siro",
+   "ride": null,
+   "shows": "San Siro visto desde una de las tribunas",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "grotte-di-frasassi-portada.jpg": {
+   "park": "grotte-di-frasassi",
+   "ride": null,
+   "shows": "Estalagmitas iluminadas en las Grotte di Frasassi",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "grotte-di-frasassi-1.jpg": {
+   "park": "grotte-di-frasassi",
+   "ride": null,
+   "shows": "Columnas de roca en una de las salas de la cueva",
+   "width": 1200,
+   "height": 901,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "grotte-di-frasassi-2.jpg": {
+   "park": "grotte-di-frasassi",
+   "ride": null,
+   "shows": "Visitantes por el recorrido de las Grotte di Frasassi",
+   "width": 1200,
+   "height": 901,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "museum-of-communism-portada.jpg": {
+   "park": "museum-of-communism",
+   "ride": null,
+   "shows": "Motos de la época comunista en el Museum of Communism de Praga",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "museum-of-communism-1.jpg": {
+   "park": "museum-of-communism",
+   "ride": null,
+   "shows": "La reconstrucción de una tienda de comestibles socialista",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "museum-of-communism-2.jpg": {
+   "park": "museum-of-communism",
+   "ride": null,
+   "shows": "Panel sobre la Unión Soviética en el museo",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "fjellheisen-tromso-portada.jpg": {
+   "park": "fjellheisen-tromso",
+   "ride": null,
+   "shows": "La estación superior del Fjellheisen, con Tromsø abajo",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "fjellheisen-tromso-1.jpg": {
+   "park": "fjellheisen-tromso",
+   "ride": null,
+   "shows": "Una de las cabinas del teleférico de Tromsø",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "fjellheisen-tromso-2.jpg": {
+   "park": "fjellheisen-tromso",
+   "ride": null,
+   "shows": "Vista hacia el norte desde la montaña del teleférico",
+   "width": 1200,
+   "height": 798,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "kon-tiki-museum-portada.jpg": {
+   "park": "kon-tiki-museum",
+   "ride": null,
+   "shows": "La balsa Kon-Tiki original en el museo de Oslo",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "kon-tiki-museum-1.jpg": {
+   "park": "kon-tiki-museum",
+   "ride": null,
+   "shows": "La barca de papiro Ra II en el Kon-Tiki Museum",
+   "width": 1200,
+   "height": 802,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "kon-tiki-museum-2.jpg": {
+   "park": "kon-tiki-museum",
+   "ride": null,
+   "shows": "La entrada del Kon-Tiki Museum, en Bygdøy",
+   "width": 1200,
+   "height": 658,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "korkeasaari-zoo-portada.jpg": {
+   "park": "korkeasaari-zoo",
+   "ride": null,
+   "shows": "El edificio de entrada nuevo del zoo de Korkeasaari, en diciembre de 2025",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "korkeasaari-zoo-1.jpg": {
+   "park": "korkeasaari-zoo",
+   "ride": null,
+   "shows": "El interior de Africasia, la casa tropical del zoo",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "korkeasaari-zoo-2.jpg": {
+   "park": "korkeasaari-zoo",
+   "ride": null,
+   "shows": "La estatua de un macho cabrío en los jardines del zoo",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "santapark-rovaniemi-portada.jpg": {
+   "park": "santapark-rovaniemi",
+   "ride": null,
+   "shows": "La entrada de SantaPark, en Rovaniemi, en octubre de 2022",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "santapark-rovaniemi-1.jpg": {
+   "park": "santapark-rovaniemi",
+   "ride": null,
+   "shows": "El túnel que baja a la cueva de SantaPark, en 2010",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "santapark-rovaniemi-2.jpg": {
+   "park": "santapark-rovaniemi",
+   "ride": null,
+   "shows": "La oficina de correos de SantaPark, en 2010",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "museum-broken-relationships-portada.jpg": {
+   "park": "museum-broken-relationships",
+   "ride": null,
+   "shows": "El edificio del Museum of Broken Relationships, en la Ciudad Alta de Zagreb",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "museum-broken-relationships-1.jpg": {
+   "park": "museum-broken-relationships",
+   "ride": null,
+   "shows": "Una sala de la exposición, en 2013",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "museum-broken-relationships-2.jpg": {
+   "park": "museum-broken-relationships",
+   "ride": null,
+   "shows": "La calle del museo, en la Ciudad Alta de Zagreb",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "ljubljana-castle-portada.jpg": {
+   "park": "ljubljana-castle",
+   "ride": null,
+   "shows": "La torre y las murallas del castillo de Liubliana",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "ljubljana-castle-1.jpg": {
+   "park": "ljubljana-castle",
+   "ride": null,
+   "shows": "El patio del castillo y la ciudad desde la torre",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "ljubljana-castle-2.jpg": {
+   "park": "ljubljana-castle",
+   "ride": null,
+   "shows": "La fachada del castillo de Liubliana",
+   "width": 1200,
+   "height": 845,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "new-york-botanical-garden-portada.jpg": {
+   "park": "new-york-botanical-garden",
+   "ride": null,
+   "shows": "El invernadero Enid A. Haupt del New York Botanical Garden, entre flores",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "new-york-botanical-garden-1.jpg": {
+   "park": "new-york-botanical-garden",
+   "ride": null,
+   "shows": "El otoño en los Twin Lakes, dentro del jardín",
+   "width": 1200,
+   "height": 801,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "new-york-botanical-garden-2.jpg": {
+   "park": "new-york-botanical-garden",
+   "ride": null,
+   "shows": "La entrada de Bedford Park del jardín botánico",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "hmns-houston-portada.jpg": {
+   "park": "hmns-houston",
+   "ride": null,
+   "shows": "El esqueleto de un triceratops en el Houston Museum of Natural Science",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "hmns-houston-1.jpg": {
+   "park": "hmns-houston",
+   "ride": null,
+   "shows": "Réplicas de los sarcófagos de Tutankamón, en una exposición de 2024",
+   "width": 1200,
+   "height": 821,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "hmns-houston-2.jpg": {
+   "park": "hmns-houston",
+   "ride": null,
+   "shows": "Un diorama con aves de la costa",
+   "width": 1200,
+   "height": 831,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "ryman-auditorium-portada.jpg": {
+   "park": "ryman-auditorium",
+   "ride": null,
+   "shows": "El Ryman Auditorium de Nashville, un edificio de ladrillo de 1892",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "ryman-auditorium-1.jpg": {
+   "park": "ryman-auditorium",
+   "ride": null,
+   "shows": "La sala del Ryman con el escenario y los bancos de madera",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "ryman-auditorium-2.jpg": {
+   "park": "ryman-auditorium",
+   "ride": null,
+   "shows": "Las vidrieras de colores y los bancos del Ryman",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "wynwood-walls-portada.jpg": {
+   "park": "wynwood-walls",
+   "ride": null,
+   "shows": "Un edificio cubierto de grafitis en el barrio de Wynwood, en Miami",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "wynwood-walls-1.jpg": {
+   "park": "wynwood-walls",
+   "ride": null,
+   "shows": "Una calle de Wynwood con fachadas pintadas, en 2016",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "wynwood-walls-2.jpg": {
+   "park": "wynwood-walls",
+   "ride": null,
+   "shows": "Una terraza con mesas de Wynwood, en 2012",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "natural-history-museum-la-portada.jpg": {
+   "park": "natural-history-museum-la",
+   "ride": null,
+   "shows": "El Natural History Museum de Los Ángeles y la rosaleda de Exposition Park",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "natural-history-museum-la-1.jpg": {
+   "park": "natural-history-museum-la",
+   "ride": null,
+   "shows": "La rotonda del edificio de 1913",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "natural-history-museum-la-2.jpg": {
+   "park": "natural-history-museum-la",
+   "ride": null,
+   "shows": "Un diorama con ciervos en el museo",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "grammy-museum-portada.jpg": {
+   "park": "grammy-museum",
+   "ride": null,
+   "shows": "Visitantes en una sala del GRAMMY Museum, en 2022",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "grammy-museum-1.jpg": {
+   "park": "grammy-museum",
+   "ride": null,
+   "shows": "La fachada del GRAMMY Museum en L.A. LIVE",
+   "width": 1200,
+   "height": 573,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "grammy-museum-2.jpg": {
+   "park": "grammy-museum",
+   "ride": null,
+   "shows": "Cilindros de cera antiguos expuestos en el museo",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "uss-missouri-portada.jpg": {
+   "park": "uss-missouri",
+   "ride": null,
+   "shows": "La cubierta del USS Missouri con una de sus torres de cañones",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "uss-missouri-1.jpg": {
+   "park": "uss-missouri",
+   "ride": null,
+   "shows": "La proa del acorazado vista desde la punta, con las dos torres delanteras",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "uss-missouri-2.jpg": {
+   "park": "uss-missouri",
+   "ride": null,
+   "shows": "El costado del USS Missouri con el número 63, amarrado en Ford Island",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "arthurs-seat-eagle-portada.jpg": {
+   "park": "arthurs-seat-eagle",
+   "ride": null,
+   "shows": "Las cabinas del Arthurs Seat Eagle con la bahía de Port Phillip al fondo",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "arthurs-seat-eagle-1.jpg": {
+   "park": "arthurs-seat-eagle",
+   "ride": null,
+   "shows": "Una cabina del Arthurs Seat Eagle sobre el bosque",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "arthurs-seat-eagle-2.jpg": {
+   "park": "arthurs-seat-eagle",
+   "ride": null,
+   "shows": "El muelle de Dromana, el pueblo que hay al pie de la montaña",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "rainforestation-portada.jpg": {
+   "park": "rainforestation",
+   "ride": null,
+   "shows": "El vehículo anfibio Army Duck en el río de Rainforestation",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "rainforestation-1.jpg": {
+   "park": "rainforestation",
+   "ride": null,
+   "shows": "Un dingo en la zona de fauna del parque",
+   "width": 1200,
+   "height": 674,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "rainforestation-2.jpg": {
+   "park": "rainforestation",
+   "ride": null,
+   "shows": "La selva tropical de Rainforestation, en Kuranda",
+   "width": 1200,
+   "height": 674,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "kuranda-railway-portada.jpg": {
+   "park": "kuranda-railway",
+   "ride": null,
+   "shows": "El tren panorámico de Kuranda en un viaducto en curva",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "kuranda-railway-1.jpg": {
+   "park": "kuranda-railway",
+   "ride": null,
+   "shows": "El tren en el andén de la estación de Kuranda",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "kuranda-railway-2.jpg": {
+   "park": "kuranda-railway",
+   "ride": null,
+   "shows": "La parada en el mirador de Barron Falls",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "dubai-butterfly-garden-portada.jpg": {
+   "park": "dubai-butterfly-garden",
+   "ride": null,
+   "shows": "La entrada del Dubai Butterfly Garden, con una mariposa hecha de flores",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "dubai-butterfly-garden-1.jpg": {
+   "park": "dubai-butterfly-garden",
+   "ride": null,
+   "shows": "Mariposas comiendo fruta en el jardín",
+   "width": 1200,
+   "height": 795,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "dubai-butterfly-garden-2.jpg": {
+   "park": "dubai-butterfly-garden",
+   "ride": null,
+   "shows": "Mariposas de varias especies en un comedero",
+   "width": 1200,
+   "height": 795,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "goryokaku-tower-portada.jpg": {
+   "park": "goryokaku-tower",
+   "ride": null,
+   "shows": "La torre Goryokaku de Hakodate",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "goryokaku-tower-1.jpg": {
+   "park": "goryokaku-tower",
+   "ride": null,
+   "shows": "La oficina del magistrado de Hakodate, dentro del fuerte, con la torre detrás",
+   "width": 1200,
+   "height": 798,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "goryokaku-tower-2.jpg": {
+   "park": "goryokaku-tower",
+   "ride": null,
+   "shows": "Los cerezos del fuerte Goryokaku con la torre al fondo",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "jr-tower-t38-portada.jpg": {
+   "park": "jr-tower-t38",
+   "ride": null,
+   "shows": "La JR Tower, sobre la estación de Sapporo",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "jr-tower-t38-1.jpg": {
+   "park": "jr-tower-t38",
+   "ride": null,
+   "shows": "El mirador T38, en la planta 38 de la JR Tower",
+   "width": 1200,
+   "height": 797,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "jr-tower-t38-2.jpg": {
+   "park": "jr-tower-t38",
+   "ride": null,
+   "shows": "La estación de Sapporo y la JR Tower desde la plaza sur",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "mishima-skywalk-portada.jpg": {
+   "park": "mishima-skywalk",
+   "ride": null,
+   "shows": "El puente colgante Mishima Skywalk con el monte Fuji al fondo",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "mishima-skywalk-1.jpg": {
+   "park": "mishima-skywalk",
+   "ride": null,
+   "shows": "El puente y el valle, con el Fuji detrás",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "mishima-skywalk-2.jpg": {
+   "park": "mishima-skywalk",
+   "ride": null,
+   "shows": "Los bosques junto al puente y el monte Fuji",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "beppu-hells-portada.jpg": {
+   "park": "beppu-hells",
+   "ride": null,
+   "shows": "Umi Jigoku, el infierno del mar, uno de los siete de Beppu",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "beppu-hells-1.jpg": {
+   "park": "beppu-hells",
+   "ride": null,
+   "shows": "Chinoike Jigoku, el estanque rojo de sangre",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "beppu-hells-2.jpg": {
+   "park": "beppu-hells",
+   "ride": null,
+   "shows": "El agua azul de Umi Jigoku entre el vapor",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sunshine-60-portada.jpg": {
+   "park": "sunshine-60",
+   "ride": null,
+   "shows": "Tokio visto desde el mirador de Sunshine 60, en 2013",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sunshine-60-1.jpg": {
+   "park": "sunshine-60",
+   "ride": null,
+   "shows": "El edificio Sunshine 60, en Ikebukuro",
+   "width": 1200,
+   "height": 898,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sunshine-60-2.jpg": {
+   "park": "sunshine-60",
+   "ride": null,
+   "shows": "Los rascacielos de Shinjuku al atardecer desde Sunshine 60, en 2013",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "kobe-port-tower-portada.jpg": {
+   "park": "kobe-port-tower",
+   "ride": null,
+   "shows": "La Kobe Port Tower después de la reforma",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "kobe-port-tower-1.jpg": {
+   "park": "kobe-port-tower",
+   "ride": null,
+   "shows": "La torre y el puerto de Kobe en noviembre de 2025",
+   "width": 1200,
+   "height": 676,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "kobe-port-tower-2.jpg": {
+   "park": "kobe-port-tower",
+   "ride": null,
+   "shows": "El puerto de Kobe con Meriken Park y la torre, en 2018",
+   "width": 1200,
+   "height": 713,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "orizuru-tower-portada.jpg": {
+   "park": "orizuru-tower",
+   "ride": null,
+   "shows": "La planta abierta de la azotea de la Orizuru Tower, de noche, en 2018",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "orizuru-tower-1.jpg": {
+   "park": "orizuru-tower",
+   "ride": null,
+   "shows": "El edificio de la Orizuru Tower, en 2016",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "southeast-botanical-gardens-portada.jpg": {
+   "park": "southeast-botanical-gardens",
+   "ride": null,
+   "shows": "Un estanque de los Southeast Botanical Gardens, en Okinawa",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "southeast-botanical-gardens-1.jpg": {
+   "park": "southeast-botanical-gardens",
+   "ride": null,
+   "shows": "El camino entre palmeras del jardín",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "southeast-botanical-gardens-2.jpg": {
+   "park": "southeast-botanical-gardens",
+   "ride": null,
+   "shows": "Cactus barril dorado en el jardín",
+   "width": 1200,
+   "height": 801,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "shin-hotaka-ropeway-portada.jpg": {
+   "park": "shin-hotaka-ropeway",
+   "ride": null,
+   "shows": "Una cabina del primer tramo del teleférico de Shin-Hotaka",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "shin-hotaka-ropeway-1.jpg": {
+   "park": "shin-hotaka-ropeway",
+   "ride": null,
+   "shows": "Las montañas de Okuhida con la primera nieve, en noviembre de 2025",
+   "width": 1200,
+   "height": 696,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "shin-hotaka-ropeway-2.jpg": {
+   "park": "shin-hotaka-ropeway",
+   "ride": null,
+   "shows": "La cabina de dos pisos entre los árboles nevados, en marzo de 2017",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "uzu-no-michi-portada.jpg": {
+   "park": "uzu-no-michi",
+   "ride": null,
+   "shows": "El puente de Ōnaruto: Uzu no Michi va por debajo de la calzada",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "uzu-no-michi-1.jpg": {
+   "park": "uzu-no-michi",
+   "ride": null,
+   "shows": "El pasillo acristalado de Uzu no Michi",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "uzu-no-michi-2.jpg": {
+   "park": "uzu-no-michi",
+   "ride": null,
+   "shows": "La estructura del puente vista desde el paseo",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "caminito-del-rey-portada.jpg": {
+   "park": "caminito-del-rey",
+   "ride": null,
+   "shows": "La pasarela del Caminito del Rey, pegada a la pared del desfiladero de los Gaitanes, en 2017",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "caminito-del-rey-1.jpg": {
+   "park": "caminito-del-rey",
+   "ride": null,
+   "shows": "El desfiladero de los Gaitanes y el puente de El Chorro, en 2017",
+   "width": 1200,
+   "height": 797,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "caminito-del-rey-2.jpg": {
+   "park": "caminito-del-rey",
+   "ride": null,
+   "shows": "Paredes de roca y agua en el recorrido del Caminito del Rey, en 2023",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "cueva-de-los-verdes-portada.jpg": {
+   "park": "cueva-de-los-verdes",
+   "ride": null,
+   "shows": "Una galería iluminada de la Cueva de los Verdes, en Lanzarote, en 2022",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "cueva-de-los-verdes-1.jpg": {
+   "park": "cueva-de-los-verdes",
+   "ride": null,
+   "shows": "La entrada a la Cueva de los Verdes, en 2022",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "cueva-de-los-verdes-2.jpg": {
+   "park": "cueva-de-los-verdes",
+   "ride": null,
+   "shows": "Visitantes en una galería de la Cueva de los Verdes, en 2022",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "teleferico-teide-portada.jpg": {
+   "park": "teleferico-teide",
+   "ride": null,
+   "shows": "Una cabina del Teleférico del Teide, en 2021",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "teleferico-teide-1.jpg": {
+   "park": "teleferico-teide",
+   "ride": null,
+   "shows": "El teleférico con las paredes de Las Cañadas al fondo, en 2014",
+   "width": 1200,
+   "height": 722,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "teleferico-teide-2.jpg": {
+   "park": "teleferico-teide",
+   "ride": null,
+   "shows": "La cima del Teide, en 2020",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "casa-batllo-portada.jpg": {
+   "park": "casa-batllo",
+   "ride": null,
+   "shows": "La fachada de la Casa Batlló, con sus balcones, en 2011",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "casa-batllo-1.jpg": {
+   "park": "casa-batllo",
+   "ride": null,
+   "shows": "Las chimeneas de la azotea de la Casa Batlló, en 2020",
+   "width": 1200,
+   "height": 795,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "casa-batllo-2.jpg": {
+   "park": "casa-batllo",
+   "ride": null,
+   "shows": "La Casa Batlló junto a la Casa Amatller, en el paseo de Gracia, en 2023",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sisi-museum-portada.jpg": {
+   "park": "sisi-museum",
+   "ride": null,
+   "shows": "El patio del Hofburg de Viena, junto a la entrada del Museo Sisi, en 2025",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sisi-museum-1.jpg": {
+   "park": "sisi-museum",
+   "ride": null,
+   "shows": "Un coche de caballos bajo la cúpula de San Miguel del Hofburg, en 2011",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "spanish-riding-school-portada.jpg": {
+   "park": "spanish-riding-school",
+   "ride": null,
+   "shows": "Entrenamiento de la Escuela Española de Equitación en un patio del Hofburg de Viena",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "spanish-riding-school-1.jpg": {
+   "park": "spanish-riding-school",
+   "ride": null,
+   "shows": "Caballos lipizanos de la Escuela Española de Equitación en la Josefsplatz, en 2015",
+   "width": 1200,
+   "height": 761,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "spanish-riding-school-2.jpg": {
+   "park": "spanish-riding-school",
+   "ride": null,
+   "shows": "El patio de la Stallburg, las cuadras de la Escuela Española de Equitación, en 2023",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "chillon-castle-portada.jpg": {
+   "park": "chillon-castle",
+   "ride": null,
+   "shows": "El castillo de Chillon, sobre el lago Lemán, en 2019",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "chillon-castle-1.jpg": {
+   "park": "chillon-castle",
+   "ride": null,
+   "shows": "Los tejados del castillo y el lago, vistos desde la torre del homenaje, en 2024",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "chillon-castle-2.jpg": {
+   "park": "chillon-castle",
+   "ride": null,
+   "shows": "El castillo de Chillon desde uno de sus patios, en 2012",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "jungfraujoch-portada.jpg": {
+   "park": "jungfraujoch",
+   "ride": null,
+   "shows": "El glaciar Aletsch visto desde el Jungfraujoch",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "jungfraujoch-1.jpg": {
+   "park": "jungfraujoch",
+   "ride": null,
+   "shows": "Las instalaciones del Jungfraujoch y el glaciar Aletsch, en 2006",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "jungfraujoch-2.jpg": {
+   "park": "jungfraujoch",
+   "ride": null,
+   "shows": "La cara norte del Jungfrau vista desde Männlichen, en 2012",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "schilthorn-portada.jpg": {
+   "park": "schilthorn",
+   "ride": null,
+   "shows": "Una cabina del Schilthorn sobre la pasarela de Birg, en 2020",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "schilthorn-1.jpg": {
+   "park": "schilthorn",
+   "ride": null,
+   "shows": "El Eiger, el Mönch y el Jungfrau vistos desde la cima del Schilthorn, en 1998",
+   "width": 1200,
+   "height": 814,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "schilthorn-2.jpg": {
+   "park": "schilthorn",
+   "ride": null,
+   "shows": "La subida entre Birg y el Schilthorn, con nubes en el valle, en 2010",
+   "width": 1200,
+   "height": 886,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "zeppelin-museum-portada.jpg": {
+   "park": "zeppelin-museum",
+   "ride": null,
+   "shows": "El Museo Zeppelin, en la antigua estación del puerto de Friedrichshafen, en 2018",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "zeppelin-museum-1.jpg": {
+   "park": "zeppelin-museum",
+   "ride": null,
+   "shows": "La planta baja del Museo Zeppelin, en 2017",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "zeppelin-museum-2.jpg": {
+   "park": "zeppelin-museum",
+   "ride": null,
+   "shows": "Una réplica del planeador de Otto Lilienthal en el vestíbulo del museo, en 2017",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "bassins-des-lumieres-portada.jpg": {
+   "park": "bassins-des-lumieres",
+   "ride": null,
+   "shows": "Proyección sobre Van Gogh en los Bassins des Lumières de Burdeos, en 2024",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "bassins-des-lumieres-1.jpg": {
+   "park": "bassins-des-lumieres",
+   "ride": null,
+   "shows": "Proyección sobre Gustav Klimt reflejada en el agua de los Bassins des Lumières, en 2020",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "bassins-des-lumieres-2.jpg": {
+   "park": "bassins-des-lumieres",
+   "ride": null,
+   "shows": "Proyección de formas y colores sobre las paredes de la antigua base submarina, en 2024",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "carrieres-des-lumieres-portada.jpg": {
+   "park": "carrieres-des-lumieres",
+   "ride": null,
+   "shows": "Proyección sobre Van Gogh en las Carrières des Lumières, en 2019",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "carrieres-des-lumieres-1.jpg": {
+   "park": "carrieres-des-lumieres",
+   "ride": null,
+   "shows": "La entrada a las Carrières des Lumières, excavada en la roca, en 2024",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "carrieres-des-lumieres-2.jpg": {
+   "park": "carrieres-des-lumieres",
+   "ride": null,
+   "shows": "Visitantes entre los pilares de piedra durante una proyección, en 2022",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "skyway-monte-bianco-portada.jpg": {
+   "park": "skyway-monte-bianco",
+   "ride": null,
+   "shows": "Una cabina del Skyway Monte Bianco ante la Aiguille Noire de Peuterey, en 2026",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "skyway-monte-bianco-1.jpg": {
+   "park": "skyway-monte-bianco",
+   "ride": null,
+   "shows": "La cabina del Skyway con el Mont Blanc nevado detrás, en 2016",
+   "width": 1200,
+   "height": 801,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "skyway-monte-bianco-2.jpg": {
+   "park": "skyway-monte-bianco",
+   "ride": null,
+   "shows": "El valle de Courmayeur visto desde el macizo del Mont Blanc, en 2015",
+   "width": 1200,
+   "height": 472,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "mauto-torino-portada.jpg": {
+   "park": "mauto-torino",
+   "ride": null,
+   "shows": "El edificio curvo del Museo Nacional del Automóvil de Turín, en 2022",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "mauto-torino-1.jpg": {
+   "park": "mauto-torino",
+   "ride": null,
+   "shows": "Una sala del museo con coches expuestos, en 2023",
+   "width": 1200,
+   "height": 541,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "mauto-torino-2.jpg": {
+   "park": "mauto-torino",
+   "ride": null,
+   "shows": "El vestíbulo del museo, con un coche clásico, en 2023",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "keukenhof-portada.jpg": {
+   "park": "keukenhof",
+   "ride": null,
+   "shows": "Jacintos en flor en el jardín de Keukenhof, en abril de 2015",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "keukenhof-1.jpg": {
+   "park": "keukenhof",
+   "ride": null,
+   "shows": "Tulipanes en Keukenhof, en abril de 2015",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "keukenhof-2.jpg": {
+   "park": "keukenhof",
+   "ride": null,
+   "shows": "Árboles, césped y agua en el parque de Keukenhof, en abril de 2015",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "churchill-war-rooms-portada.jpg": {
+   "park": "churchill-war-rooms",
+   "ride": null,
+   "shows": "La sala del Gabinete de las Churchill War Rooms, en 2010",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "churchill-war-rooms-1.jpg": {
+   "park": "churchill-war-rooms",
+   "ride": null,
+   "shows": "Una sala con un mapa de Europa en la pared, en 2010",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "churchill-war-rooms-2.jpg": {
+   "park": "churchill-war-rooms",
+   "ride": null,
+   "shows": "La habitación de Clementine Churchill en el búnker, en 2018",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "hms-belfast-portada.jpg": {
+   "park": "hms-belfast",
+   "ride": null,
+   "shows": "El HMS Belfast amarrado en el Támesis, en 2023",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "hms-belfast-1.jpg": {
+   "park": "hms-belfast",
+   "ride": null,
+   "shows": "El HMS Belfast con el Tower Bridge al fondo, en 2014",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "kronborg-portada.jpg": {
+   "park": "kronborg",
+   "ride": null,
+   "shows": "El castillo de Kronborg y su foso, en Helsingør, en abril de 2026",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "kronborg-1.jpg": {
+   "park": "kronborg",
+   "ride": null,
+   "shows": "El castillo de Kronborg visto desde la playa, en agosto de 2026",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "kronborg-2.jpg": {
+   "park": "kronborg",
+   "ride": null,
+   "shows": "El pasadizo abovedado de entrada a Kronborg, en abril de 2026",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "abba-the-museum-portada.jpg": {
+   "park": "abba-the-museum",
+   "ride": null,
+   "shows": "La entrada de ABBA The Museum, en Estocolmo, en enero de 2025",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "abba-the-museum-1.jpg": {
+   "park": "abba-the-museum",
+   "ride": null,
+   "shows": "La terraza y la entrada del museo, en julio de 2024",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "abba-the-museum-2.jpg": {
+   "park": "abba-the-museum",
+   "ride": null,
+   "shows": "Un tranvía de Estocolmo en la parada de Nybroplan, en 2014",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "rynek-underground-portada.jpg": {
+   "park": "rynek-underground",
+   "ride": null,
+   "shows": "Restos de muros medievales en el Rynek Underground de Cracovia, en 2012",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "rynek-underground-1.jpg": {
+   "park": "rynek-underground",
+   "ride": null,
+   "shows": "Visitantes en las salas subterráneas del museo, en 2019",
+   "width": 1200,
+   "height": 801,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "rynek-underground-2.jpg": {
+   "park": "rynek-underground",
+   "ride": null,
+   "shows": "La maqueta de la Cracovia antigua en el Rynek Underground, en 2011",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "911-museum-portada.jpg": {
+   "park": "911-museum",
+   "ride": null,
+   "shows": "Uno de los dos estanques del 9/11 Memorial, en Nueva York, en 2023",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "911-museum-1.jpg": {
+   "park": "911-museum",
+   "ride": null,
+   "shows": "Visitantes en una sala del 9/11 Museum, en 2019",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "911-museum-2.jpg": {
+   "park": "911-museum",
+   "ride": null,
+   "shows": "Nombres de las víctimas en el borde de un estanque del memorial, con una rosa",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "queen-mary-portada.jpg": {
+   "park": "queen-mary",
+   "ride": null,
+   "shows": "El Queen Mary amarrado en Long Beach, visto desde un dron, en 2018",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "queen-mary-1.jpg": {
+   "park": "queen-mary",
+   "ride": null,
+   "shows": "El comedor de primera clase del Queen Mary, en 2022",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "queen-mary-2.jpg": {
+   "park": "queen-mary",
+   "ride": null,
+   "shows": "Una cubierta exterior del Queen Mary, en 2017",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "grand-canyon-skywalk-portada.jpg": {
+   "park": "grand-canyon-skywalk",
+   "ride": null,
+   "shows": "El Grand Canyon Skywalk, la pasarela de cristal que sale del borde del cañón",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "grand-canyon-skywalk-1.jpg": {
+   "park": "grand-canyon-skywalk",
+   "ride": null,
+   "shows": "El Skywalk y el cañón, vistos desde Eagle Point, en 2011",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "grand-canyon-skywalk-2.jpg": {
+   "park": "grand-canyon-skywalk",
+   "ride": null,
+   "shows": "El borde oeste del Gran Cañón desde el aire, en 2017",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "casa-loma-portada.jpg": {
+   "park": "casa-loma",
+   "ride": null,
+   "shows": "Casa Loma y su fuente, en Toronto, en 2020",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "casa-loma-1.jpg": {
+   "park": "casa-loma",
+   "ride": null,
+   "shows": "Un salón de Casa Loma, en 2025",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "casa-loma-2.jpg": {
+   "park": "casa-loma",
+   "ride": null,
+   "shows": "El jardín de Casa Loma visto desde la torre, en 2020",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "hockey-hall-of-fame-portada.jpg": {
+   "park": "hockey-hall-of-fame",
+   "ride": null,
+   "shows": "Una sala del Hockey Hall of Fame de Toronto",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "hockey-hall-of-fame-1.jpg": {
+   "park": "hockey-hall-of-fame",
+   "ride": null,
+   "shows": "La recreación de un vestuario con camisetas y máscaras, en 2016",
+   "width": 1200,
+   "height": 803,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "hockey-hall-of-fame-2.jpg": {
+   "park": "hockey-hall-of-fame",
+   "ride": null,
+   "shows": "Camisetas expuestas en el museo, en 2025",
+   "width": 1200,
+   "height": 904,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "niagara-skywheel-portada.jpg": {
+   "park": "niagara-skywheel",
+   "ride": null,
+   "shows": "La Niagara SkyWheel, en Clifton Hill, en 2015",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "niagara-skywheel-1.jpg": {
+   "park": "niagara-skywheel",
+   "ride": null,
+   "shows": "La noria iluminada al anochecer, en 2019",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "niagara-skywheel-2.jpg": {
+   "park": "niagara-skywheel",
+   "ride": null,
+   "shows": "La Niagara SkyWheel y la ciudad, desde lo alto, en 2007",
+   "width": 1200,
+   "height": 798,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "skylon-tower-portada.jpg": {
+   "park": "skylon-tower",
+   "ride": null,
+   "shows": "La Skylon Tower con las cataratas del Niágara al fondo, en 2011",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "skylon-tower-1.jpg": {
+   "park": "skylon-tower",
+   "ride": null,
+   "shows": "La Skylon Tower vista desde la base, en 2013",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "skylon-tower-2.jpg": {
+   "park": "skylon-tower",
+   "ride": null,
+   "shows": "Vista de las cataratas y sus alrededores, en 2025",
+   "width": 1200,
+   "height": 723,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "museo-frida-kahlo-portada.jpg": {
+   "park": "museo-frida-kahlo",
+   "ride": null,
+   "shows": "La fachada de la Casa Azul, el Museo Frida Kahlo, en 2019",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "museo-frida-kahlo-1.jpg": {
+   "park": "museo-frida-kahlo",
+   "ride": null,
+   "shows": "El patio y el jardín de la Casa Azul, en 2025",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "museo-frida-kahlo-2.jpg": {
+   "park": "museo-frida-kahlo",
+   "ride": null,
+   "shows": "La cocina de la Casa Azul, en 2025",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sky-costanera-portada.jpg": {
+   "park": "sky-costanera",
+   "ride": null,
+   "shows": "La torre Costanera vista desde el Parque Bicentenario de Santiago, en 2021",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sky-costanera-1.jpg": {
+   "park": "sky-costanera",
+   "ride": null,
+   "shows": "La torre Costanera y los Andes al atardecer, en 2013",
+   "width": 1200,
+   "height": 795,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sky-costanera-2.jpg": {
+   "park": "sky-costanera",
+   "ride": null,
+   "shows": "La entrada de Sky Costanera, en 2019",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "nijo-castle-portada.jpg": {
+   "park": "nijo-castle",
+   "ride": null,
+   "shows": "El palacio Ninomaru del castillo de Nijo, en Kioto",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "nijo-castle-1.jpg": {
+   "park": "nijo-castle",
+   "ride": null,
+   "shows": "El tejado de una puerta del castillo de Nijo, en 2017",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "nijo-castle-2.jpg": {
+   "park": "nijo-castle",
+   "ride": null,
+   "shows": "Los muros de piedra del castillo de Nijo",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "nijo-castle-3.jpg": {
+   "park": "nijo-castle",
+   "ride": null,
+   "shows": "Cerezos en flor en los jardines del castillo de Nijo, en abril de 2011",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "himeji-castle-portada.jpg": {
+   "park": "himeji-castle",
+   "ride": null,
+   "shows": "El castillo de Himeji, con su torre blanca, en 2026",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "himeji-castle-1.jpg": {
+   "park": "himeji-castle",
+   "ride": null,
+   "shows": "La ciudad de Himeji vista desde el castillo, en 2026",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "himeji-castle-2.jpg": {
+   "park": "himeji-castle",
+   "ride": null,
+   "shows": "El interior de madera de la torre principal, en 2026",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "kumamoto-castle-portada.jpg": {
+   "park": "kumamoto-castle",
+   "ride": null,
+   "shows": "La torre principal del castillo de Kumamoto, en 2009",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "kumamoto-castle-1.jpg": {
+   "park": "kumamoto-castle",
+   "ride": null,
+   "shows": "Los muros curvos de piedra del castillo de Kumamoto",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "kumamoto-castle-2.jpg": {
+   "park": "kumamoto-castle",
+   "ride": null,
+   "shows": "Visitantes al pie de un muro del castillo, en 2009",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "glover-garden-portada.jpg": {
+   "park": "glover-garden",
+   "ride": null,
+   "shows": "La casa Glover, en el jardín Glover de Nagasaki",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "glover-garden-1.jpg": {
+   "park": "glover-garden",
+   "ride": null,
+   "shows": "El puerto de Nagasaki visto desde el jardín Glover",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "glover-garden-2.jpg": {
+   "park": "glover-garden",
+   "ride": null,
+   "shows": "Un camino entre las casas del jardín Glover, en 2011",
+   "width": 1200,
+   "height": 798,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "national-palace-museum-portada.jpg": {
+   "park": "national-palace-museum",
+   "ride": null,
+   "shows": "El edificio principal del Museo Nacional del Palacio, en Taipéi, en 2007",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "national-palace-museum-1.jpg": {
+   "park": "national-palace-museum",
+   "ride": null,
+   "shows": "La sala de jade del museo, en 2024",
+   "width": 1200,
+   "height": 869,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "national-palace-museum-2.jpg": {
+   "park": "national-palace-museum",
+   "ride": null,
+   "shows": "El mostrador de información del edificio principal, en 2024",
+   "width": 1200,
+   "height": 880,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "garden-of-morning-calm-portada.jpg": {
+   "park": "garden-of-morning-calm",
+   "ride": null,
+   "shows": "Un sendero entre flores del Jardín de la Calma Matutina, en 2024",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "garden-of-morning-calm-1.jpg": {
+   "park": "garden-of-morning-calm",
+   "ride": null,
+   "shows": "El «enebro milenario» del Jardín de la Calma Matutina",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "garden-of-morning-calm-2.jpg": {
+   "park": "garden-of-morning-calm",
+   "ride": null,
+   "shows": "Un puente de madera en el jardín, en 2024",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "national-orchid-garden-portada.jpg": {
+   "park": "national-orchid-garden",
+   "ride": null,
+   "shows": "Los arcos de orquídeas doradas del Jardín Nacional de Orquídeas, en 2016",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "national-orchid-garden-1.jpg": {
+   "park": "national-orchid-garden",
+   "ride": null,
+   "shows": "Una cascada entre plantas en el Jardín Nacional de Orquídeas",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "national-orchid-garden-2.jpg": {
+   "park": "national-orchid-garden",
+   "ride": null,
+   "shows": "Un sendero con orquídeas, en 2017",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "jewel-canopy-park-portada.jpg": {
+   "park": "jewel-canopy-park",
+   "ride": null,
+   "shows": "Un paseo del Canopy Park, en lo alto del Jewel Changi, en 2020",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "jewel-canopy-park-1.jpg": {
+   "park": "jewel-canopy-park",
+   "ride": null,
+   "shows": "Los Discovery Slides del Canopy Park, en 2020",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "jewel-canopy-park-2.jpg": {
+   "park": "jewel-canopy-park",
+   "ride": null,
+   "shows": "Flores en el Canopy Park del Jewel Changi, en 2020",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "kl-bird-park-portada.jpg": {
+   "park": "kl-bird-park",
+   "ride": null,
+   "shows": "Visitantes en una pasarela del KL Bird Park, en 2012",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "kl-bird-park-1.jpg": {
+   "park": "kl-bird-park",
+   "ride": null,
+   "shows": "Un estanque del KL Bird Park, en 2017",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "kl-bird-park-2.jpg": {
+   "park": "kl-bird-park",
+   "ride": null,
+   "shows": "Un paseo del KL Bird Park con el mapa del recinto, en 2012",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "penang-hill-portada.jpg": {
+   "park": "penang-hill",
+   "ride": null,
+   "shows": "El funicular de Penang Hill, en 2012",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "penang-hill-1.jpg": {
+   "park": "penang-hill",
+   "ride": null,
+   "shows": "George Town visto desde Penang Hill, en 2012",
+   "width": 1200,
+   "height": 797,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "penang-hill-2.jpg": {
+   "park": "penang-hill",
+   "ride": null,
+   "shows": "El templo hindú de la cima de Penang Hill, en 2012",
+   "width": 1200,
+   "height": 797,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "erawan-museum-portada.jpg": {
+   "park": "erawan-museum",
+   "ride": null,
+   "shows": "El elefante de tres cabezas del Museo Erawan, entre los árboles",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "erawan-museum-1.jpg": {
+   "park": "erawan-museum",
+   "ride": null,
+   "shows": "La sala superior del museo, dentro del elefante",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "erawan-museum-2.jpg": {
+   "park": "erawan-museum",
+   "ride": null,
+   "shows": "El jardín del Museo Erawan",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "ancient-city-portada.jpg": {
+   "park": "ancient-city",
+   "ride": null,
+   "shows": "Un conjunto de casas de estilo tailandés en Ancient City, en 2019",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "ancient-city-1.jpg": {
+   "park": "ancient-city",
+   "ride": null,
+   "shows": "Un pabellón de Ancient City",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "ancient-city-2.jpg": {
+   "park": "ancient-city",
+   "ride": null,
+   "shows": "Una barca y un pabellón junto al agua en Ancient City, en 2015",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "jim-thompson-house-portada.jpg": {
+   "park": "jim-thompson-house",
+   "ride": null,
+   "shows": "La casa de Jim Thompson, en Bangkok, en 2016",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "jim-thompson-house-1.jpg": {
+   "park": "jim-thompson-house",
+   "ride": null,
+   "shows": "El camino del jardín de la casa de Jim Thompson",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "jim-thompson-house-2.jpg": {
+   "park": "jim-thompson-house",
+   "ride": null,
+   "shows": "Una mujer junto a capullos y madejas de seda, en 2014",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "trans-studio-bandung-portada.jpg": {
+   "park": "trans-studio-bandung",
+   "ride": null,
+   "shows": "El exterior del Trans Studio Mall, el centro comercial donde está el parque",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "trans-studio-bandung-1.jpg": {
+   "park": "trans-studio-bandung",
+   "ride": null,
+   "shows": "Una calle tematizada del interior de Trans Studio Bandung",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sydney-opera-house-portada.jpg": {
+   "park": "sydney-opera-house",
+   "ride": null,
+   "shows": "La Ópera de Sídney vista desde el agua, en 2016",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sydney-opera-house-1.jpg": {
+   "park": "sydney-opera-house",
+   "ride": null,
+   "shows": "La Ópera con el puente de la bahía detrás, en 2016",
+   "width": 1200,
+   "height": 758,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sydney-opera-house-2.jpg": {
+   "park": "sydney-opera-house",
+   "ride": null,
+   "shows": "La Ópera y el puente al atardecer, en 2024",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "mcg-tour-portada.jpg": {
+   "park": "mcg-tour",
+   "ride": null,
+   "shows": "El Melbourne Cricket Ground durante un partido, en 2017",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "mcg-tour-1.jpg": {
+   "park": "mcg-tour",
+   "ride": null,
+   "shows": "El exterior del estadio, en 2023",
+   "width": 1200,
+   "height": 901,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "mcg-tour-2.jpg": {
+   "park": "mcg-tour",
+   "ride": null,
+   "shows": "El campo del MCG visto desde las gradas, en 2009",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "australian-reptile-park-portada.jpg": {
+   "park": "australian-reptile-park",
+   "ride": null,
+   "shows": "La entrada del Australian Reptile Park, con su gran lagarto, en 2005",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "australian-reptile-park-1.jpg": {
+   "park": "australian-reptile-park",
+   "ride": null,
+   "shows": "Un demonio de Tasmania en el parque, en 2008",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "australian-reptile-park-2.jpg": {
+   "park": "australian-reptile-park",
+   "ride": null,
+   "shows": "Un koala en el Australian Reptile Park",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "kuranda-koala-gardens-portada.jpg": {
+   "park": "kuranda-koala-gardens",
+   "ride": null,
+   "shows": "El estanque de Kuranda Koala Gardens, en 2018",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "kuranda-koala-gardens-1.jpg": {
+   "park": "kuranda-koala-gardens",
+   "ride": null,
+   "shows": "Un dragón de agua oriental en Kuranda, en 2007",
+   "width": 1200,
+   "height": 798,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "waitomo-caves-portada.jpg": {
+   "park": "waitomo-caves",
+   "ride": null,
+   "shows": "La sala «Cathedral» de las cuevas de Waitomo, en 2007",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "waitomo-caves-1.jpg": {
+   "park": "waitomo-caves",
+   "ride": null,
+   "shows": "La salida al río desde el interior de una cueva de Waitomo, en 2022",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "waitomo-caves-2.jpg": {
+   "park": "waitomo-caves",
+   "ride": null,
+   "shows": "El centro de visitantes de Waitomo, en 2016",
+   "width": 1200,
+   "height": 795,
    "orientation": "horizontal",
    "hero_ok": false,
    "via": "commons",
