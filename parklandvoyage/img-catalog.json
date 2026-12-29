@@ -38441,6 +38441,3659 @@
    "uses": [
     "guia"
    ]
+  },
+  "accademia-firenze-portada.jpg": {
+   "park": "accademia-firenze",
+   "ride": null,
+   "shows": "Sala del Coloso con el modelo en yeso del Rapto de las Sabinas de Giambologna, 2022",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "accademia-firenze-1.jpg": {
+   "park": "accademia-firenze",
+   "ride": null,
+   "shows": "Galería de los Prisioneros de Miguel Ángel, con el David al fondo, 2016",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "accademia-firenze-2.jpg": {
+   "park": "accademia-firenze",
+   "ride": null,
+   "shows": "Patio interior del museo, 2014",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "acropolis-portada.jpg": {
+   "park": "acropolis",
+   "ride": null,
+   "shows": "La Acrópolis vista desde la ciudad de Atenas, 2026",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "acropolis-1.jpg": {
+   "park": "acropolis",
+   "ride": null,
+   "shows": "Templo de Atenea Niké, 2025",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "acropolis-2.jpg": {
+   "park": "acropolis",
+   "ride": null,
+   "shows": "El Erecteion en la cima de la Acrópolis, 2022",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "acropolis-3.jpg": {
+   "park": "acropolis",
+   "ride": null,
+   "shows": "El Partenón iluminado de noche, 2024",
+   "width": 1200,
+   "height": 752,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "alcatraz-portada.jpg": {
+   "park": "alcatraz",
+   "ride": null,
+   "shows": "La isla de Alcatraz con la penitenciaría y el faro, 2023",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "alcatraz-1.jpg": {
+   "park": "alcatraz",
+   "ride": null,
+   "shows": "Edificio de talleres de la antigua prisión, 2013",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "alcatraz-2.jpg": {
+   "park": "alcatraz",
+   "ride": null,
+   "shows": "Cartel de la penitenciaría con la pintada «Indians Welcome» de la ocupación indígena, 2010",
+   "width": 1200,
+   "height": 801,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "alhambra-portada.jpg": {
+   "park": "alhambra",
+   "ride": null,
+   "shows": "Patio de los Arrayanes en los Palacios Nazaríes, 2024",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "alhambra-1.jpg": {
+   "park": "alhambra",
+   "ride": null,
+   "shows": "Patio de los Leones, 2024",
+   "width": 1200,
+   "height": 809,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "alhambra-2.jpg": {
+   "park": "alhambra",
+   "ride": null,
+   "shows": "Salón de los Embajadores con su techo de madera, 2024",
+   "width": 1200,
+   "height": 816,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "alhambra-3.jpg": {
+   "park": "alhambra",
+   "ride": null,
+   "shows": "La Alhambra y Granada al atardecer, 2020",
+   "width": 1200,
+   "height": 669,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "belem-tower-portada.jpg": {
+   "park": "belem-tower",
+   "ride": null,
+   "shows": "La Torre de Belém junto al Tajo, 2012",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "belem-tower-1.jpg": {
+   "park": "belem-tower",
+   "ride": null,
+   "shows": "Terraza del baluarte de la torre, 2023",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "belem-tower-2.jpg": {
+   "park": "belem-tower",
+   "ride": null,
+   "shows": "Garita del baluarte frente al Tajo, 2024",
+   "width": 1200,
+   "height": 906,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "belvedere-portada.jpg": {
+   "park": "belvedere",
+   "ride": null,
+   "shows": "Fachada del Belvedere Superior y sus jardines, 2009",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "belvedere-1.jpg": {
+   "park": "belvedere",
+   "ride": null,
+   "shows": "Entrada del Belvedere Superior",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "belvedere-2.jpg": {
+   "park": "belvedere",
+   "ride": null,
+   "shows": "El Belvedere Superior reflejado en el estanque, 2012",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "blenheim-palace-portada.jpg": {
+   "park": "blenheim-palace",
+   "ride": null,
+   "shows": "Fachada principal del palacio de Blenheim, 2021",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "blenheim-palace-1.jpg": {
+   "park": "blenheim-palace",
+   "ride": null,
+   "shows": "Jardines acuáticos del palacio, 2011",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "blenheim-palace-2.jpg": {
+   "park": "blenheim-palace",
+   "ride": null,
+   "shows": "Jardín italiano con su fuente, 2015",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "buckingham-palace-portada.jpg": {
+   "park": "buckingham-palace",
+   "ride": null,
+   "shows": "Fachada principal del palacio de Buckingham, 2025",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "buckingham-palace-1.jpg": {
+   "park": "buckingham-palace",
+   "ride": null,
+   "shows": "Monumento a la reina Victoria frente al palacio, 2025",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "buckingham-palace-2.jpg": {
+   "park": "buckingham-palace",
+   "ride": null,
+   "shows": "Fachada del palacio que da a los jardines",
+   "width": 1200,
+   "height": 904,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "carcassonne-portada.jpg": {
+   "park": "carcassonne",
+   "ride": null,
+   "shows": "Murallas y torres de la Cité de Carcassonne, 2016",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "carcassonne-1.jpg": {
+   "park": "carcassonne",
+   "ride": null,
+   "shows": "Torre de la muralla de la Cité",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "carcassonne-2.jpg": {
+   "park": "carcassonne",
+   "ride": null,
+   "shows": "Vista de las torres del castillo y la ciudad baja",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "castel-sant-angelo-portada.jpg": {
+   "park": "castel-sant-angelo",
+   "ride": null,
+   "shows": "Castel Sant'Angelo y el puente junto al Tíber, 2015",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "castel-sant-angelo-1.jpg": {
+   "park": "castel-sant-angelo",
+   "ride": null,
+   "shows": "El castillo desde la explanada de entrada, 2021",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "castel-sant-angelo-2.jpg": {
+   "park": "castel-sant-angelo",
+   "ride": null,
+   "shows": "El castillo iluminado de noche, 2018",
+   "width": 1200,
+   "height": 759,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "catedral-sevilla-portada.jpg": {
+   "park": "catedral-sevilla",
+   "ride": null,
+   "shows": "La catedral de Sevilla desde la plaza del Triunfo, 2024",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "catedral-sevilla-1.jpg": {
+   "park": "catedral-sevilla",
+   "ride": null,
+   "shows": "Muro de la catedral con la Giralda al fondo, 2024",
+   "width": 1200,
+   "height": 904,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "catedral-sevilla-2.jpg": {
+   "park": "catedral-sevilla",
+   "ride": null,
+   "shows": "Portada de la catedral con naranjos y palmeras, 2009",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "charlottenburg-portada.jpg": {
+   "park": "charlottenburg",
+   "ride": null,
+   "shows": "Fachada principal del palacio de Charlottenburg, en Berlín",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "charlottenburg-1.jpg": {
+   "park": "charlottenburg",
+   "ride": null,
+   "shows": "El palacio desde sus jardines, 2022",
+   "width": 1200,
+   "height": 805,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "charlottenburg-2.jpg": {
+   "park": "charlottenburg",
+   "ride": null,
+   "shows": "Vista aérea del palacio y los jardines, 2017",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "chateau-chambord-portada.jpg": {
+   "park": "chateau-chambord",
+   "ride": null,
+   "shows": "El castillo de Chambord desde el parque, 2021",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "chateau-chambord-1.jpg": {
+   "park": "chateau-chambord",
+   "ride": null,
+   "shows": "El castillo y el canal con barcas",
+   "width": 1200,
+   "height": 795,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "chateau-chambord-2.jpg": {
+   "park": "chateau-chambord",
+   "ride": null,
+   "shows": "Patio y alas del castillo desde las terrazas, 2016",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "christiansborg-portada.jpg": {
+   "park": "christiansborg",
+   "ride": null,
+   "shows": "El palacio de Christiansborg y su torre, en Copenhague",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "christiansborg-1.jpg": {
+   "park": "christiansborg",
+   "ride": null,
+   "shows": "Fachada y puerta principal del palacio, 2010",
+   "width": 1200,
+   "height": 773,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "christiansborg-2.jpg": {
+   "park": "christiansborg",
+   "ride": null,
+   "shows": "Vista aérea de Christiansborg y la isla de Slotsholmen, 2013",
+   "width": 1200,
+   "height": 720,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "clerigos-tower-portada.jpg": {
+   "park": "clerigos-tower",
+   "ride": null,
+   "shows": "La Torre de los Clérigos y las casas del centro de Oporto",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "clerigos-tower-1.jpg": {
+   "park": "clerigos-tower",
+   "ride": null,
+   "shows": "Campanario de la torre, 2019",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "clerigos-tower-2.jpg": {
+   "park": "clerigos-tower",
+   "ride": null,
+   "shows": "La torre desde la plaza, 2014",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "colosseum-portada.jpg": {
+   "park": "colosseum",
+   "ride": null,
+   "shows": "Fachada del Coliseo, 2025",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "colosseum-1.jpg": {
+   "park": "colosseum",
+   "ride": null,
+   "shows": "Interior del Coliseo con los subterráneos de la arena, 2026",
+   "width": 1200,
+   "height": 901,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "colosseum-2.jpg": {
+   "park": "colosseum",
+   "ride": null,
+   "shows": "Gradas del Coliseo, 2015",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "conciergerie-portada.jpg": {
+   "park": "conciergerie",
+   "ride": null,
+   "shows": "La Conciergerie junto al Sena, 2025",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "conciergerie-1.jpg": {
+   "park": "conciergerie",
+   "ride": null,
+   "shows": "La Conciergerie y el Pont au Change al anochecer, 2014",
+   "width": 1200,
+   "height": 801,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "conciergerie-2.jpg": {
+   "park": "conciergerie",
+   "ride": null,
+   "shows": "Torres de la Conciergerie sobre el Sena, 2026",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "doges-palace-portada.jpg": {
+   "park": "doges-palace",
+   "ride": null,
+   "shows": "El Palacio Ducal y la plaza de San Marcos, 2011",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "doges-palace-1.jpg": {
+   "park": "doges-palace",
+   "ride": null,
+   "shows": "Techo dorado de una sala del palacio, 2024",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "doges-palace-2.jpg": {
+   "park": "doges-palace",
+   "ride": null,
+   "shows": "Galería de arcos del palacio, 2026",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "doges-palace-3.jpg": {
+   "park": "doges-palace",
+   "ride": null,
+   "shows": "El Palacio Ducal de noche, 2021",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "dolmabahce-portada.jpg": {
+   "park": "dolmabahce",
+   "ride": null,
+   "shows": "Fachada del palacio de Dolmabahçe y su estanque",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "dolmabahce-1.jpg": {
+   "park": "dolmabahce",
+   "ride": null,
+   "shows": "Puerta monumental del palacio",
+   "width": 1200,
+   "height": 676,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "dolmabahce-2.jpg": {
+   "park": "dolmabahce",
+   "ride": null,
+   "shows": "Techo pintado de una sala del palacio, 2026",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "dolmabahce-3.jpg": {
+   "park": "dolmabahce",
+   "ride": null,
+   "shows": "El palacio visto desde el Bósforo, 2019",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "duomo-milano-portada.jpg": {
+   "park": "duomo-milano",
+   "ride": null,
+   "shows": "La catedral de Milán vista desde arriba, 2025",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "duomo-milano-1.jpg": {
+   "park": "duomo-milano",
+   "ride": null,
+   "shows": "Vista de Milán desde las terrazas, 2024",
+   "width": 1200,
+   "height": 799,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "duomo-milano-2.jpg": {
+   "park": "duomo-milano",
+   "ride": null,
+   "shows": "Fachada principal de la catedral, 2024",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "duomo-milano-3.jpg": {
+   "park": "duomo-milano",
+   "ride": null,
+   "shows": "Arbotantes en las terrazas, 2023",
+   "width": 1200,
+   "height": 801,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "edinburgh-castle-portada.jpg": {
+   "park": "edinburgh-castle",
+   "ride": null,
+   "shows": "El castillo de Edimburgo sobre la roca, 2018",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "edinburgh-castle-1.jpg": {
+   "park": "edinburgh-castle",
+   "ride": null,
+   "shows": "Crown Square, la plaza interior del castillo, 2022",
+   "width": 1200,
+   "height": 688,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "edinburgh-castle-2.jpg": {
+   "park": "edinburgh-castle",
+   "ride": null,
+   "shows": "Edificios del castillo y la ciudad al fondo, 2014",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "forbidden-city-portada.jpg": {
+   "park": "forbidden-city",
+   "ride": null,
+   "shows": "Puerta del Meridiano, la entrada a la Ciudad Prohibida, 2026",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "forbidden-city-1.jpg": {
+   "park": "forbidden-city",
+   "ride": null,
+   "shows": "Pabellones y terrazas de la Ciudad Prohibida, 2017",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "forbidden-city-2.jpg": {
+   "park": "forbidden-city",
+   "ride": null,
+   "shows": "Torre de la esquina y foso, 2008",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "forbidden-city-3.jpg": {
+   "park": "forbidden-city",
+   "ride": null,
+   "shows": "Aleros decorados de un pabellón, 2026",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "frederiksborg-portada.jpg": {
+   "park": "frederiksborg",
+   "ride": null,
+   "shows": "Patio principal del castillo de Frederiksborg, 2009",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "frederiksborg-1.jpg": {
+   "park": "frederiksborg",
+   "ride": null,
+   "shows": "El castillo y su puente sobre el lago",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "frederiksborg-2.jpg": {
+   "park": "frederiksborg",
+   "ride": null,
+   "shows": "El castillo visto desde el lago",
+   "width": 1200,
+   "height": 731,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "hagia-sophia-portada.jpg": {
+   "park": "hagia-sophia",
+   "ride": null,
+   "shows": "Exterior de Santa Sofía con su cúpula, 2018",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "hagia-sophia-1.jpg": {
+   "park": "hagia-sophia",
+   "ride": null,
+   "shows": "Interior y cúpula central de Santa Sofía, 2022",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "hagia-sophia-2.jpg": {
+   "park": "hagia-sophia",
+   "ride": null,
+   "shows": "Ábside y columnas del interior, 2024",
+   "width": 1200,
+   "height": 904,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "hagia-sophia-3.jpg": {
+   "park": "hagia-sophia",
+   "ride": null,
+   "shows": "Santa Sofía iluminada de noche, 2025",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "herculaneum-portada.jpg": {
+   "park": "herculaneum",
+   "ride": null,
+   "shows": "Patio con columnas de una casa de Herculano, 2023",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "herculaneum-1.jpg": {
+   "park": "herculaneum",
+   "ride": null,
+   "shows": "Vista general del yacimiento de Herculano, 2023",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "herculaneum-2.jpg": {
+   "park": "herculaneum",
+   "ride": null,
+   "shows": "Peristilo con jardín de una casa romana, 2020",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "herculaneum-3.jpg": {
+   "park": "herculaneum",
+   "ride": null,
+   "shows": "Calle de Herculano entre casas de dos plantas, 2023",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "holyrood-portada.jpg": {
+   "park": "holyrood",
+   "ride": null,
+   "shows": "El palacio de Holyroodhouse desde los jardines, 2017",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "holyrood-1.jpg": {
+   "park": "holyrood",
+   "ride": null,
+   "shows": "Fachada principal y fuente del palacio, 2023",
+   "width": 1200,
+   "height": 801,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "holyrood-2.jpg": {
+   "park": "holyrood",
+   "ride": null,
+   "shows": "Holyroodhouse al pie de Arthur's Seat, 2021",
+   "width": 1200,
+   "height": 836,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "invalides-portada.jpg": {
+   "park": "invalides",
+   "ride": null,
+   "shows": "La cúpula dorada de los Inválidos, 2021",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "invalides-1.jpg": {
+   "park": "invalides",
+   "ride": null,
+   "shows": "Cañones del foso de los Inválidos con la Torre Eiffel al fondo, 2021",
+   "width": 1200,
+   "height": 801,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "invalides-2.jpg": {
+   "park": "invalides",
+   "ride": null,
+   "shows": "Edificio de los Inválidos y la Torre Eiffel, 2024",
+   "width": 1200,
+   "height": 801,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "jeronimos-portada.jpg": {
+   "park": "jeronimos",
+   "ride": null,
+   "shows": "El Monasterio de los Jerónimos y la fuente de la plaza del Imperio",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "jeronimos-1.jpg": {
+   "park": "jeronimos",
+   "ride": null,
+   "shows": "Entrada del ala occidental del monasterio, 2025",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "jeronimos-2.jpg": {
+   "park": "jeronimos",
+   "ride": null,
+   "shows": "Portada sur de la iglesia, 2013",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "jeronimos-3.jpg": {
+   "park": "jeronimos",
+   "ride": null,
+   "shows": "Bóveda de una sala del monasterio, 2024",
+   "width": 1200,
+   "height": 736,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "kensington-palace-portada.jpg": {
+   "park": "kensington-palace",
+   "ride": null,
+   "shows": "Verja y fachada del palacio de Kensington, 2024",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "kensington-palace-1.jpg": {
+   "park": "kensington-palace",
+   "ride": null,
+   "shows": "Estatua de la reina Victoria frente al palacio, 2026",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "kensington-palace-2.jpg": {
+   "park": "kensington-palace",
+   "ride": null,
+   "shows": "El jardín hundido (Sunken Garden), 2026",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "la-pedrera-portada.jpg": {
+   "park": "la-pedrera",
+   "ride": null,
+   "shows": "Chimeneas y azotea de La Pedrera, 2008",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "la-pedrera-1.jpg": {
+   "park": "la-pedrera",
+   "ride": null,
+   "shows": "Patio interior visto desde abajo, 2019",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "la-pedrera-2.jpg": {
+   "park": "la-pedrera",
+   "ride": null,
+   "shows": "Arcos de ladrillo del desván, 2022",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "la-pedrera-3.jpg": {
+   "park": "la-pedrera",
+   "ride": null,
+   "shows": "Torres de ventilación en la azotea, 2019",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "louvre-portada.jpg": {
+   "park": "louvre",
+   "ride": null,
+   "shows": "La Cour Carrée del Louvre, 2025",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "louvre-1.jpg": {
+   "park": "louvre",
+   "ride": null,
+   "shows": "El pabellón Richelieu y el patio Napoleón, 2025",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "louvre-abu-dhabi-portada.jpg": {
+   "park": "louvre-abu-dhabi",
+   "ride": null,
+   "shows": "Bajo la cúpula del Louvre Abu Dabi, 2023",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "louvre-abu-dhabi-1.jpg": {
+   "park": "louvre-abu-dhabi",
+   "ride": null,
+   "shows": "Entrada y cúpula del museo, 2023",
+   "width": 1200,
+   "height": 761,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "louvre-abu-dhabi-2.jpg": {
+   "park": "louvre-abu-dhabi",
+   "ride": null,
+   "shows": "Sala de escultura del museo, 2023",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "louvre-abu-dhabi-3.jpg": {
+   "park": "louvre-abu-dhabi",
+   "ride": null,
+   "shows": "El mar visto desde debajo de la cúpula, 2022",
+   "width": 1200,
+   "height": 932,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "mezquita-cordoba-portada.jpg": {
+   "park": "mezquita-cordoba",
+   "ride": null,
+   "shows": "Bosque de columnas de la Mezquita de Córdoba, 2023",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "mezquita-cordoba-1.jpg": {
+   "park": "mezquita-cordoba",
+   "ride": null,
+   "shows": "La Mezquita-Catedral vista desde el otro lado del río, 2018",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "mezquita-cordoba-2.jpg": {
+   "park": "mezquita-cordoba",
+   "ride": null,
+   "shows": "Capilla mayor de la catedral, 2024",
+   "width": 1200,
+   "height": 846,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "mezquita-cordoba-3.jpg": {
+   "park": "mezquita-cordoba",
+   "ride": null,
+   "shows": "Cúpula de nervios de la Mezquita, 2016",
+   "width": 1200,
+   "height": 720,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "mont-saint-michel-portada.jpg": {
+   "park": "mont-saint-michel",
+   "ride": null,
+   "shows": "El Mont-Saint-Michel al atardecer con la marea baja, 2026",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "mont-saint-michel-1.jpg": {
+   "park": "mont-saint-michel",
+   "ride": null,
+   "shows": "La abadía sobre los tejados del pueblo, 2017",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "mont-saint-michel-2.jpg": {
+   "park": "mont-saint-michel",
+   "ride": null,
+   "shows": "Muros de la abadía, 2019",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "mont-saint-michel-3.jpg": {
+   "park": "mont-saint-michel",
+   "ride": null,
+   "shows": "Calle del pueblo de noche, 2026",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "neuschwanstein-portada.jpg": {
+   "park": "neuschwanstein",
+   "ride": null,
+   "shows": "El castillo de Neuschwanstein desde el puente, 2025",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "neuschwanstein-1.jpg": {
+   "park": "neuschwanstein",
+   "ride": null,
+   "shows": "Torres del castillo, 2025",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "neuschwanstein-2.jpg": {
+   "park": "neuschwanstein",
+   "ride": null,
+   "shows": "Vistas al lago Alpsee desde el castillo",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "nymphenburg-portada.jpg": {
+   "park": "nymphenburg",
+   "ride": null,
+   "shows": "El palacio de Nymphenburg y su estanque, 2023",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "nymphenburg-1.jpg": {
+   "park": "nymphenburg",
+   "ride": null,
+   "shows": "La Sala de Piedra (Steinerner Saal), 2023",
+   "width": 1200,
+   "height": 876,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "nymphenburg-2.jpg": {
+   "park": "nymphenburg",
+   "ride": null,
+   "shows": "Fachada de una de las alas del palacio, 2014",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "palacio-real-madrid-portada.jpg": {
+   "park": "palacio-real-madrid",
+   "ride": null,
+   "shows": "El Palacio Real desde los jardines de Sabatini, 2026",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "palacio-real-madrid-1.jpg": {
+   "park": "palacio-real-madrid",
+   "ride": null,
+   "shows": "La plaza de la Armería y la fachada principal",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "palacio-real-madrid-2.jpg": {
+   "park": "palacio-real-madrid",
+   "ride": null,
+   "shows": "Fachada del palacio a la plaza de Oriente, 2026",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "palacio-real-madrid-3.jpg": {
+   "park": "palacio-real-madrid",
+   "ride": null,
+   "shows": "El Palacio Real y la catedral de la Almudena, 2017",
+   "width": 1200,
+   "height": 674,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "palais-papes-avignon-portada.jpg": {
+   "park": "palais-papes-avignon",
+   "ride": null,
+   "shows": "Fachada del Palacio de los Papas de Aviñón, 2019",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "palais-papes-avignon-1.jpg": {
+   "park": "palais-papes-avignon",
+   "ride": null,
+   "shows": "Aviñón y su puente vistos desde el Ródano, 2017",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "palais-papes-avignon-2.jpg": {
+   "park": "palais-papes-avignon",
+   "ride": null,
+   "shows": "Patio del palacio visto desde abajo, 2011",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "palau-guell-portada.jpg": {
+   "park": "palau-guell",
+   "ride": null,
+   "shows": "Fachada del Palau Güell, 2011",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "palau-guell-1.jpg": {
+   "park": "palau-guell",
+   "ride": null,
+   "shows": "Las dos puertas de hierro de la entrada, 2018",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "palau-guell-2.jpg": {
+   "park": "palau-guell",
+   "ride": null,
+   "shows": "Techo de madera de una sala del palacio, 2022",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "palau-guell-3.jpg": {
+   "park": "palau-guell",
+   "ride": null,
+   "shows": "Chimenea de la azotea con la catedral al fondo, 2014",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "palau-musica-portada.jpg": {
+   "park": "palau-musica",
+   "ride": null,
+   "shows": "Esquina del Palau de la Música Catalana, 2024",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "palau-musica-1.jpg": {
+   "park": "palau-musica",
+   "ride": null,
+   "shows": "Columnas de mosaico de la entrada, 2013",
+   "width": 1200,
+   "height": 793,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "palau-musica-2.jpg": {
+   "park": "palau-musica",
+   "ride": null,
+   "shows": "Fachada de ladrillo y mosaico, 2019",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "pantheon-paris-portada.jpg": {
+   "park": "pantheon-paris",
+   "ride": null,
+   "shows": "El Panteón de París, 2022",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "pantheon-paris-1.jpg": {
+   "park": "pantheon-paris",
+   "ride": null,
+   "shows": "Relieves del frontón, 2025",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "pantheon-paris-2.jpg": {
+   "park": "pantheon-paris",
+   "ride": null,
+   "shows": "El Panteón desde la calle Soufflot, 2013",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "pantheon-rome-portada.jpg": {
+   "park": "pantheon-rome",
+   "ride": null,
+   "shows": "Fachada del Panteón de Roma, 2026",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "pantheon-rome-1.jpg": {
+   "park": "pantheon-rome",
+   "ride": null,
+   "shows": "La cúpula y el óculo, 2025",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "pantheon-rome-2.jpg": {
+   "park": "pantheon-rome",
+   "ride": null,
+   "shows": "Altar mayor del Panteón, 2025",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "pantheon-rome-3.jpg": {
+   "park": "pantheon-rome",
+   "ride": null,
+   "shows": "El Panteón y la fuente de la plaza de noche, 2025",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "pena-palace-portada.jpg": {
+   "park": "pena-palace",
+   "ride": null,
+   "shows": "El Palacio da Pena sobre la sierra de Sintra, 2026",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "pena-palace-1.jpg": {
+   "park": "pena-palace",
+   "ride": null,
+   "shows": "Torres y murallas del palacio, 2026",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "pena-palace-2.jpg": {
+   "park": "pena-palace",
+   "ride": null,
+   "shows": "Comedor del palacio, 2026",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "pena-palace-3.jpg": {
+   "park": "pena-palace",
+   "ride": null,
+   "shows": "Entrada y muralla del palacio, 2017",
+   "width": 1200,
+   "height": 798,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "pompeii-portada.jpg": {
+   "park": "pompeii",
+   "ride": null,
+   "shows": "El foro de Pompeya con el Vesubio al fondo, 2010",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "pompeii-1.jpg": {
+   "park": "pompeii",
+   "ride": null,
+   "shows": "Columnata del foro, 2023",
+   "width": 1200,
+   "height": 816,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "pompeii-2.jpg": {
+   "park": "pompeii",
+   "ride": null,
+   "shows": "Mostrador de una taberna romana, 2026",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "pompeii-3.jpg": {
+   "park": "pompeii",
+   "ride": null,
+   "shows": "Arco junto al foro, 2016",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "prague-castle-portada.jpg": {
+   "park": "prague-castle",
+   "ride": null,
+   "shows": "Puerta de los Gigantes, la entrada al castillo de Praga",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "prague-castle-1.jpg": {
+   "park": "prague-castle",
+   "ride": null,
+   "shows": "El palacio y las torres de la catedral de San Vito desde la plaza",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "prague-castle-2.jpg": {
+   "park": "prague-castle",
+   "ride": null,
+   "shows": "Patio del castillo, 2018",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "quinta-regaleira-portada.jpg": {
+   "park": "quinta-regaleira",
+   "ride": null,
+   "shows": "El palacio y la capilla de la Quinta da Regaleira, 2017",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "quinta-regaleira-1.jpg": {
+   "park": "quinta-regaleira",
+   "ride": null,
+   "shows": "Pináculos del palacio, 2019",
+   "width": 1200,
+   "height": 730,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "quinta-regaleira-2.jpg": {
+   "park": "quinta-regaleira",
+   "ride": null,
+   "shows": "Sala del palacio con techo de madera, 2025",
+   "width": 1200,
+   "height": 904,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "quinta-regaleira-3.jpg": {
+   "park": "quinta-regaleira",
+   "ride": null,
+   "shows": "Banco de piedra en una gruta del jardín, 2017",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "real-alcazar-sevilla-portada.jpg": {
+   "park": "real-alcazar-sevilla",
+   "ride": null,
+   "shows": "La Puerta del León, entrada al Real Alcázar de Sevilla, 2024",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "real-alcazar-sevilla-1.jpg": {
+   "park": "real-alcazar-sevilla",
+   "ride": null,
+   "shows": "Fachada del palacio del Rey Don Pedro, 2026",
+   "width": 1200,
+   "height": 903,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "real-alcazar-sevilla-2.jpg": {
+   "park": "real-alcazar-sevilla",
+   "ride": null,
+   "shows": "Murallas del Alcázar, 2024",
+   "width": 1200,
+   "height": 904,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "reggia-caserta-portada.jpg": {
+   "park": "reggia-caserta",
+   "ride": null,
+   "shows": "Patio del Palacio Real de Caserta, 2024",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "reggia-caserta-1.jpg": {
+   "park": "reggia-caserta",
+   "ride": null,
+   "shows": "El palacio visto desde el parque, 2023",
+   "width": 1200,
+   "height": 672,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "reggia-caserta-2.jpg": {
+   "park": "reggia-caserta",
+   "ride": null,
+   "shows": "Sala de los apartamentos reales, 2019",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "reggia-caserta-3.jpg": {
+   "park": "reggia-caserta",
+   "ride": null,
+   "shows": "Biblioteca del palacio, 2019",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "roman-baths-portada.jpg": {
+   "park": "roman-baths",
+   "ride": null,
+   "shows": "Las termas romanas de Bath y la abadía, 2017",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "roman-baths-1.jpg": {
+   "park": "roman-baths",
+   "ride": null,
+   "shows": "El Gran Baño visto desde la terraza, 2024",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "roman-baths-2.jpg": {
+   "park": "roman-baths",
+   "ride": null,
+   "shows": "Restos romanos de las termas, 2022",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "royal-palace-amsterdam-portada.jpg": {
+   "park": "royal-palace-amsterdam",
+   "ride": null,
+   "shows": "El Palacio Real de Ámsterdam en la plaza Dam, 2017",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "royal-palace-amsterdam-1.jpg": {
+   "park": "royal-palace-amsterdam",
+   "ride": null,
+   "shows": "Fachada y cúpula del palacio",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "royal-palace-amsterdam-2.jpg": {
+   "park": "royal-palace-amsterdam",
+   "ride": null,
+   "shows": "Maqueta de la plaza Dam y el palacio, 2026",
+   "width": 1200,
+   "height": 874,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sagrada-familia-portada.jpg": {
+   "park": "sagrada-familia",
+   "ride": null,
+   "shows": "La Sagrada Família, 2026",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sagrada-familia-1.jpg": {
+   "park": "sagrada-familia",
+   "ride": null,
+   "shows": "Esculturas de la fachada del Nacimiento",
+   "width": 1200,
+   "height": 794,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sagrada-familia-2.jpg": {
+   "park": "sagrada-familia",
+   "ride": null,
+   "shows": "Pináculos y vistas de Barcelona desde las torres, 2023",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sainte-chapelle-portada.jpg": {
+   "park": "sainte-chapelle",
+   "ride": null,
+   "shows": "Bóveda y vidrieras de la capilla alta, 2026",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sainte-chapelle-1.jpg": {
+   "park": "sainte-chapelle",
+   "ride": null,
+   "shows": "El rosetón occidental, 2026",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sainte-chapelle-2.jpg": {
+   "park": "sainte-chapelle",
+   "ride": null,
+   "shows": "Techo pintado de la capilla baja, 2026",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sanssouci-portada.jpg": {
+   "park": "sanssouci",
+   "ride": null,
+   "shows": "El palacio de Sanssouci y su escalera de viñedos, 2013",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sanssouci-1.jpg": {
+   "park": "sanssouci",
+   "ride": null,
+   "shows": "Detalle de la fachada curva del palacio, 2015",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sanssouci-2.jpg": {
+   "park": "sanssouci",
+   "ride": null,
+   "shows": "El Palacio de la Orangerie en el parque, 2026",
+   "width": 1200,
+   "height": 516,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sao-jorge-castle-portada.jpg": {
+   "park": "sao-jorge-castle",
+   "ride": null,
+   "shows": "Murallas del castillo de San Jorge y Lisboa al fondo, 2017",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sao-jorge-castle-1.jpg": {
+   "park": "sao-jorge-castle",
+   "ride": null,
+   "shows": "Torre y camino de ronda, 2019",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sao-jorge-castle-2.jpg": {
+   "park": "sao-jorge-castle",
+   "ride": null,
+   "shows": "Restos arqueológicos dentro del castillo, 2018",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "setas-sevilla-portada.jpg": {
+   "park": "setas-sevilla",
+   "ride": null,
+   "shows": "Las Setas de Sevilla, 2015",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "setas-sevilla-1.jpg": {
+   "park": "setas-sevilla",
+   "ride": null,
+   "shows": "Vistas de Sevilla desde la pasarela, 2024",
+   "width": 1200,
+   "height": 726,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "setas-sevilla-2.jpg": {
+   "park": "setas-sevilla",
+   "ride": null,
+   "shows": "La plaza bajo la estructura de madera, 2024",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "st-marks-basilica-portada.jpg": {
+   "park": "st-marks-basilica",
+   "ride": null,
+   "shows": "La basílica de San Marcos y el Campanile desde el aire, 2020",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "st-marks-basilica-1.jpg": {
+   "park": "st-marks-basilica",
+   "ride": null,
+   "shows": "Portada central con sus mosaicos, 2017",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "st-marks-basilica-2.jpg": {
+   "park": "st-marks-basilica",
+   "ride": null,
+   "shows": "La basílica desde la plaza, 2005",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "st-pauls-cathedral-portada.jpg": {
+   "park": "st-pauls-cathedral",
+   "ride": null,
+   "shows": "La cúpula de la catedral de San Pablo, 2025",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "st-pauls-cathedral-1.jpg": {
+   "park": "st-pauls-cathedral",
+   "ride": null,
+   "shows": "Torre y fachada oeste de la catedral, 2026",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "st-pauls-cathedral-2.jpg": {
+   "park": "st-pauls-cathedral",
+   "ride": null,
+   "shows": "San Pablo y el puente del Milenio sobre el Támesis, 2025",
+   "width": 1200,
+   "height": 721,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "st-pauls-cathedral-3.jpg": {
+   "park": "st-pauls-cathedral",
+   "ride": null,
+   "shows": "La catedral iluminada de noche, 2026",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "statue-of-liberty-portada.jpg": {
+   "park": "statue-of-liberty",
+   "ride": null,
+   "shows": "La Estatua de la Libertad en Liberty Island, 2013",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "statue-of-liberty-1.jpg": {
+   "park": "statue-of-liberty",
+   "ride": null,
+   "shows": "Manhattan visto desde el ferri, 2025",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "statue-of-liberty-2.jpg": {
+   "park": "statue-of-liberty",
+   "ride": null,
+   "shows": "La estatua entre los árboles de la isla, 2018",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "stirling-castle-portada.jpg": {
+   "park": "stirling-castle",
+   "ride": null,
+   "shows": "El castillo de Stirling sobre la ciudad, 2011",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "stirling-castle-1.jpg": {
+   "park": "stirling-castle",
+   "ride": null,
+   "shows": "Patio exterior del castillo, 2012",
+   "width": 1200,
+   "height": 472,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "stirling-castle-2.jpg": {
+   "park": "stirling-castle",
+   "ride": null,
+   "shows": "Patio del palacio visto desde arriba, 2019",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "stonehenge-portada.jpg": {
+   "park": "stonehenge",
+   "ride": null,
+   "shows": "El círculo de piedras de Stonehenge, 2014",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "stonehenge-1.jpg": {
+   "park": "stonehenge",
+   "ride": null,
+   "shows": "Trilitos de Stonehenge, 2008",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "stonehenge-2.jpg": {
+   "park": "stonehenge",
+   "ride": null,
+   "shows": "Stonehenge desde el camino de visita, 2014",
+   "width": 1200,
+   "height": 642,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sugarloaf-portada.jpg": {
+   "park": "sugarloaf",
+   "ride": null,
+   "shows": "Cabina del teleférico del Pan de Azúcar sobre Praia Vermelha, 2009",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sugarloaf-1.jpg": {
+   "park": "sugarloaf",
+   "ride": null,
+   "shows": "El morro da Urca y el Pan de Azúcar",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sugarloaf-2.jpg": {
+   "park": "sugarloaf",
+   "ride": null,
+   "shows": "Vistas de Río desde la cima",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "sugarloaf-3.jpg": {
+   "park": "sugarloaf",
+   "ride": null,
+   "shows": "Cabina del teleférico con la ciudad debajo",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "tower-of-london-portada.jpg": {
+   "park": "tower-of-london",
+   "ride": null,
+   "shows": "La Torre Blanca y las murallas de la Torre de Londres",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "tower-of-london-1.jpg": {
+   "park": "tower-of-london",
+   "ride": null,
+   "shows": "Capilla de San Juan, dentro de la Torre Blanca, 2026",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "tower-of-london-2.jpg": {
+   "park": "tower-of-london",
+   "ride": null,
+   "shows": "Armaduras expuestas en la Torre Blanca, 2026",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "tower-of-london-3.jpg": {
+   "park": "tower-of-london",
+   "ride": null,
+   "shows": "Muralla y torres con el foso convertido en jardín, 2023",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "uffizi-portada.jpg": {
+   "park": "uffizi",
+   "ride": null,
+   "shows": "La Galería Uffizi vista desde el otro lado del Arno, 2023",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "uffizi-1.jpg": {
+   "park": "uffizi",
+   "ride": null,
+   "shows": "El arco del patio de los Uffizi y la torre del Palazzo Vecchio, 2011",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "uffizi-2.jpg": {
+   "park": "uffizi",
+   "ride": null,
+   "shows": "La fachada de los Uffizi al río, 2013",
+   "width": 1200,
+   "height": 896,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "van-gogh-museum-portada.jpg": {
+   "park": "van-gogh-museum",
+   "ride": null,
+   "shows": "El edificio de entrada del Museo Van Gogh al anochecer, 2017",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "van-gogh-museum-1.jpg": {
+   "park": "van-gogh-museum",
+   "ride": null,
+   "shows": "«Campo de trigo con cuervos», de Van Gogh, 2025",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "van-gogh-museum-2.jpg": {
+   "park": "van-gogh-museum",
+   "ride": null,
+   "shows": "«El huerto blanco», de Van Gogh, 2025",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "van-gogh-museum-3.jpg": {
+   "park": "van-gogh-museum",
+   "ride": null,
+   "shows": "«Barcos en el mar en Saintes-Maries-de-la-Mer», de Van Gogh, 2025",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "vatican-museums-portada.jpg": {
+   "park": "vatican-museums",
+   "ride": null,
+   "shows": "El patio de la Piña de los Museos Vaticanos, 2011",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "vatican-museums-1.jpg": {
+   "park": "vatican-museums",
+   "ride": null,
+   "shows": "La piña de bronce que da nombre al patio, 2015",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "vatican-museums-2.jpg": {
+   "park": "vatican-museums",
+   "ride": null,
+   "shows": "La cúpula de San Pedro desde el patio de la Piña",
+   "width": 1200,
+   "height": 784,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "verona-arena-portada.jpg": {
+   "park": "verona-arena",
+   "ride": null,
+   "shows": "La Arena de Verona y la plaza Bra",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "verona-arena-1.jpg": {
+   "park": "verona-arena",
+   "ride": null,
+   "shows": "La Arena preparada para una función, 2023",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "verona-arena-2.jpg": {
+   "park": "verona-arena",
+   "ride": null,
+   "shows": "Gradas y escenario durante la temporada de ópera, 2012",
+   "width": 1200,
+   "height": 797,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "versailles-portada.jpg": {
+   "park": "versailles",
+   "ride": null,
+   "shows": "Fachada del palacio de Versalles, 2022",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "versailles-1.jpg": {
+   "park": "versailles",
+   "ride": null,
+   "shows": "La plaza de Armas y el palacio, 2022",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "versailles-2.jpg": {
+   "park": "versailles",
+   "ride": null,
+   "shows": "Techo pintado del salón de Hércules, 2000",
+   "width": 1200,
+   "height": 819,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "versailles-3.jpg": {
+   "park": "versailles",
+   "ride": null,
+   "shows": "Esculturas de la fachada, 2016",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "westminster-abbey-portada.jpg": {
+   "park": "westminster-abbey",
+   "ride": null,
+   "shows": "Torres de la fachada oeste de la abadía de Westminster, 2016",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "westminster-abbey-1.jpg": {
+   "park": "westminster-abbey",
+   "ride": null,
+   "shows": "Muros y ventanales de la abadía, 2013",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "westminster-abbey-2.jpg": {
+   "park": "westminster-abbey",
+   "ride": null,
+   "shows": "Contrafuertes de la abadía, 2025",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "windsor-castle-portada.jpg": {
+   "park": "windsor-castle",
+   "ride": null,
+   "shows": "Entrada al castillo de Windsor",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "windsor-castle-1.jpg": {
+   "park": "windsor-castle",
+   "ride": null,
+   "shows": "El castillo y la Torre Redonda desde lejos",
+   "width": 1200,
+   "height": 676,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "windsor-castle-2.jpg": {
+   "park": "windsor-castle",
+   "ride": null,
+   "shows": "Guardias en el castillo de Windsor, 2017",
+   "width": 1200,
+   "height": 791,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "arc-de-triomphe-portada.jpg": {
+   "park": "arc-de-triomphe",
+   "ride": null,
+   "shows": "El Arco de Triunfo de París, 2016",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "arc-de-triomphe-1.jpg": {
+   "park": "arc-de-triomphe",
+   "ride": null,
+   "shows": "«La Marsellesa», el relieve de François Rude",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "arc-de-triomphe-2.jpg": {
+   "park": "arc-de-triomphe",
+   "ride": null,
+   "shows": "La escalera de caracol que sube a la terraza, 2019",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "arc-de-triomphe-3.jpg": {
+   "park": "arc-de-triomphe",
+   "ride": null,
+   "shows": "Friso y detalle de un lateral del arco, 2010",
+   "width": 1200,
+   "height": 674,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "catedral-palma-portada.jpg": {
+   "park": "catedral-palma",
+   "ride": null,
+   "shows": "La catedral de Mallorca, en Palma",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "catedral-palma-1.jpg": {
+   "park": "catedral-palma",
+   "ride": null,
+   "shows": "Nave central y rosetón de la catedral, 2021",
+   "width": 1200,
+   "height": 801,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "catedral-palma-2.jpg": {
+   "park": "catedral-palma",
+   "ride": null,
+   "shows": "El altar mayor con el baldaquino de Gaudí",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "catedral-palma-3.jpg": {
+   "park": "catedral-palma",
+   "ride": null,
+   "shows": "La catedral sobre la muralla de Palma, 2014",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "christ-redeemer-portada.jpg": {
+   "park": "christ-redeemer",
+   "ride": null,
+   "shows": "El Cristo Redentor entre las nubes, 2024",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "christ-redeemer-1.jpg": {
+   "park": "christ-redeemer",
+   "ride": null,
+   "shows": "La estatua del Cristo Redentor, 2015",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "christ-redeemer-2.jpg": {
+   "park": "christ-redeemer",
+   "ride": null,
+   "shows": "La laguna Rodrigo de Freitas vista desde el Corcovado, 2026",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "christ-redeemer-3.jpg": {
+   "park": "christ-redeemer",
+   "ride": null,
+   "shows": "El mirador con el Pan de Azúcar al fondo, 2009",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "grand-palace-bangkok-portada.jpg": {
+   "park": "grand-palace-bangkok",
+   "ride": null,
+   "shows": "El Chakri Maha Prasat, en el Gran Palacio de Bangkok, 2022",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "grand-palace-bangkok-1.jpg": {
+   "park": "grand-palace-bangkok",
+   "ride": null,
+   "shows": "Estupa dorada y pabellones del Wat Phra Kaew",
+   "width": 1200,
+   "height": 798,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "grand-palace-bangkok-2.jpg": {
+   "park": "grand-palace-bangkok",
+   "ride": null,
+   "shows": "Pabellón del conjunto del Dusit Maha Prasat, 2024",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "grand-palace-bangkok-3.jpg": {
+   "park": "grand-palace-bangkok",
+   "ride": null,
+   "shows": "Tejados dorados del recinto, 2010",
+   "width": 1200,
+   "height": 854,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "leaning-tower-pisa-portada.jpg": {
+   "park": "leaning-tower-pisa",
+   "ride": null,
+   "shows": "La torre de Pisa y la catedral, 2022",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "leaning-tower-pisa-1.jpg": {
+   "park": "leaning-tower-pisa",
+   "ride": null,
+   "shows": "La torre inclinada al anochecer, 2024",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "leaning-tower-pisa-2.jpg": {
+   "park": "leaning-tower-pisa",
+   "ride": null,
+   "shows": "El baptisterio y la fachada de la catedral, 2017",
+   "width": 1200,
+   "height": 675,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "leaning-tower-pisa-3.jpg": {
+   "park": "leaning-tower-pisa",
+   "ride": null,
+   "shows": "Arcos del campanario, en lo alto de la torre, 2011",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "palais-garnier-portada.jpg": {
+   "park": "palais-garnier",
+   "ride": null,
+   "shows": "El Palais Garnier iluminado de noche",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "palais-garnier-1.jpg": {
+   "park": "palais-garnier",
+   "ride": null,
+   "shows": "La Gran Escalera del Palais Garnier, 2013",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "palais-garnier-2.jpg": {
+   "park": "palais-garnier",
+   "ride": null,
+   "shows": "Galería abovedada del interior, 2013",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "palais-garnier-3.jpg": {
+   "park": "palais-garnier",
+   "ride": null,
+   "shows": "El tejado de la Ópera visto desde los grandes almacenes, 2010",
+   "width": 1200,
+   "height": 676,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "palazzo-vecchio-portada.jpg": {
+   "park": "palazzo-vecchio",
+   "ride": null,
+   "shows": "El Palazzo Vecchio desde la Piazza della Signoria, 2018",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "palazzo-vecchio-1.jpg": {
+   "park": "palazzo-vecchio",
+   "ride": null,
+   "shows": "La fuente de Neptuno junto al palacio, 2022",
+   "width": 1200,
+   "height": 812,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "palazzo-vecchio-2.jpg": {
+   "park": "palazzo-vecchio",
+   "ride": null,
+   "shows": "Escudos bajo las almenas del palacio, 2018",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "palazzo-vecchio-3.jpg": {
+   "park": "palazzo-vecchio",
+   "ride": null,
+   "shows": "El palacio y su torre sobre los tejados de Florencia, 2011",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "prague-astronomical-clock-portada.jpg": {
+   "park": "prague-astronomical-clock",
+   "ride": null,
+   "shows": "El reloj astronómico de Praga, 2016",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "prague-astronomical-clock-1.jpg": {
+   "park": "prague-astronomical-clock",
+   "ride": null,
+   "shows": "La esfera astronómica del reloj, 2008",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "prague-astronomical-clock-2.jpg": {
+   "park": "prague-astronomical-clock",
+   "ride": null,
+   "shows": "El Ayuntamiento de la Ciudad Vieja y su torre, 2009",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "qasr-al-watan-portada.jpg": {
+   "park": "qasr-al-watan",
+   "ride": null,
+   "shows": "Los jardines y la cúpula de Qasr Al Watan, 2023",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "qasr-al-watan-1.jpg": {
+   "park": "qasr-al-watan",
+   "ride": null,
+   "shows": "Regalos presidenciales expuestos en el palacio, 2023",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "qasr-al-watan-2.jpg": {
+   "park": "qasr-al-watan",
+   "ride": null,
+   "shows": "Piezas expuestas en una de las salas, 2023",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "rijksmuseum-portada.jpg": {
+   "park": "rijksmuseum",
+   "ride": null,
+   "shows": "El Rijksmuseum reflejado en el estanque de la Museumplein",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "rijksmuseum-1.jpg": {
+   "park": "rijksmuseum",
+   "ride": null,
+   "shows": "Fachada del Rijksmuseum de noche, 2016",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "rijksmuseum-2.jpg": {
+   "park": "rijksmuseum",
+   "ride": null,
+   "shows": "El atrio de cristal del museo, 2024",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "rijksmuseum-3.jpg": {
+   "park": "rijksmuseum",
+   "ride": null,
+   "shows": "El pasaje de bicicletas bajo el museo, 2017",
+   "width": 1200,
+   "height": 795,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "schonbrunn-portada.jpg": {
+   "park": "schonbrunn",
+   "ride": null,
+   "shows": "El palacio de Schönbrunn y su parterre, en Viena, 2012",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "schonbrunn-1.jpg": {
+   "park": "schonbrunn",
+   "ride": null,
+   "shows": "Fachada y escalinata del palacio, 2014",
+   "width": 1200,
+   "height": 936,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "schonbrunn-2.jpg": {
+   "park": "schonbrunn",
+   "ride": null,
+   "shows": "El palacio visto desde la fuente de Neptuno, 2016",
+   "width": 1200,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "schonbrunn-3.jpg": {
+   "park": "schonbrunn",
+   "ride": null,
+   "shows": "Paseo de árboles en los jardines, en otoño, 2013",
+   "width": 1200,
+   "height": 803,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "topkapi-portada.jpg": {
+   "park": "topkapi",
+   "ride": null,
+   "shows": "La Puerta de la Salutación del Palacio de Topkapi, 2008",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "topkapi-1.jpg": {
+   "park": "topkapi",
+   "ride": null,
+   "shows": "Sala decorada con azulejos y cúpula, 2025",
+   "width": 1200,
+   "height": 588,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "topkapi-2.jpg": {
+   "park": "topkapi",
+   "ride": null,
+   "shows": "La Puerta de la Salutación vista desde el segundo patio, 2006",
+   "width": 1200,
+   "height": 797,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "topkapi-3.jpg": {
+   "park": "topkapi",
+   "ride": null,
+   "shows": "Techo pintado del palacio, 2013",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "valle-templi-portada.jpg": {
+   "park": "valle-templi",
+   "ride": null,
+   "shows": "El Templo de la Concordia, en Agrigento, 2018",
+   "width": 1600,
+   "height": 900,
+   "orientation": "horizontal",
+   "hero_ok": true,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "valle-templi-1.jpg": {
+   "park": "valle-templi",
+   "ride": null,
+   "shows": "El Templo de Hera sobre la colina, 2020",
+   "width": 1200,
+   "height": 798,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "valle-templi-2.jpg": {
+   "park": "valle-templi",
+   "ride": null,
+   "shows": "Columnas del Templo de Heracles, 2012",
+   "width": 1200,
+   "height": 423,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
+  },
+  "valle-templi-3.jpg": {
+   "park": "valle-templi",
+   "ride": null,
+   "shows": "Columnas del Templo de Hera, 2014",
+   "width": 1200,
+   "height": 800,
+   "orientation": "horizontal",
+   "hero_ok": false,
+   "via": "commons",
+   "uses": [
+    "guia"
+   ]
   }
  }
 }
